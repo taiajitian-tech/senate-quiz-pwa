@@ -3,7 +3,7 @@ name: update-data
 on:
   push:
     branches: ["main"]
-    paths: [".github/workflows/update.yml", "web/scripts/fetchRolePanels.mjs", "web/scripts/fetchMinisters.mjs", "web/scripts/kanteiMeibo.mjs"]
+    paths: [".github/workflows/update.yml", "web/scripts/fetchRolePanels.mjs", "web/scripts/fetchMinisters.mjs", "web/scripts/kanteiMeibo.mjs", "web/scripts/fetchSenateCommittees.mjs"]
   workflow_dispatch:
   schedule:
     - cron: "7 3,15 * * *"
@@ -42,6 +42,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p .cache/previous-data
+          cp -f public/data/senate-committees.json .cache/previous-data/senate-committees.json
           cp -f public/data/senators.json .cache/previous-data/senators.json
           cp -f public/data/ministers.json .cache/previous-data/ministers.json
           cp -f public/data/vice-ministers.json .cache/previous-data/vice-ministers.json
@@ -58,6 +59,9 @@ jobs:
 
       - name: Generate role panel data
         run: npm run gen:role-panels
+
+      - name: Generate Senate committee data
+        run: npm run gen:committees
 
       - name: Generate updates data
         run: npm run gen:updates
@@ -82,13 +86,13 @@ jobs:
           node -e "const a=require('./web/public/data/parliamentary-secretaries.json'); if(!Array.isArray(a)||a.length===0){process.exit(1)}"
           node -e "const a=require('./web/public/data/house-officers.json'); if(!Array.isArray(a)||a.length===0){process.exit(1)}"
           node -e "const a=require('./web/public/data/councilors-officers.json'); if(!Array.isArray(a)||a.length===0){process.exit(1)}"
-          if [ -z "$(git status --porcelain -- web/public/data/senators.json web/public/data/ministers.json web/public/data/vice-ministers.json web/public/data/parliamentary-secretaries.json web/public/data/house-officers.json web/public/data/councilors-officers.json web/public/data/updates.json)" ]; then
+          if [ -z "$(git status --porcelain -- web/public/data/senators.json web/public/data/ministers.json web/public/data/vice-ministers.json web/public/data/parliamentary-secretaries.json web/public/data/house-officers.json web/public/data/councilors-officers.json web/public/data/updates.json web/public/data/senate-committees.json)" ]; then
             echo "No changes in generated data"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/public/data/senators.json web/public/data/ministers.json web/public/data/vice-ministers.json web/public/data/parliamentary-secretaries.json web/public/data/house-officers.json web/public/data/councilors-officers.json web/public/data/updates.json
+          git add web/public/data/senate-committees.json web/public/data/senators.json web/public/data/ministers.json web/public/data/vice-ministers.json web/public/data/parliamentary-secretaries.json web/public/data/house-officers.json web/public/data/councilors-officers.json web/public/data/updates.json
           git commit -m "chore: update senators ministers role panels and notices data"
           git push
 

@@ -40,6 +40,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p .cache/previous-data
+          cp -f public/data/senate-committees.json .cache/previous-data/senate-committees.json
           cp -f public/data/senators.json .cache/previous-data/senators.json
           cp -f public/data/ministers.json .cache/previous-data/ministers.json
           cp -f public/data/vice-ministers.json .cache/previous-data/vice-ministers.json

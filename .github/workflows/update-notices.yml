@@ -4,6 +4,7 @@ on:
   push:
     branches: ["main"]
     paths:
+      - "web/public/data/senate-committees.json"
       - "web/public/data/senators.json"
       - "web/public/data/representatives.json"
       - "web/public/data/ministers.json"

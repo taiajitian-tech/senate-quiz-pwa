@@ -1,0 +1,5641 @@
+{
+  "sourceUrl": "https://www.sangiin.go.jp/jpn/gikai/kon_kokkai/iin.html",
+  "committees": [
+    {
+      "id": "0063",
+      "name": "内閣委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0063.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010055,
+          "name": "渡辺 猛之",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010055.htm"
+        },
+        {
+          "id": 7019026,
+          "name": "高橋 はるみ",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019026.htm"
+        },
+        {
+          "id": 7013049,
+          "name": "舞立 昇治",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013049.htm"
+        },
+        {
+          "id": 7016035,
+          "name": "松川 るい",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016035.htm"
+        },
+        {
+          "id": 7019016,
+          "name": "岸 真紀子",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019016.htm"
+        },
+        {
+          "id": 7025011,
+          "name": "江原 くみ子",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025011.htm"
+        },
+        {
+          "id": 7016010,
+          "name": "今井 絵理子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016010.htm"
+        },
+        {
+          "id": 5998036,
+          "name": "鶴保 庸介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998036.htm"
+        },
+        {
+          "id": 7010038,
+          "name": "中西 祐介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010038.htm"
+        },
+        {
+          "id": 7010048,
+          "name": "三原 じゅん子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010048.htm"
+        },
+        {
+          "id": 7013060,
+          "name": "山下 雄平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013060.htm"
+        },
+        {
+          "id": 7019003,
+          "name": "石垣 のりこ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019003.htm"
+        },
+        {
+          "id": 7016015,
+          "name": "木戸口 英司",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
+        },
+        {
+          "id": 7010024,
+          "name": "小西 洋之",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010024.htm"
+        },
+        {
+          "id": 7025035,
+          "name": "牛田 茉友",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025035.htm"
+        },
+        {
+          "id": 7022006,
+          "name": "上田 勇",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022006.htm"
+        },
+        {
+          "id": 7022017,
+          "name": "窪田 哲也",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022017.htm"
+        },
+        {
+          "id": 7010029,
+          "name": "柴田 巧",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010029.htm"
+        },
+        {
+          "id": 7016026,
+          "name": "高木 かおり",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016026.htm"
+        },
+        {
+          "id": 7025013,
+          "name": "大津 力",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025013.htm"
+        },
+        {
+          "id": 7004045,
+          "name": "仁比 聡平",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004045.htm"
+        },
+        {
+          "id": 7025008,
+          "name": "伊勢崎 賢治",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025008.htm"
+        }
+      ]
+    },
+    {
+      "id": "0064",
+      "name": "総務委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7016023,
+          "name": "杉尾 秀哉",
+          "role": "委員長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016023.htm"
+        },
+        {
+          "id": 7016019,
+          "name": "佐藤 啓",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016019.htm"
+        },
+        {
+          "id": 7012005,
+          "name": "山田 太郎",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7012005.htm"
+        },
+        {
+          "id": 7007071,
+          "name": "吉川 沙織",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007071.htm"
+        },
+        {
+          "id": 7025014,
+          "name": "岡崎 太",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025014.htm"
+        },
+        {
+          "id": 7025039,
+          "name": "中田 優子",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025039.htm"
+        },
+        {
+          "id": 7010001,
+          "name": "青木 一彦",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010001.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7013030,
+          "name": "高橋 克法",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013030.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7013044,
+          "name": "馬場 成志",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013044.htm"
+        },
+        {
+          "id": 7010045,
+          "name": "福岡 資麿",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010045.htm"
+        },
+        {
+          "id": 7010046,
+          "name": "藤川 政人",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010046.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7019008,
+          "name": "小沢 雅仁",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019008.htm"
+        },
+        {
+          "id": 7022009,
+          "name": "鬼木 誠",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022009.htm"
+        },
+        {
+          "id": 7025002,
+          "name": "足立 康史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025002.htm"
+        },
+        {
+          "id": 7025015,
+          "name": "奥村 祥大",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025015.htm"
+        },
+        {
+          "id": 7025029,
+          "name": "佐々木 雅文",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025029.htm"
+        },
+        {
+          "id": 7016037,
+          "name": "宮崎 勝",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016037.htm"
+        },
+        {
+          "id": 7022013,
+          "name": "金子 道仁",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022013.htm"
+        },
+        {
+          "id": 7022014,
+          "name": "神谷 宗幣",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022014.htm"
+        },
+        {
+          "id": 7016007,
+          "name": "伊波 洋一",
+          "role": "委員",
+          "party": "沖縄",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016007.htm"
+        },
+        {
+          "id": 7025005,
+          "name": "安野 貴博",
+          "role": "委員",
+          "party": "みら",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025005.htm"
+        },
+        {
+          "id": 7023002,
+          "name": "齊藤 健一郎",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7023002.htm"
+        }
+      ]
+    },
+    {
+      "id": "0065",
+      "name": "法務委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0065.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7017001,
+          "name": "竹内 真二",
+          "role": "委員長",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7017001.htm"
+        },
+        {
+          "id": 7013032,
+          "name": "滝波 宏文",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013032.htm"
+        },
+        {
+          "id": 7007055,
+          "name": "牧山 ひろえ",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007055.htm"
+        },
+        {
+          "id": 7025041,
+          "name": "小林 さやか",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025041.htm"
+        },
+        {
+          "id": 7016005,
+          "name": "伊藤 孝江",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016005.htm"
+        },
+        {
+          "id": 7001006,
+          "name": "有村 治子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001006.htm"
+        },
+        {
+          "id": 7022020,
+          "name": "古庄 玄知",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022020.htm"
+        },
+        {
+          "id": 7019023,
+          "name": "鈴木 宗男",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019023.htm"
+        },
+        {
+          "id": 7019030,
+          "name": "寺田 静",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019030.htm"
+        },
+        {
+          "id": 7025053,
+          "name": "福山 守",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025053.htm"
+        },
+        {
+          "id": 7004013,
+          "name": "山谷 えり子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004013.htm"
+        },
+        {
+          "id": 7019006,
+          "name": "打越 さく良",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
+        },
+        {
+          "id": 7019017,
+          "name": "熊谷 裕人",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
+        },
+        {
+          "id": 7025055,
+          "name": "水野 孝一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025055.htm"
+        },
+        {
+          "id": 7019012,
+          "name": "嘉田 由紀子",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019012.htm"
+        },
+        {
+          "id": 7025003,
+          "name": "安達 悠司",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025003.htm"
+        },
+        {
+          "id": 7001001,
+          "name": "大門 実紀史",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001001.htm"
+        },
+        {
+          "id": 7025020,
+          "name": "北村 晴男",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025020.htm"
+        },
+        {
+          "id": 7003005,
+          "name": "関口 昌一",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7003005.htm"
+        },
+        {
+          "id": 5998050,
+          "name": "福山 哲郎",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998050.htm"
+        }
+      ]
+    },
+    {
+      "id": "0066",
+      "name": "外交防衛委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7016036,
+          "name": "三浦 信祐",
+          "role": "委員長",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016036.htm"
+        },
+        {
+          "id": 7019005,
+          "name": "岩本 剛人",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019005.htm"
+        },
+        {
+          "id": 7022012,
+          "name": "梶原 大介",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022012.htm"
+        },
+        {
+          "id": 7019024,
+          "name": "田島 麻衣子",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019024.htm"
+        },
+        {
+          "id": 7013046,
+          "name": "平木 大作",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013046.htm"
+        },
+        {
+          "id": 7025019,
+          "name": "石 平",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025019.htm"
+        },
+        {
+          "id": 7022004,
+          "name": "生稲 晃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022004.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7016017,
+          "name": "こやり 隆史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016017.htm"
+        },
+        {
+          "id": 5986024,
+          "name": "中曽根 弘文",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5986024.htm"
+        },
+        {
+          "id": 7022033,
+          "name": "藤井 一博",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022033.htm"
+        },
+        {
+          "id": 7013048,
+          "name": "堀井 巌",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013048.htm"
+        },
+        {
+          "id": 7022042,
+          "name": "吉井 章",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022042.htm"
+        },
+        {
+          "id": 7022025,
+          "name": "辻元 清美",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022025.htm"
+        },
+        {
+          "id": 7004050,
+          "name": "広田 一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004050.htm"
+        },
+        {
+          "id": 7001027,
+          "name": "榛葉 賀津也",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001027.htm"
+        },
+        {
+          "id": 7025060,
+          "name": "山田 吉彦",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025060.htm"
+        },
+        {
+          "id": 7013050,
+          "name": "松沢 成文",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013050.htm"
+        },
+        {
+          "id": 7025061,
+          "name": "山中 泉",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025061.htm"
+        },
+        {
+          "id": 7016042,
+          "name": "山添 拓",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016042.htm"
+        },
+        {
+          "id": 5998049,
+          "name": "福島 みずほ",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998049.htm"
+        }
+      ]
+    },
+    {
+      "id": "0067",
+      "name": "財政金融委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0067.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7014002,
+          "name": "阿達 雅志",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7014002.htm"
+        },
+        {
+          "id": 7010043,
+          "name": "長谷川 岳",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010043.htm"
+        },
+        {
+          "id": 7022035,
+          "name": "星 北斗",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022035.htm"
+        },
+        {
+          "id": 7001047,
+          "name": "森 ゆうこ",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
+        },
+        {
+          "id": 7022024,
+          "name": "竹詰 仁",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022024.htm"
+        },
+        {
+          "id": 7010003,
+          "name": "秋野 公造",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010003.htm"
+        },
+        {
+          "id": 7016013,
+          "name": "小野田 紀美",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016013.htm"
+        },
+        {
+          "id": 7025026,
+          "name": "小林 孝一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025026.htm"
+        },
+        {
+          "id": 5998030,
+          "name": "櫻井 充",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998030.htm"
+        },
+        {
+          "id": 7016022,
+          "name": "進藤 金日子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016022.htm"
+        },
+        {
+          "id": 7007044,
+          "name": "西田 昌司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007044.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7010050,
+          "name": "宮沢 洋一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010050.htm"
+        },
+        {
+          "id": 7019013,
+          "name": "勝部 賢志",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
+        },
+        {
+          "id": 7022021,
+          "name": "柴 愼一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022021.htm"
+        },
+        {
+          "id": 7019042,
+          "name": "上田 清司",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019042.htm"
+        },
+        {
+          "id": 7025048,
+          "name": "原田 秀一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025048.htm"
+        },
+        {
+          "id": 7013028,
+          "name": "杉 久武",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013028.htm"
+        },
+        {
+          "id": 7016003,
+          "name": "浅田 均",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016003.htm"
+        },
+        {
+          "id": 7016014,
+          "name": "片山 大介",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016014.htm"
+        },
+        {
+          "id": 7025030,
+          "name": "塩入 清香",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025030.htm"
+        },
+        {
+          "id": 7025054,
+          "name": "松田 学",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025054.htm"
+        },
+        {
+          "id": 5998022,
+          "name": "小池 晃",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998022.htm"
+        },
+        {
+          "id": 7007017,
+          "name": "大島 九州男",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
+        },
+        {
+          "id": 7025006,
+          "name": "ラサール石井",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025006.htm"
+        }
+      ]
+    },
+    {
+      "id": "0068",
+      "name": "文教科学委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7019020,
+          "name": "塩村 あやか",
+          "role": "委員長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019020.htm"
+        },
+        {
+          "id": 7010013,
+          "name": "上野 通子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010013.htm"
+        },
+        {
+          "id": 7022040,
+          "name": "山本 啓介",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022040.htm"
+        },
+        {
+          "id": 7025023,
+          "name": "小島 とも子",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025023.htm"
+        },
+        {
+          "id": 7016006,
+          "name": "伊藤 孝恵",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016006.htm"
+        },
+        {
+          "id": 7022036,
+          "name": "松野 明美",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022036.htm"
+        },
+        {
+          "id": 7022003,
+          "name": "赤松 健",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022003.htm"
+        },
+        {
+          "id": 7010005,
+          "name": "石井 浩郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010005.htm"
+        },
+        {
+          "id": 7010020,
+          "name": "片山 さつき",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010020.htm"
+        },
+        {
+          "id": 7019018,
+          "name": "清水 真人",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019018.htm"
+        },
+        {
+          "id": 7004033,
+          "name": "末松 信介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004033.htm"
+        },
+        {
+          "id": 7025034,
+          "name": "鈴木 大地",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025034.htm"
+        },
+        {
+          "id": 5995054,
+          "name": "橋本 聖子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5995054.htm"
+        },
+        {
+          "id": 7022019,
+          "name": "古賀 千景",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022019.htm"
+        },
+        {
+          "id": 7010027,
+          "name": "斎藤 嘉隆",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010027.htm"
+        },
+        {
+          "id": 7025009,
+          "name": "伊藤 辰夫",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025009.htm"
+        },
+        {
+          "id": 7019021,
+          "name": "下野 六太",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019021.htm"
+        },
+        {
+          "id": 7010033,
+          "name": "竹谷 とし子",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010033.htm"
+        },
+        {
+          "id": 7022029,
+          "name": "中条 きよし",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022029.htm"
+        },
+        {
+          "id": 7025024,
+          "name": "後藤 翔太",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025024.htm"
+        },
+        {
+          "id": 7013017,
+          "name": "吉良 よし子",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013017.htm"
+        }
+      ]
+    },
+    {
+      "id": "0069",
+      "name": "厚生労働委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7016021,
+          "name": "自見 はなこ",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016021.htm"
+        },
+        {
+          "id": 7013019,
+          "name": "北村 経夫",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013019.htm"
+        },
+        {
+          "id": 7019034,
+          "name": "本田 顕子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019034.htm"
+        },
+        {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
+          "id": 7019032,
+          "name": "芳賀 道也",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019032.htm"
+        },
+        {
+          "id": 7016020,
+          "name": "里見 隆治",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016020.htm"
+        },
+        {
+          "id": 7013010,
+          "name": "石田 昌宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013010.htm"
+        },
+        {
+          "id": 7016012,
+          "name": "小川 克巳",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016012.htm"
+        },
+        {
+          "id": 7025017,
+          "name": "かまやち 敏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025017.htm"
+        },
+        {
+          "id": 7022015,
+          "name": "神谷 政幸",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022015.htm"
+        },
+        {
+          "id": 7013016,
+          "name": "木村 義雄",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013016.htm"
+        },
+        {
+          "id": 7022031,
+          "name": "長谷川 英晴",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022031.htm"
+        },
+        {
+          "id": 7016043,
+          "name": "山田 宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016043.htm"
+        },
+        {
+          "id": 7025022,
+          "name": "郡山 りょう",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025022.htm"
+        },
+        {
+          "id": 7022023,
+          "name": "高木 真理",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022023.htm"
+        },
+        {
+          "id": 7025059,
+          "name": "山内 佳菜子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025059.htm"
+        },
+        {
+          "id": 7019025,
+          "name": "田村 まみ",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019025.htm"
+        },
+        {
+          "id": 7016032,
+          "name": "浜口 誠",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016032.htm"
+        },
+        {
+          "id": 7025047,
+          "name": "原田 大二郎",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025047.htm"
+        },
+        {
+          "id": 7022005,
+          "name": "猪瀬 直樹",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022005.htm"
+        },
+        {
+          "id": 7025042,
+          "name": "新実 彰平",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025042.htm"
+        },
+        {
+          "id": 7025038,
+          "name": "岩本 麻奈",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025038.htm"
+        },
+        {
+          "id": 7025056,
+          "name": "宮出 千慧",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025056.htm"
+        },
+        {
+          "id": 7025031,
+          "name": "白川 容子",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025031.htm"
+        },
+        {
+          "id": 7022026,
+          "name": "天畠 大輔",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022026.htm"
+        }
+      ]
+    },
+    {
+      "id": "0070",
+      "name": "農林水産委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7022034,
+          "name": "船橋 利実",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022034.htm"
+        },
+        {
+          "id": 7013022,
+          "name": "上月 良祐",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013022.htm"
+        },
+        {
+          "id": 7025049,
+          "name": "東野 秀樹",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025049.htm"
+        },
+        {
+          "id": 7022043,
+          "name": "若林 洋平",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
+        },
+        {
+          "id": 7019040,
+          "name": "横沢 高徳",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
+        },
+        {
+          "id": 7025016,
+          "name": "かごしま 彰宏",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025016.htm"
+        },
+        {
+          "id": 7013006,
+          "name": "井上 義行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013006.htm"
+        },
+        {
+          "id": 7013001,
+          "name": "江島 潔",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013001.htm"
+        },
+        {
+          "id": 7004012,
+          "name": "岡田 直樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004012.htm"
+        },
+        {
+          "id": 7004046,
+          "name": "野村 哲郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004046.htm"
+        },
+        {
+          "id": 7016034,
+          "name": "藤木 眞也",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016034.htm"
+        },
+        {
+          "id": 7025057,
+          "name": "宮本 和宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
+        },
+        {
+          "id": 7016025,
+          "name": "田名部 匡代",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016025.htm"
+        },
+        {
+          "id": 7010036,
+          "name": "徳永 エリ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010036.htm"
+        },
+        {
+          "id": 7010053,
+          "name": "吉田 忠智",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010053.htm"
+        },
+        {
+          "id": 7007052,
+          "name": "舟山 康江",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007052.htm"
+        },
+        {
+          "id": 7019027,
+          "name": "高橋 光男",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019027.htm"
+        },
+        {
+          "id": 7004036,
+          "name": "谷合 正明",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004036.htm"
+        },
+        {
+          "id": 7025040,
+          "name": "佐々木 りえ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025040.htm"
+        },
+        {
+          "id": 7025033,
+          "name": "杉本 純子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025033.htm"
+        },
+        {
+          "id": 7016011,
+          "name": "岩渕 友",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016011.htm"
+        }
+      ]
+    },
+    {
+      "id": "0071",
+      "name": "経済産業委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7007022,
+          "name": "川合 孝典",
+          "role": "委員長",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007022.htm"
+        },
+        {
+          "id": 7022008,
+          "name": "越智 俊之",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022008.htm"
+        },
+        {
+          "id": 7013021,
+          "name": "古賀 友一郎",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013021.htm"
+        },
+        {
+          "id": 7013054,
+          "name": "森本 真治",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013054.htm"
+        },
+        {
+          "id": 7025051,
+          "name": "平戸 航太",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025051.htm"
+        },
+        {
+          "id": 7025064,
+          "name": "上野 ほたる",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025064.htm"
+        },
+        {
+          "id": 5998003,
+          "name": "浅尾 慶一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998003.htm"
+        },
+        {
+          "id": 7010018,
+          "name": "大家 敏志",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010018.htm"
+        },
+        {
+          "id": 7019011,
+          "name": "加田 裕之",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019011.htm"
+        },
+        {
+          "id": 7022010,
+          "name": "加藤 明良",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022010.htm"
+        },
+        {
+          "id": 7001037,
+          "name": "野上 浩太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001037.htm"
+        },
+        {
+          "id": 7004057,
+          "name": "松村 祥史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004057.htm"
+        },
+        {
+          "id": 7013053,
+          "name": "宮本 周司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013053.htm"
+        },
+        {
+          "id": 7025052,
+          "name": "福士 珠美",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025052.htm"
+        },
+        {
+          "id": 7022039,
+          "name": "村田 享子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022039.htm"
+        },
+        {
+          "id": 7010006,
+          "name": "石川 博崇",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010006.htm"
+        },
+        {
+          "id": 7025018,
+          "name": "川村 雄大",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025018.htm"
+        },
+        {
+          "id": 7016009,
+          "name": "石井 苗子",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016009.htm"
+        },
+        {
+          "id": 7025028,
+          "name": "櫻井 祥子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025028.htm"
+        },
+        {
+          "id": 7025050,
+          "name": "百田 尚樹",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025050.htm"
+        },
+        {
+          "id": 7025007,
+          "name": "泉 房穂",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025007.htm"
+        }
+      ]
+    },
+    {
+      "id": "0072",
+      "name": "国土交通委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7016018,
+          "name": "古賀 之士",
+          "role": "委員長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016018.htm"
+        },
+        {
+          "id": 7013024,
+          "name": "酒井 庸行",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013024.htm"
+        },
+        {
+          "id": 7022041,
+          "name": "山本 佐知子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022041.htm"
+        },
+        {
+          "id": 7004060,
+          "name": "蓮舫",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004060.htm"
+        },
+        {
+          "id": 7013011,
+          "name": "礒崎 哲史",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013011.htm"
+        },
+        {
+          "id": 7025036,
+          "name": "司 隆史",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025036.htm"
+        },
+        {
+          "id": 7016004,
+          "name": "朝日 健太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016004.htm"
+        },
+        {
+          "id": 7022007,
+          "name": "臼井 正一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022007.htm"
+        },
+        {
+          "id": 7025021,
+          "name": "見坂 茂範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025021.htm"
+        },
+        {
+          "id": 7007054,
+          "name": "牧野 たかお",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007054.htm"
+        },
+        {
+          "id": 7001046,
+          "name": "松山 政司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001046.htm"
+        },
+        {
+          "id": 7004062,
+          "name": "山本 順三",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004062.htm"
+        },
+        {
+          "id": 7025062,
+          "name": "若井 敦子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
+        },
+        {
+          "id": 7007006,
+          "name": "青木 愛",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
+        },
+        {
+          "id": 7021002,
+          "name": "羽田 次郎",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
+        },
+        {
+          "id": 7025025,
+          "name": "後藤 斎",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025025.htm"
+        },
+        {
+          "id": 7022027,
+          "name": "堂込 麻紀子",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022027.htm"
+        },
+        {
+          "id": 7004043,
+          "name": "西田 実仁",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004043.htm"
+        },
+        {
+          "id": 7022002,
+          "name": "青島 健太",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022002.htm"
+        },
+        {
+          "id": 7025045,
+          "name": "石井 めぐみ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025045.htm"
+        },
+        {
+          "id": 7025004,
+          "name": "安藤 裕",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025004.htm"
+        },
+        {
+          "id": 7025046,
+          "name": "初鹿野 裕樹",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025046.htm"
+        },
+        {
+          "id": 7019015,
+          "name": "木村 英子",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019015.htm"
+        },
+        {
+          "id": 7019031,
+          "name": "ながえ 孝子",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019031.htm"
+        },
+        {
+          "id": 7016033,
+          "name": "平山 佐知子",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016033.htm"
+        }
+      ]
+    },
+    {
+      "id": "0073",
+      "name": "環境委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0073.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010009,
+          "name": "猪口 邦子",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010009.htm"
+        },
+        {
+          "id": 7022030,
+          "name": "永井 学",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022030.htm"
+        },
+        {
+          "id": 7007061,
+          "name": "森 まさこ",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007061.htm"
+        },
+        {
+          "id": 7022016,
+          "name": "串田 誠一",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022016.htm"
+        },
+        {
+          "id": 7019007,
+          "name": "梅村 みずほ",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019007.htm"
+        },
+        {
+          "id": 7007007,
+          "name": "石井 準一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007007.htm"
+        },
+        {
+          "id": 7010008,
+          "name": "磯崎 仁彦",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010008.htm"
+        },
+        {
+          "id": 7022028,
+          "name": "友納 理緒",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022028.htm"
+        },
+        {
+          "id": 7007053,
+          "name": "古川 俊治",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007053.htm"
+        },
+        {
+          "id": 7004056,
+          "name": "松下 新平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004056.htm"
+        },
+        {
+          "id": 7007041,
+          "name": "長浜 博行",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007041.htm"
+        },
+        {
+          "id": 7022037,
+          "name": "三上 えり",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022037.htm"
+        },
+        {
+          "id": 7004058,
+          "name": "水岡 俊一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004058.htm"
+        },
+        {
+          "id": 7025044,
+          "name": "庭田 幸恵",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025044.htm"
+        },
+        {
+          "id": 7013045,
+          "name": "浜野 喜史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013045.htm"
+        },
+        {
+          "id": 7010052,
+          "name": "横山 信一",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010052.htm"
+        },
+        {
+          "id": 7025012,
+          "name": "奥田 ふみよ",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025012.htm"
+        },
+        {
+          "id": 7025027,
+          "name": "高良 沙哉",
+          "role": "委員",
+          "party": "沖縄",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025027.htm"
+        },
+        {
+          "id": 7025032,
+          "name": "尾辻 朋実",
+          "role": "委員",
+          "party": "みら",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025032.htm"
+        },
+        {
+          "id": 7025058,
+          "name": "望月 良男",
+          "role": "委員",
+          "party": "無所属",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025058.htm"
+        }
+      ]
+    },
+    {
+      "id": "0062",
+      "name": "国家基本政策委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0062.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7016003,
+          "name": "浅田 均",
+          "role": "委員長",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016003.htm"
+        },
+        {
+          "id": 7001046,
+          "name": "松山 政司",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001046.htm"
+        },
+        {
+          "id": 7010048,
+          "name": "三原 じゅん子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010048.htm"
+        },
+        {
+          "id": 7010036,
+          "name": "徳永 エリ",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010036.htm"
+        },
+        {
+          "id": 7025024,
+          "name": "後藤 翔太",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025024.htm"
+        },
+        {
+          "id": 7016004,
+          "name": "朝日 健太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016004.htm"
+        },
+        {
+          "id": 7016010,
+          "name": "今井 絵理子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016010.htm"
+        },
+        {
+          "id": 7016017,
+          "name": "こやり 隆史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016017.htm"
+        },
+        {
+          "id": 7016022,
+          "name": "進藤 金日子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016022.htm"
+        },
+        {
+          "id": 7016034,
+          "name": "藤木 眞也",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016034.htm"
+        },
+        {
+          "id": 7013053,
+          "name": "宮本 周司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013053.htm"
+        },
+        {
+          "id": 7010027,
+          "name": "斎藤 嘉隆",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010027.htm"
+        },
+        {
+          "id": 7016025,
+          "name": "田名部 匡代",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016025.htm"
+        },
+        {
+          "id": 7004058,
+          "name": "水岡 俊一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004058.htm"
+        },
+        {
+          "id": 7016006,
+          "name": "伊藤 孝恵",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016006.htm"
+        },
+        {
+          "id": 7001027,
+          "name": "榛葉 賀津也",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001027.htm"
+        },
+        {
+          "id": 7010033,
+          "name": "竹谷 とし子",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010033.htm"
+        },
+        {
+          "id": 7004043,
+          "name": "西田 実仁",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004043.htm"
+        },
+        {
+          "id": 7025014,
+          "name": "岡崎 太",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025014.htm"
+        },
+        {
+          "id": 5998022,
+          "name": "小池 晃",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998022.htm"
+        }
+      ]
+    },
+    {
+      "id": "0027",
+      "name": "予算委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0027.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7001006,
+          "name": "有村 治子",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001006.htm"
+        },
+        {
+          "id": 7013010,
+          "name": "石田 昌宏",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013010.htm"
+        },
+        {
+          "id": 7022015,
+          "name": "神谷 政幸",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022015.htm"
+        },
+        {
+          "id": 7019018,
+          "name": "清水 真人",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019018.htm"
+        },
+        {
+          "id": 7022028,
+          "name": "友納 理緒",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022028.htm"
+        },
+        {
+          "id": 7019017,
+          "name": "熊谷 裕人",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
+        },
+        {
+          "id": 7022025,
+          "name": "辻元 清美",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022025.htm"
+        },
+        {
+          "id": 7022027,
+          "name": "堂込 麻紀子",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022027.htm"
+        },
+        {
+          "id": 7019027,
+          "name": "高橋 光男",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019027.htm"
+        },
+        {
+          "id": 7025042,
+          "name": "新実 彰平",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025042.htm"
+        },
+        {
+          "id": 7013019,
+          "name": "北村 経夫",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013019.htm"
+        },
+        {
+          "id": 7013021,
+          "name": "古賀 友一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013021.htm"
+        },
+        {
+          "id": 7022020,
+          "name": "古庄 玄知",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022020.htm"
+        },
+        {
+          "id": 7013024,
+          "name": "酒井 庸行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013024.htm"
+        },
+        {
+          "id": 7019030,
+          "name": "寺田 静",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019030.htm"
+        },
+        {
+          "id": 7022030,
+          "name": "永井 学",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022030.htm"
+        },
+        {
+          "id": 7025053,
+          "name": "福山 守",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025053.htm"
+        },
+        {
+          "id": 7013049,
+          "name": "舞立 昇治",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013049.htm"
+        },
+        {
+          "id": 7016035,
+          "name": "松川 るい",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016035.htm"
+        },
+        {
+          "id": 7025057,
+          "name": "宮本 和宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
+        },
+        {
+          "id": 7022040,
+          "name": "山本 啓介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022040.htm"
+        },
+        {
+          "id": 7022041,
+          "name": "山本 佐知子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022041.htm"
+        },
+        {
+          "id": 7022043,
+          "name": "若林 洋平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7019003,
+          "name": "石垣 のりこ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019003.htm"
+        },
+        {
+          "id": 7022023,
+          "name": "高木 真理",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022023.htm"
+        },
+        {
+          "id": 7025052,
+          "name": "福士 珠美",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025052.htm"
+        },
+        {
+          "id": 7007055,
+          "name": "牧山 ひろえ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007055.htm"
+        },
+        {
+          "id": 7022039,
+          "name": "村田 享子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022039.htm"
+        },
+        {
+          "id": 7025059,
+          "name": "山内 佳菜子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025059.htm"
+        },
+        {
+          "id": 7025016,
+          "name": "かごしま 彰宏",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025016.htm"
+        },
+        {
+          "id": 7016032,
+          "name": "浜口 誠",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016032.htm"
+        },
+        {
+          "id": 7013045,
+          "name": "浜野 喜史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013045.htm"
+        },
+        {
+          "id": 7025048,
+          "name": "原田 秀一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025048.htm"
+        },
+        {
+          "id": 7022006,
+          "name": "上田 勇",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022006.htm"
+        },
+        {
+          "id": 7025036,
+          "name": "司 隆史",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025036.htm"
+        },
+        {
+          "id": 7010052,
+          "name": "横山 信一",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010052.htm"
+        },
+        {
+          "id": 7025064,
+          "name": "上野 ほたる",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025064.htm"
+        },
+        {
+          "id": 7022016,
+          "name": "串田 誠一",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022016.htm"
+        },
+        {
+          "id": 7025040,
+          "name": "佐々木 りえ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025040.htm"
+        },
+        {
+          "id": 7025003,
+          "name": "安達 悠司",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025003.htm"
+        },
+        {
+          "id": 7025030,
+          "name": "塩入 清香",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025030.htm"
+        },
+        {
+          "id": 7025039,
+          "name": "中田 優子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025039.htm"
+        },
+        {
+          "id": 7001001,
+          "name": "大門 実紀史",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001001.htm"
+        },
+        {
+          "id": 7025012,
+          "name": "奥田 ふみよ",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025012.htm"
+        }
+      ]
+    },
+    {
+      "id": "0028",
+      "name": "決算委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0028.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010005,
+          "name": "石井 浩郎",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010005.htm"
+        },
+        {
+          "id": 7013006,
+          "name": "井上 義行",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013006.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7021002,
+          "name": "羽田 次郎",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
+        },
+        {
+          "id": 7022008,
+          "name": "越智 俊之",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022008.htm"
+        },
+        {
+          "id": 7022012,
+          "name": "梶原 大介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022012.htm"
+        },
+        {
+          "id": 7025026,
+          "name": "小林 孝一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025026.htm"
+        },
+        {
+          "id": 7004033,
+          "name": "末松 信介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004033.htm"
+        },
+        {
+          "id": 7019026,
+          "name": "高橋 はるみ",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019026.htm"
+        },
+        {
+          "id": 7013032,
+          "name": "滝波 宏文",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013032.htm"
+        },
+        {
+          "id": 7007061,
+          "name": "森 まさこ",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007061.htm"
+        },
+        {
+          "id": 7013060,
+          "name": "山下 雄平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013060.htm"
+        },
+        {
+          "id": 7012005,
+          "name": "山田 太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7012005.htm"
+        },
+        {
+          "id": 7004062,
+          "name": "山本 順三",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004062.htm"
+        },
+        {
+          "id": 7007006,
+          "name": "青木 愛",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
+        },
+        {
+          "id": 7025022,
+          "name": "郡山 りょう",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025022.htm"
+        },
+        {
+          "id": 7025023,
+          "name": "小島 とも子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025023.htm"
+        },
+        {
+          "id": 7010053,
+          "name": "吉田 忠智",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010053.htm"
+        },
+        {
+          "id": 7025002,
+          "name": "足立 康史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025002.htm"
+        },
+        {
+          "id": 7025009,
+          "name": "伊藤 辰夫",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025009.htm"
+        },
+        {
+          "id": 7019042,
+          "name": "上田 清司",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019042.htm"
+        },
+        {
+          "id": 7025018,
+          "name": "川村 雄大",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025018.htm"
+        },
+        {
+          "id": 7022017,
+          "name": "窪田 哲也",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022017.htm"
+        },
+        {
+          "id": 7016037,
+          "name": "宮崎 勝",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016037.htm"
+        },
+        {
+          "id": 7019012,
+          "name": "嘉田 由紀子",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019012.htm"
+        },
+        {
+          "id": 7016026,
+          "name": "高木 かおり",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016026.htm"
+        },
+        {
+          "id": 7025028,
+          "name": "櫻井 祥子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025028.htm"
+        },
+        {
+          "id": 7025061,
+          "name": "山中 泉",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025061.htm"
+        },
+        {
+          "id": 7013017,
+          "name": "吉良 よし子",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013017.htm"
+        },
+        {
+          "id": 7025008,
+          "name": "伊勢崎 賢治",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025008.htm"
+        }
+      ]
+    },
+    {
+      "id": "0061",
+      "name": "行政監視委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0061.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7019025,
+          "name": "田村 まみ",
+          "role": "委員長",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019025.htm"
+        },
+        {
+          "id": 5998003,
+          "name": "浅尾 慶一郎",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998003.htm"
+        },
+        {
+          "id": 7022007,
+          "name": "臼井 正一",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022007.htm"
+        },
+        {
+          "id": 7013001,
+          "name": "江島 潔",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013001.htm"
+        },
+        {
+          "id": 7004050,
+          "name": "広田 一",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004050.htm"
+        },
+        {
+          "id": 7025047,
+          "name": "原田 大二郎",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025047.htm"
+        },
+        {
+          "id": 7025038,
+          "name": "岩本 麻奈",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025038.htm"
+        },
+        {
+          "id": 7025033,
+          "name": "杉本 純子",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025033.htm"
+        },
+        {
+          "id": 7019005,
+          "name": "岩本 剛人",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019005.htm"
+        },
+        {
+          "id": 7010013,
+          "name": "上野 通子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010013.htm"
+        },
+        {
+          "id": 7016012,
+          "name": "小川 克巳",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016012.htm"
+        },
+        {
+          "id": 7025021,
+          "name": "見坂 茂範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025021.htm"
+        },
+        {
+          "id": 7013022,
+          "name": "上月 良祐",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013022.htm"
+        },
+        {
+          "id": 7001037,
+          "name": "野上 浩太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001037.htm"
+        },
+        {
+          "id": 5995054,
+          "name": "橋本 聖子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5995054.htm"
+        },
+        {
+          "id": 7022035,
+          "name": "星 北斗",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022035.htm"
+        },
+        {
+          "id": 7019034,
+          "name": "本田 顕子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019034.htm"
+        },
+        {
+          "id": 7004057,
+          "name": "松村 祥史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004057.htm"
+        },
+        {
+          "id": 7016043,
+          "name": "山田 宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016043.htm"
+        },
+        {
+          "id": 7004013,
+          "name": "山谷 えり子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004013.htm"
+        },
+        {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
+          "id": 7016018,
+          "name": "古賀 之士",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016018.htm"
+        },
+        {
+          "id": 7022021,
+          "name": "柴 愼一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022021.htm"
+        },
+        {
+          "id": 7025035,
+          "name": "牛田 茉友",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025035.htm"
+        },
+        {
+          "id": 7025011,
+          "name": "江原 くみ子",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025011.htm"
+        },
+        {
+          "id": 7025055,
+          "name": "水野 孝一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025055.htm"
+        },
+        {
+          "id": 7013028,
+          "name": "杉 久武",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013028.htm"
+        },
+        {
+          "id": 7025045,
+          "name": "石井 めぐみ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025045.htm"
+        },
+        {
+          "id": 7022005,
+          "name": "猪瀬 直樹",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022005.htm"
+        },
+        {
+          "id": 7016011,
+          "name": "岩渕 友",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016011.htm"
+        },
+        {
+          "id": 7007017,
+          "name": "大島 九州男",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
+        },
+        {
+          "id": 7025020,
+          "name": "北村 晴男",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025020.htm"
+        },
+        {
+          "id": 7016007,
+          "name": "伊波 洋一",
+          "role": "委員",
+          "party": "沖縄",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016007.htm"
+        },
+        {
+          "id": 7025005,
+          "name": "安野 貴博",
+          "role": "委員",
+          "party": "みら",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025005.htm"
+        },
+        {
+          "id": 5998049,
+          "name": "福島 みずほ",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998049.htm"
+        }
+      ]
+    },
+    {
+      "id": "0029",
+      "name": "議院運営委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010046,
+          "name": "藤川 政人",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010046.htm"
+        },
+        {
+          "id": 7019011,
+          "name": "加田 裕之",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019011.htm"
+        },
+        {
+          "id": 7022010,
+          "name": "加藤 明良",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022010.htm"
+        },
+        {
+          "id": 7013030,
+          "name": "高橋 克法",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013030.htm"
+        },
+        {
+          "id": 7019013,
+          "name": "勝部 賢志",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
+        },
+        {
+          "id": 7016015,
+          "name": "木戸口 英司",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
+        },
+        {
+          "id": 7025025,
+          "name": "後藤 斎",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025025.htm"
+        },
+        {
+          "id": 7019021,
+          "name": "下野 六太",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019021.htm"
+        },
+        {
+          "id": 7016014,
+          "name": "片山 大介",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016014.htm"
+        },
+        {
+          "id": 7025013,
+          "name": "大津 力",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025013.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7025017,
+          "name": "かまやち 敏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025017.htm"
+        },
+        {
+          "id": 7016019,
+          "name": "佐藤 啓",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016019.htm"
+        },
+        {
+          "id": 7025034,
+          "name": "鈴木 大地",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025034.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7025049,
+          "name": "東野 秀樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025049.htm"
+        },
+        {
+          "id": 7025062,
+          "name": "若井 敦子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
+        },
+        {
+          "id": 7022009,
+          "name": "鬼木 誠",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022009.htm"
+        },
+        {
+          "id": 7019024,
+          "name": "田島 麻衣子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019024.htm"
+        },
+        {
+          "id": 7025041,
+          "name": "小林 さやか",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025041.htm"
+        },
+        {
+          "id": 7019032,
+          "name": "芳賀 道也",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019032.htm"
+        },
+        {
+          "id": 7025029,
+          "name": "佐々木 雅文",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025029.htm"
+        },
+        {
+          "id": 7025019,
+          "name": "石 平",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025019.htm"
+        },
+        {
+          "id": 7025046,
+          "name": "初鹿野 裕樹",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025046.htm"
+        }
+      ]
+    },
+    {
+      "id": "0031",
+      "name": "懲罰委員会",
+      "category": "常任委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0031.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7025054,
+          "name": "松田 学",
+          "role": "委員長",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025054.htm"
+        },
+        {
+          "id": 7004046,
+          "name": "野村 哲郎",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004046.htm"
+        },
+        {
+          "id": 7010001,
+          "name": "青木 一彦",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010001.htm"
+        },
+        {
+          "id": 7010008,
+          "name": "磯崎 仁彦",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010008.htm"
+        },
+        {
+          "id": 7004012,
+          "name": "岡田 直樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004012.htm"
+        },
+        {
+          "id": 7019008,
+          "name": "小沢 雅仁",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019008.htm"
+        },
+        {
+          "id": 7007071,
+          "name": "吉川 沙織",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007071.htm"
+        },
+        {
+          "id": 7007052,
+          "name": "舟山 康江",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007052.htm"
+        },
+        {
+          "id": 7010006,
+          "name": "石川 博崇",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010006.htm"
+        },
+        {
+          "id": 7010029,
+          "name": "柴田 巧",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010029.htm"
+        }
+      ]
+    },
+    {
+      "id": "0436",
+      "name": "災害対策及び東日本大震災復興特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0436.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7022017,
+          "name": "窪田 哲也",
+          "role": "委員長",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022017.htm"
+        },
+        {
+          "id": 7022030,
+          "name": "永井 学",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022030.htm"
+        },
+        {
+          "id": 7022035,
+          "name": "星 北斗",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022035.htm"
+        },
+        {
+          "id": 7007061,
+          "name": "森 まさこ",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007061.htm"
+        },
+        {
+          "id": 7019003,
+          "name": "石垣 のりこ",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019003.htm"
+        },
+        {
+          "id": 7025055,
+          "name": "水野 孝一",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025055.htm"
+        },
+        {
+          "id": 7013046,
+          "name": "平木 大作",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013046.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7019011,
+          "name": "加田 裕之",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019011.htm"
+        },
+        {
+          "id": 7025017,
+          "name": "かまやち 敏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025017.htm"
+        },
+        {
+          "id": 7025021,
+          "name": "見坂 茂範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025021.htm"
+        },
+        {
+          "id": 7025026,
+          "name": "小林 孝一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025026.htm"
+        },
+        {
+          "id": 7013024,
+          "name": "酒井 庸行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013024.htm"
+        },
+        {
+          "id": 7016019,
+          "name": "佐藤 啓",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016019.htm"
+        },
+        {
+          "id": 5995054,
+          "name": "橋本 聖子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5995054.htm"
+        },
+        {
+          "id": 7025057,
+          "name": "宮本 和宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
+        },
+        {
+          "id": 7013053,
+          "name": "宮本 周司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013053.htm"
+        },
+        {
+          "id": 7019008,
+          "name": "小沢 雅仁",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019008.htm"
+        },
+        {
+          "id": 7025052,
+          "name": "福士 珠美",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025052.htm"
+        },
+        {
+          "id": 7019040,
+          "name": "横沢 高徳",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
+        },
+        {
+          "id": 7007071,
+          "name": "吉川 沙織",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007071.htm"
+        },
+        {
+          "id": 7025002,
+          "name": "足立 康史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025002.htm"
+        },
+        {
+          "id": 7019032,
+          "name": "芳賀 道也",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019032.htm"
+        },
+        {
+          "id": 7013028,
+          "name": "杉 久武",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013028.htm"
+        },
+        {
+          "id": 7019012,
+          "name": "嘉田 由紀子",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019012.htm"
+        },
+        {
+          "id": 7022013,
+          "name": "金子 道仁",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022013.htm"
+        },
+        {
+          "id": 7019007,
+          "name": "梅村 みずほ",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019007.htm"
+        },
+        {
+          "id": 7025033,
+          "name": "杉本 純子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025033.htm"
+        },
+        {
+          "id": 7004045,
+          "name": "仁比 聡平",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004045.htm"
+        },
+        {
+          "id": 7022026,
+          "name": "天畠 大輔",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022026.htm"
+        }
+      ]
+    },
+    {
+      "id": "0437",
+      "name": "沖縄・北方問題及び地方に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0437.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7019006,
+          "name": "打越 さく良",
+          "role": "委員長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
+        },
+        {
+          "id": 7019005,
+          "name": "岩本 剛人",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019005.htm"
+        },
+        {
+          "id": 7019030,
+          "name": "寺田 静",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019030.htm"
+        },
+        {
+          "id": 7022021,
+          "name": "柴 愼一",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022021.htm"
+        },
+        {
+          "id": 7025060,
+          "name": "山田 吉彦",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025060.htm"
+        },
+        {
+          "id": 7013006,
+          "name": "井上 義行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013006.htm"
+        },
+        {
+          "id": 7025034,
+          "name": "鈴木 大地",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025034.htm"
+        },
+        {
+          "id": 7019023,
+          "name": "鈴木 宗男",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019023.htm"
+        },
+        {
+          "id": 7019026,
+          "name": "高橋 はるみ",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019026.htm"
+        },
+        {
+          "id": 7019034,
+          "name": "本田 顕子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019034.htm"
+        },
+        {
+          "id": 7016035,
+          "name": "松川 るい",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016035.htm"
+        },
+        {
+          "id": 7010036,
+          "name": "徳永 エリ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010036.htm"
+        },
+        {
+          "id": 7025051,
+          "name": "平戸 航太",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025051.htm"
+        },
+        {
+          "id": 7025029,
+          "name": "佐々木 雅文",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025029.htm"
+        },
+        {
+          "id": 7019021,
+          "name": "下野 六太",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019021.htm"
+        },
+        {
+          "id": 7025014,
+          "name": "岡崎 太",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025014.htm"
+        },
+        {
+          "id": 7010029,
+          "name": "柴田 巧",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010029.htm"
+        },
+        {
+          "id": 7019007,
+          "name": "梅村 みずほ",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019007.htm"
+        },
+        {
+          "id": 7016011,
+          "name": "岩渕 友",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016011.htm"
+        },
+        {
+          "id": 7025008,
+          "name": "伊勢崎 賢治",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025008.htm"
+        }
+      ]
+    },
+    {
+      "id": "0435",
+      "name": "政治改革に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010018,
+          "name": "大家 敏志",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010018.htm"
+        },
+        {
+          "id": 7013022,
+          "name": "上月 良祐",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013022.htm"
+        },
+        {
+          "id": 7013032,
+          "name": "滝波 宏文",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013032.htm"
+        },
+        {
+          "id": 7013044,
+          "name": "馬場 成志",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013044.htm"
+        },
+        {
+          "id": 7025025,
+          "name": "後藤 斎",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025025.htm"
+        },
+        {
+          "id": 7010006,
+          "name": "石川 博崇",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010006.htm"
+        },
+        {
+          "id": 7025040,
+          "name": "佐々木 りえ",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025040.htm"
+        },
+        {
+          "id": 7022007,
+          "name": "臼井 正一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022007.htm"
+        },
+        {
+          "id": 7016012,
+          "name": "小川 克巳",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016012.htm"
+        },
+        {
+          "id": 7022008,
+          "name": "越智 俊之",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022008.htm"
+        },
+        {
+          "id": 7022012,
+          "name": "梶原 大介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022012.htm"
+        },
+        {
+          "id": 7022010,
+          "name": "加藤 明良",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022010.htm"
+        },
+        {
+          "id": 7022020,
+          "name": "古庄 玄知",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022020.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7025053,
+          "name": "福山 守",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025053.htm"
+        },
+        {
+          "id": 7022041,
+          "name": "山本 佐知子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022041.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
+          "id": 7010024,
+          "name": "小西 洋之",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010024.htm"
+        },
+        {
+          "id": 7019020,
+          "name": "塩村 あやか",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019020.htm"
+        },
+        {
+          "id": 7019024,
+          "name": "田島 麻衣子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019024.htm"
+        },
+        {
+          "id": 7004050,
+          "name": "広田 一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004050.htm"
+        },
+        {
+          "id": 7004060,
+          "name": "蓮舫",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004060.htm"
+        },
+        {
+          "id": 7001027,
+          "name": "榛葉 賀津也",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001027.htm"
+        },
+        {
+          "id": 7022024,
+          "name": "竹詰 仁",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022024.htm"
+        },
+        {
+          "id": 7025048,
+          "name": "原田 秀一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025048.htm"
+        },
+        {
+          "id": 7025047,
+          "name": "原田 大二郎",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025047.htm"
+        },
+        {
+          "id": 7016037,
+          "name": "宮崎 勝",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016037.htm"
+        },
+        {
+          "id": 7022005,
+          "name": "猪瀬 直樹",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022005.htm"
+        },
+        {
+          "id": 7022036,
+          "name": "松野 明美",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022036.htm"
+        },
+        {
+          "id": 7025056,
+          "name": "宮出 千慧",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025056.htm"
+        },
+        {
+          "id": 7025061,
+          "name": "山中 泉",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025061.htm"
+        },
+        {
+          "id": 7016042,
+          "name": "山添 拓",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016042.htm"
+        },
+        {
+          "id": 7025008,
+          "name": "伊勢崎 賢治",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025008.htm"
+        }
+      ]
+    },
+    {
+      "id": "0415",
+      "name": "北朝鮮による拉致問題等に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0415.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010045,
+          "name": "福岡 資麿",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010045.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7012005,
+          "name": "山田 太郎",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7012005.htm"
+        },
+        {
+          "id": 7022037,
+          "name": "三上 えり",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022037.htm"
+        },
+        {
+          "id": 7025035,
+          "name": "牛田 茉友",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025035.htm"
+        },
+        {
+          "id": 7013019,
+          "name": "北村 経夫",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013019.htm"
+        },
+        {
+          "id": 7016019,
+          "name": "佐藤 啓",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016019.htm"
+        },
+        {
+          "id": 7016043,
+          "name": "山田 宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016043.htm"
+        },
+        {
+          "id": 7004013,
+          "name": "山谷 えり子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004013.htm"
+        },
+        {
+          "id": 7022042,
+          "name": "吉井 章",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022042.htm"
+        },
+        {
+          "id": 7001047,
+          "name": "森 ゆうこ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
+        },
+        {
+          "id": 7013054,
+          "name": "森本 真治",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013054.htm"
+        },
+        {
+          "id": 7007022,
+          "name": "川合 孝典",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007022.htm"
+        },
+        {
+          "id": 7004036,
+          "name": "谷合 正明",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004036.htm"
+        },
+        {
+          "id": 7022029,
+          "name": "中条 きよし",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022029.htm"
+        },
+        {
+          "id": 7025028,
+          "name": "櫻井 祥子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025028.htm"
+        },
+        {
+          "id": 7025054,
+          "name": "松田 学",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025054.htm"
+        },
+        {
+          "id": 7025020,
+          "name": "北村 晴男",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025020.htm"
+        },
+        {
+          "id": 7025050,
+          "name": "百田 尚樹",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025050.htm"
+        },
+        {
+          "id": 5998049,
+          "name": "福島 みずほ",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998049.htm"
+        }
+      ]
+    },
+    {
+      "id": "0438",
+      "name": "政府開発援助及び国際協力・人道支援等に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0438.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7007054,
+          "name": "牧野 たかお",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007054.htm"
+        },
+        {
+          "id": 7022007,
+          "name": "臼井 正一",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022007.htm"
+        },
+        {
+          "id": 7022040,
+          "name": "山本 啓介",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022040.htm"
+        },
+        {
+          "id": 7007006,
+          "name": "青木 愛",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
+        },
+        {
+          "id": 7025015,
+          "name": "奥村 祥大",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025015.htm"
+        },
+        {
+          "id": 7022004,
+          "name": "生稲 晃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022004.htm"
+        },
+        {
+          "id": 7013001,
+          "name": "江島 潔",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013001.htm"
+        },
+        {
+          "id": 7004057,
+          "name": "松村 祥史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004057.htm"
+        },
+        {
+          "id": 7001046,
+          "name": "松山 政司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001046.htm"
+        },
+        {
+          "id": 7022043,
+          "name": "若林 洋平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
+        },
+        {
+          "id": 7016018,
+          "name": "古賀 之士",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016018.htm"
+        },
+        {
+          "id": 7021002,
+          "name": "羽田 次郎",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
+        },
+        {
+          "id": 7022027,
+          "name": "堂込 麻紀子",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022027.htm"
+        },
+        {
+          "id": 7010003,
+          "name": "秋野 公造",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010003.htm"
+        },
+        {
+          "id": 7019027,
+          "name": "高橋 光男",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019027.htm"
+        },
+        {
+          "id": 7025019,
+          "name": "石 平",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025019.htm"
+        },
+        {
+          "id": 7025013,
+          "name": "大津 力",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025013.htm"
+        },
+        {
+          "id": 7025046,
+          "name": "初鹿野 裕樹",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025046.htm"
+        },
+        {
+          "id": 7007017,
+          "name": "大島 九州男",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
+        },
+        {
+          "id": 7025027,
+          "name": "高良 沙哉",
+          "role": "委員",
+          "party": "沖縄",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025027.htm"
+        }
+      ]
+    },
+    {
+      "id": "0439",
+      "name": "デジタル社会の形成及び人工知能の活用等に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0439.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 5998030,
+          "name": "櫻井 充",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998030.htm"
+        },
+        {
+          "id": 7022008,
+          "name": "越智 俊之",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022008.htm"
+        },
+        {
+          "id": 7013060,
+          "name": "山下 雄平",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013060.htm"
+        },
+        {
+          "id": 7025022,
+          "name": "郡山 りょう",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025022.htm"
+        },
+        {
+          "id": 7025016,
+          "name": "かごしま 彰宏",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025016.htm"
+        },
+        {
+          "id": 7022003,
+          "name": "赤松 健",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022003.htm"
+        },
+        {
+          "id": 5998036,
+          "name": "鶴保 庸介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998036.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7025049,
+          "name": "東野 秀樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025049.htm"
+        },
+        {
+          "id": 7025062,
+          "name": "若井 敦子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
+        },
+        {
+          "id": 7019016,
+          "name": "岸 真紀子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019016.htm"
+        },
+        {
+          "id": 7007055,
+          "name": "牧山 ひろえ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007055.htm"
+        },
+        {
+          "id": 7025009,
+          "name": "伊藤 辰夫",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025009.htm"
+        },
+        {
+          "id": 7025036,
+          "name": "司 隆史",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025036.htm"
+        },
+        {
+          "id": 7016026,
+          "name": "高木 かおり",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016026.htm"
+        },
+        {
+          "id": 7025042,
+          "name": "新実 彰平",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025042.htm"
+        },
+        {
+          "id": 7025038,
+          "name": "岩本 麻奈",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025038.htm"
+        },
+        {
+          "id": 7025005,
+          "name": "安野 貴博",
+          "role": "委員",
+          "party": "みら",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025005.htm"
+        },
+        {
+          "id": 7025006,
+          "name": "ラサール石井",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025006.htm"
+        }
+      ]
+    },
+    {
+      "id": "0421",
+      "name": "消費者問題に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0421.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7013050,
+          "name": "松沢 成文",
+          "role": "委員長",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013050.htm"
+        },
+        {
+          "id": 7025053,
+          "name": "福山 守",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025053.htm"
+        },
+        {
+          "id": 7022043,
+          "name": "若林 洋平",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
+        },
+        {
+          "id": 7022039,
+          "name": "村田 享子",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022039.htm"
+        },
+        {
+          "id": 7007052,
+          "name": "舟山 康江",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007052.htm"
+        },
+        {
+          "id": 7022015,
+          "name": "神谷 政幸",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022015.htm"
+        },
+        {
+          "id": 7013021,
+          "name": "古賀 友一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013021.htm"
+        },
+        {
+          "id": 7019018,
+          "name": "清水 真人",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019018.htm"
+        },
+        {
+          "id": 7022031,
+          "name": "長谷川 英晴",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022031.htm"
+        },
+        {
+          "id": 7025049,
+          "name": "東野 秀樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025049.htm"
+        },
+        {
+          "id": 7004056,
+          "name": "松下 新平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004056.htm"
+        },
+        {
+          "id": 7012005,
+          "name": "山田 太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7012005.htm"
+        },
+        {
+          "id": 7019017,
+          "name": "熊谷 裕人",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
+        },
+        {
+          "id": 7022019,
+          "name": "古賀 千景",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022019.htm"
+        },
+        {
+          "id": 7019025,
+          "name": "田村 まみ",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019025.htm"
+        },
+        {
+          "id": 7025018,
+          "name": "川村 雄大",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025018.htm"
+        },
+        {
+          "id": 7010033,
+          "name": "竹谷 とし子",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010033.htm"
+        },
+        {
+          "id": 7022016,
+          "name": "串田 誠一",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022016.htm"
+        },
+        {
+          "id": 7025024,
+          "name": "後藤 翔太",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025024.htm"
+        },
+        {
+          "id": 7001001,
+          "name": "大門 実紀史",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001001.htm"
+        }
+      ]
+    },
+    {
+      "id": "0440",
+      "name": "こども・子育て・若者活躍に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0440.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7013045,
+          "name": "浜野 喜史",
+          "role": "委員長",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013045.htm"
+        },
+        {
+          "id": 7016012,
+          "name": "小川 克巳",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016012.htm"
+        },
+        {
+          "id": 7010048,
+          "name": "三原 じゅん子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010048.htm"
+        },
+        {
+          "id": 7025059,
+          "name": "山内 佳菜子",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025059.htm"
+        },
+        {
+          "id": 7025041,
+          "name": "小林 さやか",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025041.htm"
+        },
+        {
+          "id": 7013022,
+          "name": "上月 良祐",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013022.htm"
+        },
+        {
+          "id": 7013021,
+          "name": "古賀 友一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013021.htm"
+        },
+        {
+          "id": 7022020,
+          "name": "古庄 玄知",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022020.htm"
+        },
+        {
+          "id": 7019030,
+          "name": "寺田 静",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019030.htm"
+        },
+        {
+          "id": 7022028,
+          "name": "友納 理緒",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022028.htm"
+        },
+        {
+          "id": 7022040,
+          "name": "山本 啓介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022040.htm"
+        },
+        {
+          "id": 7019013,
+          "name": "勝部 賢志",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
+        },
+        {
+          "id": 7025023,
+          "name": "小島 とも子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025023.htm"
+        },
+        {
+          "id": 7016023,
+          "name": "杉尾 秀哉",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016023.htm"
+        },
+        {
+          "id": 7016005,
+          "name": "伊藤 孝江",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016005.htm"
+        },
+        {
+          "id": 7016020,
+          "name": "里見 隆治",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016020.htm"
+        },
+        {
+          "id": 7025045,
+          "name": "石井 めぐみ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025045.htm"
+        },
+        {
+          "id": 7025064,
+          "name": "上野 ほたる",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025064.htm"
+        },
+        {
+          "id": 7025039,
+          "name": "中田 優子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025039.htm"
+        },
+        {
+          "id": 7013017,
+          "name": "吉良 よし子",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013017.htm"
+        }
+      ]
+    },
+    {
+      "id": "0442",
+      "name": "消費税・支援金法案に関する特別委員会",
+      "category": "特別委員会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7004057,
+          "name": "松村 祥史",
+          "role": "委員長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004057.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7016019,
+          "name": "佐藤 啓",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016019.htm"
+        },
+        {
+          "id": 7010043,
+          "name": "長谷川 岳",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010043.htm"
+        },
+        {
+          "id": 7019034,
+          "name": "本田 顕子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019034.htm"
+        },
+        {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
+          "id": 7022024,
+          "name": "竹詰 仁",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022024.htm"
+        },
+        {
+          "id": 7016020,
+          "name": "里見 隆治",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016020.htm"
+        },
+        {
+          "id": 7016014,
+          "name": "片山 大介",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016014.htm"
+        },
+        {
+          "id": 7013006,
+          "name": "井上 義行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013006.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7013001,
+          "name": "江島 潔",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013001.htm"
+        },
+        {
+          "id": 7025026,
+          "name": "小林 孝一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025026.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7022028,
+          "name": "友納 理緒",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022028.htm"
+        },
+        {
+          "id": 7007044,
+          "name": "西田 昌司",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007044.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7022035,
+          "name": "星 北斗",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022035.htm"
+        },
+        {
+          "id": 7010050,
+          "name": "宮沢 洋一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010050.htm"
+        },
+        {
+          "id": 7012005,
+          "name": "山田 太郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7012005.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7019003,
+          "name": "石垣 のりこ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019003.htm"
+        },
+        {
+          "id": 7022009,
+          "name": "鬼木 誠",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022009.htm"
+        },
+        {
+          "id": 7019013,
+          "name": "勝部 賢志",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
+        },
+        {
+          "id": 7019017,
+          "name": "熊谷 裕人",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
+        },
+        {
+          "id": 7022021,
+          "name": "柴 愼一",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022021.htm"
+        },
+        {
+          "id": 7010036,
+          "name": "徳永 エリ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010036.htm"
+        },
+        {
+          "id": 7019042,
+          "name": "上田 清司",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019042.htm"
+        },
+        {
+          "id": 7025016,
+          "name": "かごしま 彰宏",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025016.htm"
+        },
+        {
+          "id": 7025048,
+          "name": "原田 秀一",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025048.htm"
+        },
+        {
+          "id": 7010003,
+          "name": "秋野 公造",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010003.htm"
+        },
+        {
+          "id": 7025018,
+          "name": "川村 雄大",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025018.htm"
+        },
+        {
+          "id": 7025047,
+          "name": "原田 大二郎",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025047.htm"
+        },
+        {
+          "id": 7016003,
+          "name": "浅田 均",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016003.htm"
+        },
+        {
+          "id": 7022016,
+          "name": "串田 誠一",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022016.htm"
+        },
+        {
+          "id": 7025004,
+          "name": "安藤 裕",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025004.htm"
+        },
+        {
+          "id": 7025030,
+          "name": "塩入 清香",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025030.htm"
+        },
+        {
+          "id": 7025054,
+          "name": "松田 学",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025054.htm"
+        },
+        {
+          "id": 7001001,
+          "name": "大門 実紀史",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001001.htm"
+        },
+        {
+          "id": 7007017,
+          "name": "大島 九州男",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
+        }
+      ]
+    },
+    {
+      "id": "0804",
+      "name": "国際問題に関する調査会",
+      "category": "調査会・審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0804.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7019023,
+          "name": "鈴木 宗男",
+          "role": "会長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019023.htm"
+        },
+        {
+          "id": 7019020,
+          "name": "塩村 あやか",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019020.htm"
+        },
+        {
+          "id": 7025048,
+          "name": "原田 秀一",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025048.htm"
+        },
+        {
+          "id": 7025013,
+          "name": "大津 力",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025013.htm"
+        },
+        {
+          "id": 7022012,
+          "name": "梶原 大介",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022012.htm"
+        },
+        {
+          "id": 7025034,
+          "name": "鈴木 大地",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025034.htm"
+        },
+        {
+          "id": 7022033,
+          "name": "藤井 一博",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022033.htm"
+        },
+        {
+          "id": 7022035,
+          "name": "星 北斗",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022035.htm"
+        },
+        {
+          "id": 7025062,
+          "name": "若井 敦子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7022023,
+          "name": "高木 真理",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022023.htm"
+        },
+        {
+          "id": 7022037,
+          "name": "三上 えり",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022037.htm"
+        },
+        {
+          "id": 7025060,
+          "name": "山田 吉彦",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025060.htm"
+        },
+        {
+          "id": 7017001,
+          "name": "竹内 真二",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7017001.htm"
+        },
+        {
+          "id": 7010052,
+          "name": "横山 信一",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010052.htm"
+        },
+        {
+          "id": 7016009,
+          "name": "石井 苗子",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016009.htm"
+        },
+        {
+          "id": 7025019,
+          "name": "石 平",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025019.htm"
+        },
+        {
+          "id": 7025033,
+          "name": "杉本 純子",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025033.htm"
+        },
+        {
+          "id": 7025008,
+          "name": "伊勢崎 賢治",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025008.htm"
+        },
+        {
+          "id": 7025027,
+          "name": "高良 沙哉",
+          "role": "委員",
+          "party": "沖縄",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025027.htm"
+        }
+      ]
+    },
+    {
+      "id": "0805",
+      "name": "国民生活・経済に関する調査会",
+      "category": "調査会・審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0805.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7001037,
+          "name": "野上 浩太郎",
+          "role": "会長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001037.htm"
+        },
+        {
+          "id": 7022018,
+          "name": "小林 一大",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022018.htm"
+        },
+        {
+          "id": 7022041,
+          "name": "山本 佐知子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022041.htm"
+        },
+        {
+          "id": 7025055,
+          "name": "水野 孝一",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025055.htm"
+        },
+        {
+          "id": 7022029,
+          "name": "中条 きよし",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022029.htm"
+        },
+        {
+          "id": 7025056,
+          "name": "宮出 千慧",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025056.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7010013,
+          "name": "上野 通子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010013.htm"
+        },
+        {
+          "id": 7025017,
+          "name": "かまやち 敏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025017.htm"
+        },
+        {
+          "id": 7025026,
+          "name": "小林 孝一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025026.htm"
+        },
+        {
+          "id": 7022030,
+          "name": "永井 学",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022030.htm"
+        },
+        {
+          "id": 7022019,
+          "name": "古賀 千景",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022019.htm"
+        },
+        {
+          "id": 7025023,
+          "name": "小島 とも子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025023.htm"
+        },
+        {
+          "id": 7025059,
+          "name": "山内 佳菜子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025059.htm"
+        },
+        {
+          "id": 7025011,
+          "name": "江原 くみ子",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025011.htm"
+        },
+        {
+          "id": 7016020,
+          "name": "里見 隆治",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016020.htm"
+        },
+        {
+          "id": 7016036,
+          "name": "三浦 信祐",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016036.htm"
+        },
+        {
+          "id": 7022002,
+          "name": "青島 健太",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022002.htm"
+        },
+        {
+          "id": 7025031,
+          "name": "白川 容子",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025031.htm"
+        },
+        {
+          "id": 7025032,
+          "name": "尾辻 朋実",
+          "role": "委員",
+          "party": "みら",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025032.htm"
+        }
+      ]
+    },
+    {
+      "id": "0821",
+      "name": "資源エネルギー・持続可能社会に関する調査会",
+      "category": "調査会・審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0821.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010053,
+          "name": "吉田 忠智",
+          "role": "会長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010053.htm"
+        },
+        {
+          "id": 7022028,
+          "name": "友納 理緒",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022028.htm"
+        },
+        {
+          "id": 7019034,
+          "name": "本田 顕子",
+          "role": "理事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019034.htm"
+        },
+        {
+          "id": 7025052,
+          "name": "福士 珠美",
+          "role": "理事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025052.htm"
+        },
+        {
+          "id": 7025051,
+          "name": "平戸 航太",
+          "role": "理事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025051.htm"
+        },
+        {
+          "id": 7025047,
+          "name": "原田 大二郎",
+          "role": "理事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025047.htm"
+        },
+        {
+          "id": 7022036,
+          "name": "松野 明美",
+          "role": "理事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022036.htm"
+        },
+        {
+          "id": 7025024,
+          "name": "後藤 翔太",
+          "role": "理事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025024.htm"
+        },
+        {
+          "id": 7013006,
+          "name": "井上 義行",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013006.htm"
+        },
+        {
+          "id": 7013001,
+          "name": "江島 潔",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013001.htm"
+        },
+        {
+          "id": 7025021,
+          "name": "見坂 茂範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025021.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7025049,
+          "name": "東野 秀樹",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025049.htm"
+        },
+        {
+          "id": 7025057,
+          "name": "宮本 和宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
+        },
+        {
+          "id": 7025022,
+          "name": "郡山 りょう",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025022.htm"
+        },
+        {
+          "id": 7019040,
+          "name": "横沢 高徳",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
+        },
+        {
+          "id": 7025015,
+          "name": "奥村 祥大",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025015.htm"
+        },
+        {
+          "id": 7016011,
+          "name": "岩渕 友",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016011.htm"
+        },
+        {
+          "id": 7025050,
+          "name": "百田 尚樹",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025050.htm"
+        },
+        {
+          "id": 7025006,
+          "name": "ラサール石井",
+          "role": "委員",
+          "party": "社民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025006.htm"
+        }
+      ]
+    },
+    {
+      "id": "0905",
+      "name": "憲法審査会",
+      "category": "憲法審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0905.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7007041,
+          "name": "長浜 博行",
+          "role": "会長",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007041.htm"
+        },
+        {
+          "id": 7004012,
+          "name": "岡田 直樹",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004012.htm"
+        },
+        {
+          "id": 7013019,
+          "name": "北村 経夫",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013019.htm"
+        },
+        {
+          "id": 7013021,
+          "name": "古賀 友一郎",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013021.htm"
+        },
+        {
+          "id": 7022020,
+          "name": "古庄 玄知",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022020.htm"
+        },
+        {
+          "id": 7010024,
+          "name": "小西 洋之",
+          "role": "幹事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010024.htm"
+        },
+        {
+          "id": 7019042,
+          "name": "上田 清司",
+          "role": "幹事",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019042.htm"
+        },
+        {
+          "id": 7004036,
+          "name": "谷合 正明",
+          "role": "幹事",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004036.htm"
+        },
+        {
+          "id": 7016014,
+          "name": "片山 大介",
+          "role": "幹事",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016014.htm"
+        },
+        {
+          "id": 7025003,
+          "name": "安達 悠司",
+          "role": "幹事",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025003.htm"
+        },
+        {
+          "id": 7025010,
+          "name": "いんどう 周作",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025010.htm"
+        },
+        {
+          "id": 7022007,
+          "name": "臼井 正一",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022007.htm"
+        },
+        {
+          "id": 7019011,
+          "name": "加田 裕之",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019011.htm"
+        },
+        {
+          "id": 7025017,
+          "name": "かまやち 敏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025017.htm"
+        },
+        {
+          "id": 7025037,
+          "name": "出川 桃子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025037.htm"
+        },
+        {
+          "id": 7025043,
+          "name": "西田 英範",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025043.htm"
+        },
+        {
+          "id": 7013044,
+          "name": "馬場 成志",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013044.htm"
+        },
+        {
+          "id": 7025053,
+          "name": "福山 守",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025053.htm"
+        },
+        {
+          "id": 7013049,
+          "name": "舞立 昇治",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013049.htm"
+        },
+        {
+          "id": 7016035,
+          "name": "松川 るい",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016035.htm"
+        },
+        {
+          "id": 7025057,
+          "name": "宮本 和宏",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
+        },
+        {
+          "id": 7022041,
+          "name": "山本 佐知子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022041.htm"
+        },
+        {
+          "id": 7025062,
+          "name": "若井 敦子",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
+        },
+        {
+          "id": 7022043,
+          "name": "若林 洋平",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
+        },
+        {
+          "id": 7025063,
+          "name": "脇 雅昭",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025063.htm"
+        },
+        {
+          "id": 7019006,
+          "name": "打越 さく良",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
+        },
+        {
+          "id": 7019016,
+          "name": "岸 真紀子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019016.htm"
+        },
+        {
+          "id": 7016015,
+          "name": "木戸口 英司",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
+        },
+        {
+          "id": 7016023,
+          "name": "杉尾 秀哉",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016023.htm"
+        },
+        {
+          "id": 7022025,
+          "name": "辻元 清美",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022025.htm"
+        },
+        {
+          "id": 7025002,
+          "name": "足立 康史",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025002.htm"
+        },
+        {
+          "id": 7007022,
+          "name": "川合 孝典",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007022.htm"
+        },
+        {
+          "id": 7025025,
+          "name": "後藤 斎",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025025.htm"
+        },
+        {
+          "id": 7025060,
+          "name": "山田 吉彦",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025060.htm"
+        },
+        {
+          "id": 7016005,
+          "name": "伊藤 孝江",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016005.htm"
+        },
+        {
+          "id": 7025029,
+          "name": "佐々木 雅文",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025029.htm"
+        },
+        {
+          "id": 7025036,
+          "name": "司 隆史",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025036.htm"
+        },
+        {
+          "id": 7016003,
+          "name": "浅田 均",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016003.htm"
+        },
+        {
+          "id": 7022016,
+          "name": "串田 誠一",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022016.htm"
+        },
+        {
+          "id": 7013050,
+          "name": "松沢 成文",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013050.htm"
+        },
+        {
+          "id": 7025030,
+          "name": "塩入 清香",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025030.htm"
+        },
+        {
+          "id": 7025056,
+          "name": "宮出 千慧",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025056.htm"
+        },
+        {
+          "id": 7016042,
+          "name": "山添 拓",
+          "role": "委員",
+          "party": "共産",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016042.htm"
+        },
+        {
+          "id": 7025012,
+          "name": "奥田 ふみよ",
+          "role": "委員",
+          "party": "い党",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025012.htm"
+        },
+        {
+          "id": 7025050,
+          "name": "百田 尚樹",
+          "role": "委員",
+          "party": "保守",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025050.htm"
+        }
+      ]
+    },
+    {
+      "id": "0906",
+      "name": "情報監視審査会",
+      "category": "情報監視審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0906.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7010050,
+          "name": "宮沢 洋一",
+          "role": "会長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010050.htm"
+        },
+        {
+          "id": 5998003,
+          "name": "浅尾 慶一郎",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998003.htm"
+        },
+        {
+          "id": 7019005,
+          "name": "岩本 剛人",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019005.htm"
+        },
+        {
+          "id": 7001047,
+          "name": "森 ゆうこ",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
+        },
+        {
+          "id": 7016006,
+          "name": "伊藤 孝恵",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016006.htm"
+        },
+        {
+          "id": 7010003,
+          "name": "秋野 公造",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010003.htm"
+        },
+        {
+          "id": 7025040,
+          "name": "佐々木 りえ",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025040.htm"
+        },
+        {
+          "id": 7025038,
+          "name": "岩本 麻奈",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025038.htm"
+        }
+      ]
+    },
+    {
+      "id": "0901",
+      "name": "政治倫理審査会",
+      "category": "政治倫理審査会",
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0901.htm",
+      "asOf": "2026-12-06",
+      "members": [
+        {
+          "id": 7004056,
+          "name": "松下 新平",
+          "role": "会長",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004056.htm"
+        },
+        {
+          "id": 7013044,
+          "name": "馬場 成志",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013044.htm"
+        },
+        {
+          "id": 7013049,
+          "name": "舞立 昇治",
+          "role": "幹事",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013049.htm"
+        },
+        {
+          "id": 7022009,
+          "name": "鬼木 誠",
+          "role": "幹事",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022009.htm"
+        },
+        {
+          "id": 7010001,
+          "name": "青木 一彦",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010001.htm"
+        },
+        {
+          "id": 7013032,
+          "name": "滝波 宏文",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013032.htm"
+        },
+        {
+          "id": 7010043,
+          "name": "長谷川 岳",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010043.htm"
+        },
+        {
+          "id": 7004057,
+          "name": "松村 祥史",
+          "role": "委員",
+          "party": "自民",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004057.htm"
+        },
+        {
+          "id": 7013054,
+          "name": "森本 真治",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013054.htm"
+        },
+        {
+          "id": 7004060,
+          "name": "蓮舫",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004060.htm"
+        },
+        {
+          "id": 7016006,
+          "name": "伊藤 孝恵",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016006.htm"
+        },
+        {
+          "id": 7007052,
+          "name": "舟山 康江",
+          "role": "委員",
+          "party": "民主",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007052.htm"
+        },
+        {
+          "id": 7013046,
+          "name": "平木 大作",
+          "role": "委員",
+          "party": "公明",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013046.htm"
+        },
+        {
+          "id": 7025014,
+          "name": "岡崎 太",
+          "role": "委員",
+          "party": "維新",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025014.htm"
+        },
+        {
+          "id": 7025054,
+          "name": "松田 学",
+          "role": "委員",
+          "party": "参政",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025054.htm"
+        }
+      ]
+    }
+  ]
+}

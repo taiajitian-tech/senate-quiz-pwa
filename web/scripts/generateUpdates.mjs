@@ -1,3 +1,4 @@
+import { compareCommitteeRecords } from './committeeChanges.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -103,7 +104,7 @@ function normalizeRecord(value, index, target) {
   };
 }
 
-function readArrayFromGit(relPath) {
+function readArrayFromGit(relPath, arrayOnly = true) {
   try {
     const sha = execSync(
       'git log -1 --format="%H" -- web/public/data/updates.json',
@@ -115,7 +116,7 @@ function readArrayFromGit(relPath) {
       { cwd: path.resolve(WEB_DIR, '..'), encoding: 'utf8', stdio: ['pipe','pipe','pipe'] }
     );
     const parsed = JSON.parse(data);
-    return Array.isArray(parsed) ? parsed : null;
+    return !arrayOnly || Array.isArray(parsed) ? parsed : null;
   } catch {
     return null;
   }
@@ -399,12 +400,22 @@ export function prepareManualNotices(items, previousItems, generatedAt) {
 async function main() {
   const generatedAt = new Date().toISOString();
   const results = TARGETS.map(compareTarget);
+  const committeePath = path.resolve(DATA_DIR, 'senate-committees.json');
+  const committeeSnapshot = path.resolve(PREV_DIR, 'senate-committees.json');
+  const previousCommittees = fs.existsSync(committeeSnapshot)
+    ? JSON.parse(fs.readFileSync(committeeSnapshot, 'utf8'))
+    : readArrayFromGit('web/public/data/senate-committees.json', false);
+  const committeeItems = fs.existsSync(committeePath)
+    ? compareCommitteeRecords(previousCommittees, JSON.parse(fs.readFileSync(committeePath, 'utf8')))
+    : [];
   const items = results.flatMap((result) => result.items);
+
   const itemsWithReasons = await mapWithConcurrency(
     items,
     async (item, index) => (index < NEWS_REASON_LIMIT ? fetchReasonForItem(item) : item),
     NEWS_CONCURRENCY,
   );
+  itemsWithReasons.push(...committeeItems);
   const summaries = results
     .map((result) => ({
       target: result.target,
@@ -415,6 +426,8 @@ async function main() {
       total: result.counts.added + result.counts.removed + result.counts.changed,
     }))
     .filter((result) => result.total > 0);
+
+  if (committeeItems.length) summaries.push({ target: 'senateCommittees', label: '参議院の委員会', added: committeeItems.filter(i => i.type === 'added').length, removed: committeeItems.filter(i => i.type === 'removed').length, changed: committeeItems.filter(i => i.type === 'changed').length, total: committeeItems.length });
 
   const rawManualNotices = (() => {
     try {

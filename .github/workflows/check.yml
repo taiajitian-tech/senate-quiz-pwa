@@ -45,5 +45,8 @@ jobs:
       - name: Test learning selection
         run: node --test scripts/learningSelection.test.mjs
 
+      - name: Test Senate committees
+        run: node --test scripts/senateCommittees.test.mjs
+
       - name: Build
         run: npm run build

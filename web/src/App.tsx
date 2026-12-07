@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Learn from "./components/Learn";
+import CommitteesView from "./components/CommitteesView";
 import SenatorList from "./components/SenatorList";
 import StatsView from "./components/StatsView";
 import BackupView from "./components/BackupView";
@@ -11,7 +12,7 @@ import UpdatesView from "./components/UpdatesView";
 import PrintCardsView from "./components/PrintCardsView";
 import { getAvailableTargets, type AppMode, type Target } from "./components/data";
 
-type Screen = "title" | "learn" | "reverse" | "review" | "autoplay" | "stats" | "list" | "backup" | "updates" | "print";
+type Screen = "title" | "learn" | "reverse" | "review" | "autoplay" | "stats" | "list" | "backup" | "updates" | "print" | "committees";
 
 type ListJump = {
   target: Target;
@@ -21,6 +22,7 @@ type ListJump = {
 
 export default function App() {
   const [screen, setScreen] = useState<Screen>("title");
+  const [committeeReturn, setCommitteeReturn] = useState<"title" | "list">("title");
   const [appMode, setAppMode] = useState<AppMode>("basic");
   const [target, setTarget] = useState<Target>("senators");
   const [searchQuery, setSearchQuery] = useState("");
@@ -71,11 +73,14 @@ export default function App() {
         onOpenAutoplay={() => setScreen("autoplay")}
         onOpenStats={() => setScreen("stats")}
         onOpenList={() => openList()}
+        onOpenCommittees={() => { setCommitteeReturn("title"); setScreen("committees"); }}
         onOpenBackup={() => setScreen("backup")}
         onOpenUpdates={() => setScreen("updates")}
         onOpenPrint={() => setScreen("print")}
       />
     );
+  } else if (screen === "committees") {
+    content = <CommitteesView onBack={() => setScreen(committeeReturn)} />;
   } else if (screen === "stats") {
     content = <StatsView appMode={appMode} target={target} onBack={() => setScreen("title")} />;
   } else if (screen === "list") {
@@ -87,6 +92,7 @@ export default function App() {
         searchQuery={searchQuery}
         onChangeSearchQuery={setSearchQuery}
         onBack={() => setScreen("title")}
+        onOpenCommittees={() => { setCommitteeReturn("list"); setScreen("committees"); }}
         focusPersonName={listJump && listJump.target === target ? listJump.name : undefined}
         focusNonce={listJump && listJump.target === target ? listJump.nonce : undefined}
       />

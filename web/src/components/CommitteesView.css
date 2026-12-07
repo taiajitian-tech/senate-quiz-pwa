@@ -1,0 +1,17 @@
+.committees-page { max-width: 960px; margin: 0 auto; padding: 20px 16px 48px; color: #243342; }
+.committees-page h1 { font-size: 26px; margin: 20px 0 8px; }
+.committees-page h2 { font-size: 22px; overflow-wrap: anywhere; margin-bottom: 6px; }
+.committees-page button { background: white; border: 1px solid #aeb9c5; border-radius: 10px; padding: 10px 16px; min-height: 44px; }
+.committees-page select, .committees-page input { box-sizing: border-box; display: block; width: 100%; padding: 12px; font-size: 16px; border: 1px solid #aeb9c5; border-radius: 10px; background: white; color: inherit; margin: 6px 0 16px; }
+.committees-page label { font-weight: 700; }
+.committees-page a { color: #155bb3; }
+.committees-date, .committees-note { font-size: 14px; color: #526273; }
+.committees-summary { margin: 12px 0; font-weight: 700; }
+.committees-members { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 12px; list-style: none; padding: 0; }
+.committees-member { display: flex; align-items: flex-start; gap: 14px; padding: 14px; border: 1px solid #d7dfe7; background: white; border-radius: 12px; }
+.committees-member > :first-child { flex-shrink: 0; }
+.committees-member-info { min-width: 0; overflow-wrap: anywhere; font-size: 14px; line-height: 1.65; }
+.committees-name { font-size: 20px; font-weight: 800; }
+.committees-kana { color: #526273; font-size: 13px; }
+.committees-role { display: inline-block; background: #edf1f5; border-radius: 5px; padding: 1px 8px; font-size: 12px; }
+.committees-officer { background: #e4efff; color: #174d92; font-weight: 700; }

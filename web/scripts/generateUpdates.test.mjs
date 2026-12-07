@@ -49,9 +49,12 @@ test('direct roster edits publish every change and no-change checks do not repea
     fs.mkdirSync(data, { recursive: true });
     fs.mkdirSync(path.join(web, 'scripts'));
     fs.copyFileSync(new URL('./generateUpdates.mjs', import.meta.url), path.join(web, 'scripts/generateUpdates.mjs'));
+    fs.copyFileSync(new URL('./committeeChanges.mjs', import.meta.url), path.join(web, 'scripts/committeeChanges.mjs'));
     const write = (name, value) => fs.writeFileSync(path.join(data, name), JSON.stringify(value));
     for (const name of ['senators', 'representatives', 'vice-ministers', 'parliamentary-secretaries', 'councilors-officers', 'house-officers', 'manual-notices']) write(`${name}.json`, []);
     const before = Array.from({ length: 85 }, (_, i) => ({ id: i + 1, name: `テスト${i}`, group: '旧役職' }));
+    const committees = { committees: [{ id: '0063', name: '内閣委員会', sourceUrl: 'https://www.sangiin.go.jp/', asOf: '2026-12-06', members: [{ id: 1, name: '委員 太郎', role: '委員', party: '自民' }] }] };
+    write('senate-committees.json', committees);
     write('ministers.json', before);
     write('updates.json', { generatedAt: '2026-10-01T00:00:00Z', items: [], totalChanges: 0 });
     const git = (...args) => execFileSync('git', args, { cwd: root, stdio: 'pipe' });
@@ -76,6 +79,18 @@ test('direct roster edits publish every change and no-change checks do not repea
     assert.equal(third.items.length, 86);
     assert.ok(third.items.some(item => item.name === '新しい案内' && item.id && item.detectedAt));
     assert.deepEqual(third.items.filter(item => item.target !== 'notice'), first.items);
+    git('add', '.'); git('commit', '-m', 'Publish manual notice');
+    committees.committees[0].members[0].role = '理事';
+    write('senate-committees.json', committees);
+    git('add', '.'); git('commit', '-m', 'Committee role change');
+    const fourth = run();
+    assert.equal(fourth.items.length, 87);
+    assert.equal(fourth.totalChanges, 1);
+    const committeeNotice = fourth.items.find(item => item.target === 'senateCommittees');
+    assert.ok(committeeNotice.headline.includes('内閣委員会'));
+    assert.deepEqual(committeeNotice.changes[0], { field: 'membership', label: '委員会での役職', before: '委員', after: '理事' });
+    git('add', '.'); git('commit', '-m', 'Publish committee notice');
+    assert.deepEqual(run().items, fourth.items);
   } finally {
     fs.rmSync(root, { recursive: true, force: true });
   }

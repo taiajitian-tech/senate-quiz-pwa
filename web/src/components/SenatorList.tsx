@@ -27,6 +27,7 @@ type Props = {
   searchQuery: string;
   onChangeSearchQuery: (query: string) => void;
   onBack: () => void;
+  onOpenCommittees?: () => void;
   focusPersonName?: string;
   focusNonce?: number;
 };
@@ -417,6 +418,7 @@ export default function SenatorList(props: Props) {
           </div>
         ) : null}
         <div style={styles.sub}>{targetLabels[props.target]}</div>
+        {props.onOpenCommittees && <button type="button" style={styles.backBtn} onClick={props.onOpenCommittees}>参議院の委員会ごとに見る</button>}
         {supportsPartyFilter ? (
           <div style={styles.partyPanel}>
             <div style={styles.partyPanelHeader}>
