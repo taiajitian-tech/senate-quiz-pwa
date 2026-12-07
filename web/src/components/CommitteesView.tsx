@@ -10,6 +10,19 @@ type ViewMode = 'list' | 'compact';
 type Roster = { committees: Committee[] };
 const normalize = (text: string) => text.normalize('NFKC').replace(/\s/gu, '').replace(/[ァ-ヶ]/gu, char => String.fromCharCode(char.charCodeAt(0) - 0x60)).toLowerCase();
 
+export function CommitteePicker({ committees, selectedId, onSelect }: { committees: Committee[]; selectedId: string; onSelect: (id: string) => void }) {
+  const categories = useMemo(() => [...new Set(committees.map(c => c.category))], [committees]);
+  return <section className="committees-picker" id="committee-picker" aria-labelledby="committee-picker-title">
+    <h2 id="committee-picker-title">委員会を選択</h2>
+    {categories.map(category => <div key={category} className="committees-choice-group">
+      <h3>{category}</h3>
+      <div className="committees-choices">
+        {committees.filter(c => c.category === category).map(c => <button key={c.id} type="button" className="committees-choice" aria-pressed={selectedId === c.id} onClick={() => onSelect(c.id)}>{c.name}（{c.members.length}人）</button>)}
+      </div>
+    </div>)}
+  </section>;
+}
+
 export function CommitteeMembers({ committee, people, query, viewMode = 'list' }: { committee: Committee; people: Person[]; query: string; viewMode?: ViewMode }) {
   const [selected, setSelected] = useState<Member | null>(null);
   const byId = new Map(people.map(person => [person.id, person]));
@@ -89,7 +102,6 @@ export default function CommitteesView({ onBack }: { onBack: () => void }) {
     })();
     return () => { cancelled = true; };
   }, [retry]);
-  const categories = useMemo(() => [...new Set(roster?.committees.map(c => c.category) || [])], [roster]);
   const committee = roster?.committees.find(c => c.id === selectedId) || roster?.committees[0];
   return <main className="committees-page">
     <button type="button" onClick={onBack}>戻る</button>
@@ -98,13 +110,21 @@ export default function CommitteesView({ onBack }: { onBack: () => void }) {
     {error ? <div role="alert"><p>名簿を読み込めませんでした。通信状況を確認してください。</p><button type="button" onClick={() => { setError(false); setRetry(value => value + 1); }}>もう一度読み込む</button></div>
       : !committee ? <p role="status">名簿を読み込み中…</p>
       : <>
-        <label htmlFor="committee-select">委員会・調査会・審査会</label>
-        <select id="committee-select" value={committee.id} onChange={event => { setSelectedId(event.target.value); setQuery(''); }}>
-          {categories.map(category => <optgroup key={category} label={category}>
-            {roster?.committees.filter(c => c.category === category).map(c => <option key={c.id} value={c.id}>{c.name}（{c.members.length}人）</option>)}
-          </optgroup>)}
-        </select>
-        <h2>{committee.name}</h2>
+        <CommitteePicker committees={roster?.committees || []} selectedId={committee.id} onSelect={id => {
+          setSelectedId(id);
+          setQuery('');
+          requestAnimationFrame(() => {
+            const heading = document.getElementById('committee-members-heading');
+            heading?.focus({ preventScroll: true });
+            heading?.scrollIntoView({ block: 'start' });
+          });
+        }} />
+        <h2 id="committee-members-heading" tabIndex={-1}>{committee.name}</h2>
+        <button type="button" className="committees-reselect" onClick={() => {
+          const picker = document.getElementById('committee-picker');
+          picker?.querySelector<HTMLButtonElement>('button[aria-pressed="true"]')?.focus({ preventScroll: true });
+          picker?.scrollIntoView({ block: 'start' });
+        }}>委員会を選び直す</button>
         <p className="committees-date">{committee.asOf.replace(/-/gu, '/')} 現在 · <a href={committee.sourceUrl} target="_blank" rel="noreferrer">参議院公式名簿</a></p>
         <p className="committees-note">大臣・副大臣などの役職者も、所属していれば表示します。</p>
         <label htmlFor="committee-search">この委員会の中を検索</label>

@@ -53,7 +53,7 @@ test('all current members match the complete Senate roster, including role holde
 });
 
 await build({ entryPoints: [new URL('../src/components/CommitteesView.tsx', import.meta.url).pathname], outfile: new URL('../.cache/committees-view-test.mjs', import.meta.url).pathname, bundle: true, platform: 'node', format: 'esm', packages: 'external', jsx: 'automatic', loader: { '.css': 'empty' }, define: { 'import.meta.env.BASE_URL': '"/"' } });
-const { CommitteeMembers } = await import('../.cache/committees-view-test.mjs');
+const { CommitteeMembers, CommitteePicker } = await import('../.cache/committees-view-test.mjs');
 test('cards show every role and kana search, retaining unmatched members', () => {
   const c = data([member, { ...member, id: 2, name: '新任 花子', role: '委員', party: '立憲' }]).committees[0];
   const people = [{ ...member, kana: 'わたなべたけゆき', images: ['https://example.com/photo.jpg'], party: '自由民主党', district: '岐阜' }];
@@ -75,4 +75,15 @@ test('compact view keeps the full filtered membership as tappable small cards', 
   assert.equal((html.match(/class="committees-compact-card"/gu) || []).length, 2);
   assert.ok(html.includes('新任 花子・理事の詳細'));
   assert.equal((render('新任').match(/class="committees-compact-card"/gu) || []).length, 1);
+});
+
+
+test('committee selection lists every committee as a grouped button with a selected state', () => {
+  const current = JSON.parse(fs.readFileSync(new URL('../public/data/senate-committees.json', import.meta.url)));
+  const html = renderToStaticMarkup(createElement(CommitteePicker, { committees: current.committees, selectedId: '0073', onSelect: () => {} }));
+  assert.equal((html.match(/class="committees-choice"/gu) || []).length, current.committees.length);
+  assert.equal((html.match(/aria-pressed="true"/gu) || []).length, 1);
+  for (const committee of current.committees) assert.ok(html.includes(committee.name), committee.name);
+  assert.ok(html.includes('常任委員会') && html.includes('特別委員会') && html.includes('憲法審査会'));
+  assert.ok(!html.includes('<select'));
 });
