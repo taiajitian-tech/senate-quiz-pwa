@@ -65,3 +65,14 @@ test('cards show every role and kana search, retaining unmatched members', () =>
   assert.ok(!render('ワタナベ').includes('新任 花子'));
   assert.ok(render('存在しない').includes('該当する委員はいません'));
 });
+
+
+test('compact view keeps the full filtered membership as tappable small cards', () => {
+  const committee = data([member, { ...member, id: 2, name: '新任 花子', role: '理事' }]).committees[0];
+  const render = query => renderToStaticMarkup(createElement(CommitteeMembers, { committee, people: [], query, viewMode: 'compact' }));
+  const html = render('');
+  assert.ok(html.includes('committees-members-compact'));
+  assert.equal((html.match(/class="committees-compact-card"/gu) || []).length, 2);
+  assert.ok(html.includes('新任 花子・理事の詳細'));
+  assert.equal((render('新任').match(/class="committees-compact-card"/gu) || []).length, 1);
+});

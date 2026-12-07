@@ -1,26 +1,39 @@
 import { useEffect, useMemo, useState } from 'react';
 import { loadPersonsForTarget, type Person } from './data';
+import HelpModal from './HelpModal';
 import SafeImage from './SafeImage';
 import './CommitteesView.css';
 
 type Member = { id: number; name: string; role: string; party: string; profileUrl: string };
 type Committee = { id: string; name: string; category: string; asOf: string; sourceUrl: string; members: Member[] };
+type ViewMode = 'list' | 'compact';
 type Roster = { committees: Committee[] };
 const normalize = (text: string) => text.normalize('NFKC').replace(/\s/gu, '').replace(/[ァ-ヶ]/gu, char => String.fromCharCode(char.charCodeAt(0) - 0x60)).toLowerCase();
 
-export function CommitteeMembers({ committee, people, query }: { committee: Committee; people: Person[]; query: string }) {
+export function CommitteeMembers({ committee, people, query, viewMode = 'list' }: { committee: Committee; people: Person[]; query: string; viewMode?: ViewMode }) {
+  const [selected, setSelected] = useState<Member | null>(null);
   const byId = new Map(people.map(person => [person.id, person]));
   const members = committee.members.filter(member => {
     const person = byId.get(member.id);
     const text = normalize([member.name, member.role, member.party, person?.name, person?.kana, person?.party, person?.district].join(' '));
     return query.trim().split(/\s+/u).every(word => text.includes(normalize(word)));
   });
+  const selectedPerson = selected ? byId.get(selected.id) : undefined;
+  const compact = viewMode === 'compact';
   return <>
     <div className="committees-summary" role="status">{query.trim() ? `${members.length}人表示 ／ ` : ''}委員数 {committee.members.length}人</div>
-    {members.length === 0 ? <p>該当する委員はいません。</p> : <ul className="committees-members">
+    {members.length === 0 ? <p>該当する委員はいません。</p> : <ul className={`committees-members${compact ? ' committees-members-compact' : ''}`}>
       {members.map(member => {
         const person = byId.get(member.id);
         const photo = person?.images[0] || `https://www.sangiin.go.jp/japanese/joho1/kousei/giin/photo/g${member.id}.jpg`;
+        if (compact) return <li key={member.id}>
+          <button type="button" className="committees-compact-card" onClick={() => setSelected(member)} aria-label={`${person?.name || member.name}・${member.role}の詳細`}>
+            <div className="committees-compact-photo"><SafeImage key={photo} src={photo} alt={`${person?.name || member.name}の顔写真`} style={{ width: '100%', height: '100%', objectFit: 'contain' }} fallbackStyle={{ fontSize: 12, color: '#777' }} /></div>
+            <div className="committees-compact-name">{person?.name || member.name}</div>
+            <div className="committees-compact-role">{member.role}</div>
+            <div className="committees-compact-party">{member.party}</div>
+          </button>
+        </li>;
         return <li key={member.id} className="committees-member">
           <SafeImage key={photo} src={photo} alt={`${person?.name || member.name}の顔写真`} style={{ width: 92, height: 120, objectFit: 'contain', background: '#f3f5f7', borderRadius: 8 }} fallbackStyle={{ width: 92, height: 120, display: 'grid', placeItems: 'center', background: '#f3f5f7', borderRadius: 8 }} />
           <div className="committees-member-info">
@@ -34,6 +47,17 @@ export function CommitteeMembers({ committee, people, query }: { committee: Comm
         </li>;
       })}
     </ul>}
+    <HelpModal open={selected !== null} onClose={() => setSelected(null)} title={selectedPerson?.name || selected?.name || '委員の詳細'}>
+      {selected && <div className="committees-detail">
+        <SafeImage key={selected.id} src={selectedPerson?.images[0] || `https://www.sangiin.go.jp/japanese/joho1/kousei/giin/photo/g${selected.id}.jpg`} alt={selectedPerson?.name || selected.name} style={{ width: '100%', maxHeight: '38vh', objectFit: 'contain' }} />
+        <h2>{selectedPerson?.name || selected.name}</h2>
+        {selectedPerson?.kana && <p>{selectedPerson.kana}</p>}
+        <p>{committee.name}：{selected.role}</p>
+        <p>会派：{selected.party}</p>
+        {selectedPerson?.district && <p>選挙区：{selectedPerson.district}</p>}
+        <a href={selected.profileUrl} target="_blank" rel="noopener noreferrer">公式プロフィール</a>
+      </div>}
+    </HelpModal>
   </>;
 }
 
@@ -41,6 +65,7 @@ export default function CommitteesView({ onBack }: { onBack: () => void }) {
   const [roster, setRoster] = useState<Roster | null>(null);
   const [people, setPeople] = useState<Person[]>([]);
   const [selectedId, setSelectedId] = useState('');
+  const [viewMode, setViewMode] = useState<ViewMode>('compact');
   const [query, setQuery] = useState('');
   const [error, setError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -84,7 +109,12 @@ export default function CommitteesView({ onBack }: { onBack: () => void }) {
         <p className="committees-note">大臣・副大臣などの役職者も、所属していれば表示します。</p>
         <label htmlFor="committee-search">この委員会の中を検索</label>
         <input id="committee-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="名前・ふりがな・会派・役職" />
-        <CommitteeMembers committee={committee} people={people} query={query} />
+        <div className="committees-view-switch" role="group" aria-label="表示方法">
+          <button type="button" aria-pressed={viewMode === 'list'} onClick={() => setViewMode('list')}>通常</button>
+          <button type="button" aria-pressed={viewMode === 'compact'} onClick={() => setViewMode('compact')}>小アイコン</button>
+        </div>
+        {viewMode === 'compact' && <p className="committees-note">写真をタップすると、詳細と公式プロフィールを確認できます。</p>}
+        <CommitteeMembers key={committee.id} committee={committee} people={people} query={query} viewMode={viewMode} />
       </>}
   </main>;
 }

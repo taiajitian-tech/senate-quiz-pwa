@@ -18,6 +18,7 @@ import {
   type Person,
   type Target,
 } from "./data";
+import OfficialProfileLink from "./OfficialProfileLink";
 import SafeImage from "./SafeImage";
 
 type Props = {
@@ -665,6 +666,7 @@ export default function SenatorList(props: Props) {
                 fallbackText="画像なし"
               />
             </div>
+            <OfficialProfileLink person={selectedPerson} />
             <div style={styles.detailName}>{selectedPerson.name}</div>
             {selectedPerson.kana ? <div style={styles.detailKana}>{selectedPerson.kana}</div> : null}
             <div style={styles.detailGrid}>

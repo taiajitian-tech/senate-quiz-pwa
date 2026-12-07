@@ -16,7 +16,26 @@ export type Person = {
   nextElectionYear?: number;
   images: string[];
   aiGuess?: boolean;
+  profileUrl?: string;
 };
+
+// 名簿にある公式URLを優先する。参院の既存データは公式写真の識別子を利用する。
+export function getOfficialProfileUrl(person: Pick<Person, 'images' | 'profileUrl'>): string | undefined {
+  if (person.profileUrl) {
+    try {
+      const url = new URL(person.profileUrl);
+      if (url.protocol === 'https:' && (
+        (url.hostname === 'www.sangiin.go.jp' && /^\/japanese\/joho1\/kousei\/giin\/profile\/\d+\.htm$/u.test(url.pathname)) ||
+        (url.hostname === 'www.shugiin.go.jp' && /^\/internet\/itdb_giinprof\.nsf\/html\/profile\/[^/]+\.html$/u.test(url.pathname))
+      )) return url.href;
+    } catch { /* 形式が不正なURLは表示しない。 */ }
+  }
+  for (const image of person.images) {
+    const id = image.match(/^https:\/\/www\.sangiin\.go\.jp\/japanese\/joho1\/kousei\/giin\/photo\/g(\d+)\.jpg$/u)?.[1];
+    if (id) return `https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/${id}.htm`;
+  }
+  return undefined;
+}
 
 const BASIC_TARGET_LABELS: Record<Target, string> = {
   senators: "現職参議院議員",
@@ -517,6 +536,7 @@ function normalizePerson(value: unknown, index: number): Person | null {
     terms,
     nextElectionYear,
     images: safeImages,
+    profileUrl: toText(v.profileUrl) || undefined,
     aiGuess,
   };
 }

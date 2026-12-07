@@ -8,7 +8,7 @@ const output = ts.transpileModule(source, { compilerOptions: { target: ts.Script
 const { buildSearchIndex, searchPeople } = await import(`data:text/javascript;base64,${Buffer.from(output).toString('base64')}`);
 const dataSource = fs.readFileSync(new URL('../src/components/data.ts', import.meta.url), 'utf8');
 const dataOutput = ts.transpileModule(dataSource, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText;
-const { parsePersonsJson } = await import(`data:text/javascript;base64,${Buffer.from(dataOutput).toString('base64')}`);
+const { parsePersonsJson, getOfficialProfileUrl } = await import(`data:text/javascript;base64,${Buffer.from(dataOutput).toString('base64')}`);
 const person = (name, kana, extra = {}) => ({ id: 1, name, kana, images: [], ...extra });
 
 test('both chambers are searchable and overlapping minister records appear only once', () => {
@@ -43,4 +43,31 @@ test('the current full House and Senate rosters are indexed, including role hold
   }
   assert.equal(searchPeople(index, '高市').filter(item => item.person.name.includes('高市')).length, 1);
   assert.ok(searchPeople(index, '防災').some(item => item.person.name.includes('細野')));
+});
+
+
+test('every House and Senate member resolves to an official profile after normalization', () => {
+  for (const target of ['senators', 'representatives']) {
+    const raw = JSON.parse(fs.readFileSync(new URL(`../public/data/${target}.json`, import.meta.url), 'utf8'));
+    const people = parsePersonsJson(raw, target, 'basic');
+    assert.equal(people.length, raw.length);
+    for (const person of people) {
+      const url = getOfficialProfileUrl(person);
+      assert.ok(url, `${target}: ${person.name}`);
+      assert.equal(new URL(url).hostname, target === 'senators' ? 'www.sangiin.go.jp' : 'www.shugiin.go.jp');
+      if (target === 'representatives') assert.equal(url, raw.find(item => item.id === person.id).profileUrl);
+      else assert.ok(url.endsWith(`/profile/${person.id}.htm`));
+    }
+    const index = buildSearchIndex({ [target]: people });
+    assert.ok(index.every(entry => getOfficialProfileUrl(entry.person)));
+  }
+});
+
+test('official profile links do not use sequential member IDs or unofficial URLs', () => {
+  const official = 'https://www.shugiin.go.jp/internet/itdb_giinprof.nsf/html/profile/004.html';
+  assert.equal(getOfficialProfileUrl({ images: [], profileUrl: official }), official);
+  for (const profileUrl of ['javascript:alert(1)', 'https://www.shugiin.go.jp.evil.test/profile/004.html', 'https://example.com/profile/004.html', 'not a url']) {
+    assert.equal(getOfficialProfileUrl({ images: [], profileUrl }), undefined);
+  }
+  assert.equal(getOfficialProfileUrl({ id: 1, images: [] }), undefined);
 });

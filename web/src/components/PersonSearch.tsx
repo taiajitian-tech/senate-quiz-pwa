@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { loadPersonsForTarget, type Person, type Target } from './data';
 import { buildSearchIndex, searchPeople, SEARCH_TARGETS, type SearchEntry } from './memberSearchIndex';
+import OfficialProfileLink from "./OfficialProfileLink";
 import SafeImage from './SafeImage';
 import './PersonSearch.css';
 
@@ -57,6 +58,7 @@ export default function PersonSearch({ query, onChangeQuery }: Props) {
       <div className="person-search-dialog-heading"><h2 id="search-person-name">{selected.person.name}</h2><button type="button" onClick={() => dialogRef.current?.close()}>閉じる</button></div>
       <SafeImage key={selected.key} src={selected.person.images[0] || ''} alt={selected.person.name} style={{ width: '100%', maxHeight: '38vh', objectFit: 'contain' }} fallbackText="写真なし" />
       <p>{selected.person.kana}</p>
+      <OfficialProfileLink person={selected.person} />
       <dl><div><dt>所属院</dt><dd>{selected.chamber || '該当なし'}</dd></div>
         {selected.roles.length > 0 && <div><dt>役職</dt><dd>{selected.roles.join(' ／ ')}</dd></div>}
         <div><dt>政党・会派</dt><dd>{selected.party || '不明'}</dd></div>
