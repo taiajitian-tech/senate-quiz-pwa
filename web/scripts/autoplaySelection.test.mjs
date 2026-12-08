@@ -8,7 +8,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 
 const compile = file => ts.transpileModule(fs.readFileSync(new URL(file, import.meta.url), 'utf8'), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText;
 const uri = code => `data:text/javascript;base64,${Buffer.from(code).toString('base64')}`;
-const { autoPlaySelectionKey, buildAutoPlayPeople, playbackPeopleKeys, validPlaybackSequence, loadAutoPlayPeople } = await import(uri(compile('../src/components/autoplayRoster.ts')));
+const { autoPlaySelectionKey, buildAutoPlayPeople, playbackPeopleKeys, validPlaybackSequence, loadAutoPlayPeople, applyAutoPlayPortraits } = await import(uri(compile('../src/components/autoplayRoster.ts')));
 const { parsePersonsJson, getAvailableTargets } = await import(uri(compile('../src/components/data.ts')));
 const person = (id, name, extra = {}) => ({ id, name, images: [], ...extra });
 const files = { senators: 'senators', representatives: 'representatives', ministers: 'ministers', viceMinisters: 'vice-ministers', parliamentarySecretaries: 'parliamentary-secretaries', councilorsOfficersList: 'councilors-officers' };
@@ -68,4 +68,17 @@ test('selection screen offers requested role checkboxes in both modes and disabl
     assert.ok(html.includes('選択した対象を再生（2区分）'));
     assert.ok(render([]).includes('disabled=""'));
   }
+});
+
+
+test('role playback uses matching official member portraits without adding unselected people', () => {
+  const selected = [person(77, '高市 早苗', { images: ['https://www.kantei.go.jp/old.jpg'], playbackTarget: 'ministers', group: '内閣総理大臣' })];
+  const members = [person(1, '高市早苗', { images: ['https://www.shugiin.go.jp/official.jpg'] }), person(2, '別の議員', { images: ['https://example.com/other.jpg'] })];
+  const result = applyAutoPlayPortraits(selected, members);
+  assert.equal(result.length, 1);
+  assert.equal(result[0].images[0], members[0].images[0]);
+  assert.equal(result[0].playbackTarget, 'ministers');
+  assert.equal(result[0].group, '内閣総理大臣');
+  assert.deepEqual(selected[0].images, ['https://www.kantei.go.jp/old.jpg']);
+  assert.deepEqual(applyAutoPlayPortraits(selected, []), selected);
 });

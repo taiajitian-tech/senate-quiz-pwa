@@ -35,3 +35,13 @@ export async function loadAutoPlayPeople(targets: Target[], mode: AppMode, load:
   const rosters = await Promise.all([...new Set(targets)].map(async target => [target, await load(target, target === 'parliamentarySecretaries' ? 'basic' : mode)] as const));
   return buildAutoPlayPeople(Object.fromEntries(rosters));
 }
+
+
+export function applyAutoPlayPortraits(people: PlaybackPerson[], members: Person[]): PlaybackPerson[] {
+  const compact = (name: string) => name.normalize('NFKC').replace(/\s/gu, '');
+  const byName = new Map(members.map(member => [compact(member.name), member]));
+  return people.map(person => {
+    const portrait = byName.get(compact(person.name));
+    return portrait?.images.length ? { ...person, images: [...new Set([...portrait.images, ...person.images])] } : person;
+  });
+}

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import AutoPlaySelection from "./AutoPlaySelection";
-import { AUTO_PLAY_LABELS, autoPlaySelectionKey, loadAutoPlayPeople, playbackPeopleKeys, validPlaybackSequence, type PlaybackPerson } from "./autoplayRoster";
+import { AUTO_PLAY_LABELS, autoPlaySelectionKey, loadAutoPlayPeople, applyAutoPlayPortraits, playbackPeopleKeys, validPlaybackSequence, type PlaybackPerson } from "./autoplayRoster";
 import HelpModal from "./HelpModal";
 import SafeImage from "./SafeImage";
 import { formatLearningHeading, getAvailableTargets, getLearningAnswerLines, loadPersonsForTarget, shouldShowLearningHeadingKana, type AppMode, type Target } from "./data";
@@ -109,8 +109,16 @@ function AutoPlayPlayer(props: { appMode: AppMode; targets: Target[]; onBack: ()
     let cancelled = false;
     (async () => {
       try {
-        const parsed = await loadAutoPlayPeople(props.targets, props.appMode, (target, mode) => loadPersonsForTarget(baseUrl, target, mode));
+        const [selectedPeople, portraitResults] = await Promise.all([
+          loadAutoPlayPeople(props.targets, props.appMode, (target, mode) => loadPersonsForTarget(baseUrl, target, mode)),
+          // 再生対象には加えず、役職名簿のリンク切れ写真を公式議員名簿で補う。
+          props.targets.some(target => !['senators', 'representatives'].includes(target))
+            ? Promise.allSettled((['senators', 'representatives'] as const).map(target => loadPersonsForTarget(baseUrl, target, 'basic')))
+            : Promise.resolve([]),
+        ]);
         if (cancelled) return;
+        const portraits = portraitResults.flatMap(result => result.status === 'fulfilled' ? result.value : []);
+        const parsed = applyAutoPlayPortraits(selectedPeople, portraits);
         const saved = readSavedState(props.appMode, selectionKey);
         const keys = playbackPeopleKeys(parsed);
         const sameRoster = saved?.peopleKeys ? saved.peopleKeys.length === keys.length && saved.peopleKeys.every((key, index) => key === keys[index]) : props.targets.length === 1;
@@ -120,7 +128,7 @@ function AutoPlayPlayer(props: { appMode: AppMode; targets: Target[]; onBack: ()
         setSequence(nextSequence);
         setPosition(validSequence ? Math.min(saved.position, Math.max(0, nextSequence.length - 1)) : 0);
         setPhase(validSequence ? saved.phase : 'face');
-        setPaused(saved?.paused ?? false);
+        setPaused(false);
         setRandomMode(saved?.random ?? false);
       } catch {
         if (!cancelled) setError('選択した名簿を読み込めませんでした。通信状況を確認して、もう一度お試しください。');
