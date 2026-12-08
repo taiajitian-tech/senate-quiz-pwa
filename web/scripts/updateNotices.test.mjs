@@ -5,7 +5,7 @@ import ts from 'typescript';
 
 const source = fs.readFileSync(new URL('../src/components/updateNotices.ts', import.meta.url), 'utf8');
 const compiled = ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText;
-const { getNoticeKey, newestNoticesFirst, readNoticeKeys, markNoticesRead, noticePresentation } = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`);
+const { getNoticeKey, newestNoticesFirst, readNoticeKeys, markNoticesRead, noticePresentation, buildNoticeEntries, committeeChangeSections } = await import(`data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`);
 const item = (id, date) => ({ id, detectedAt: date, target: 'ministers', name: 'テスト太郎', type: 'changed', summary: id });
 const memory = () => {
   const data = new Map();
@@ -69,4 +69,64 @@ test('verified headlines and effective dates do not change the stable read ident
   assert.equal(getNoticeKey(enriched), getNoticeKey(notice));
   assert.equal(noticePresentation(enriched).effectiveAt, '2026-11-02');
   assert.equal(noticePresentation(enriched).headline, enriched.headline);
+});
+
+
+const committeeItem = (id, name, type, committeeName, detectedAt, changes = []) => ({
+  id, name, type, target: 'senateCommittees', targetLabel: '参議院の委員会',
+  headline: `${committeeName}：${name}氏の変更`, summary: id, detectedAt, changes,
+  sourceUrl: `https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l${committeeName === '内閣委員会' ? '0063' : '0064'}.htm`,
+});
+
+test('committee notices group interleaved additions and departures within one batch only', () => {
+  const date = '2026-12-08T04:00:00Z';
+  const add = committeeItem('add', '加入 太郎', 'added', '内閣委員会', date);
+  const remove = committeeItem('remove', '離任 花子', 'removed', '内閣委員会', date);
+  const other = committeeItem('other', '別の 太郎', 'added', '総務委員会', date);
+  const older = committeeItem('older', '前日 花子', 'removed', '内閣委員会', '2026-12-07T04:00:00Z');
+  const minister = item('minister', '2026-12-08T05:00:00Z');
+  const input = [older, add, minister, other, remove];
+  const before = JSON.stringify(input);
+  const entries = buildNoticeEntries(input);
+  assert.equal(entries.length, 4);
+  assert.equal(entries[0].items[0].id, 'minister');
+  assert.deepEqual(entries[1].items.map(item => item.id), ['add', 'remove']);
+  assert.equal(entries.at(-1).items[0].id, 'older');
+  assert.deepEqual(committeeChangeSections(entries[1].items).map(section => section.label), ['加入', '離任']);
+  assert.equal(JSON.stringify(input), before);
+  assert.equal(buildNoticeEntries([add, { ...add }])[0].items.length, 1);
+});
+
+test('regrouping preserves read identities and a later committee batch remains unread', () => {
+  const storage = memory();
+  const first = committeeItem('first', '太郎', 'added', '内閣委員会', '2026-12-07T04:00:00Z');
+  const second = committeeItem('second', '花子', 'removed', '内閣委員会', first.detectedAt);
+  markNoticesRead([first, second], first.detectedAt, storage);
+  const later = committeeItem('later', '次郎', 'added', '内閣委員会', '2026-12-08T04:00:00Z');
+  const items = [second, later, first];
+  const seen = readNoticeKeys(items, later.detectedAt, storage);
+  const unread = buildNoticeEntries(items).filter(entry => entry.items.some(item => !seen.has(getNoticeKey(item))));
+  assert.equal(unread.length, 1);
+  assert.deepEqual(unread[0].items.map(item => item.id), ['later']);
+  markNoticesRead(unread[0].items, later.detectedAt, storage);
+  assert.ok(buildNoticeEntries(items).every(entry => entry.items.every(item => readNoticeKeys(items, later.detectedAt, storage).has(getNoticeKey(item)))));
+});
+
+test('role and party changes are separated and unknown batches are never merged', () => {
+  const role = { field: 'membership', label: '委員会での役職', before: '委員', after: '理事' };
+  const party = { field: 'party', label: '会派', before: '旧会派', after: '新会派' };
+  const change = committeeItem('role', '太郎', 'changed', '内閣委員会', '2026-12-08T04:00:00Z', [role, party]);
+  assert.deepEqual(committeeChangeSections([change]).map(section => section.label), ['役職変更', '会派変更']);
+  const missing = { ...change, detectedAt: undefined };
+  assert.ok(buildNoticeEntries([missing, { ...missing, id: 'another' }]).every(entry => entry.kind === 'single'));
+  assert.equal(buildNoticeEntries([{ ...change, headline: '別の表記', committeeName: '内閣委員会', committeeId: '0063' }])[0].committeeName, '内閣委員会');
+});
+
+test('current committee history retains every original event when grouped', () => {
+  const payload = JSON.parse(fs.readFileSync(new URL('../public/data/updates.json', import.meta.url), 'utf8'));
+  const entries = buildNoticeEntries(payload.items);
+  assert.deepEqual(entries.flatMap(entry => entry.items).map(getNoticeKey).sort(), payload.items.map(getNoticeKey).sort());
+  for (const entry of entries.filter(entry => entry.kind === 'committee')) {
+    assert.ok(entry.items.every(item => Date.parse(item.detectedAt) === Date.parse(entry.detectedAt)));
+  }
 });

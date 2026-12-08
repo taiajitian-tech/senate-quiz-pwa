@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { getAvailableTargets, getTargetLabels, getTargetTabs, type AppMode, type Target } from "./data";
 import HelpModal from "./HelpModal";
 import PersonSearch from './PersonSearch';
-import { getNoticeKey, readNoticeKeys, type NoticeIdentity } from './updateNotices';
+import { getNoticeKey, readNoticeKeys, buildNoticeEntries, type NoticeIdentity } from './updateNotices';
 
 type Props = {
   appMode: AppMode;
@@ -89,7 +89,7 @@ export default function TitleView(props: Props) {
           totalChanges: typeof json.totalChanges === "number" ? json.totalChanges : 0,
           generatedAt: typeof json.generatedAt === "string" ? json.generatedAt : "",
           checkedAt: typeof json.checkedAt === "string" ? json.checkedAt : typeof json.generatedAt === "string" ? json.generatedAt : "",
-          notificationCount: items.filter(item => !readKeys.has(getNoticeKey(item))).length,
+          notificationCount: buildNoticeEntries(items).filter(entry => entry.items.some(item => !readKeys.has(getNoticeKey(item)))).length,
         });
       } catch (error) {
         console.error(error);

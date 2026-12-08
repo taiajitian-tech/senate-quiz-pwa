@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Target } from './data';
-import { getNoticeKey, markNoticesRead, newestNoticesFirst, noticePresentation, readNoticeKeys, type NoticeIdentity } from './updateNotices';
+import { getNoticeKey, markNoticesRead, buildNoticeEntries, committeeChangeSections, noticePresentation, type NoticeEntry, readNoticeKeys, type NoticeIdentity } from './updateNotices';
 import './UpdatesView.css';
 
 type UpdateItem = NoticeIdentity & {
@@ -56,6 +56,36 @@ function NoticeCard({ item, onOpenPerson, onConfirm }: { item: UpdateItem; onOpe
   </article>;
 }
 
+function CommitteeNoticeCard({ entry, onConfirm }: { entry: Extract<NoticeEntry<UpdateItem>, { kind: 'committee' }>; onConfirm?: () => void }) {
+  const sections = committeeChangeSections(entry.items);
+  const source = safeLink(entry.items.find(item => item.sourceUrl)?.sourceUrl);
+  const summary = sections.map(section => `${section.label}${section.items.length}人`).join('・');
+  return <article className="notice-card notice-committee-card">
+    <div className="notice-card-meta"><span>参議院の委員会</span><span>メンバー変更</span></div>
+    <h3>{entry.committeeName}</h3>
+    <p className="notice-effective-date">{dateText(entry.detectedAt, true)} 確認</p>
+    <details className="notice-details notice-committee-details">
+      <summary>{summary}<span className="notice-committee-hint">詳細を見る</span></summary>
+      {sections.map(section => <section className="notice-committee-section" key={section.label} aria-label={section.label}>
+        <h4>{section.label} <span>{section.items.length}人</span></h4>
+        <ul>{section.items.map(item => {
+          const fields = section.label === '役職変更' ? ['membership', 'role'] : section.label === '会派変更' ? ['party'] : [];
+          const comparisons = (item.changes || []).filter(change => fields.includes(change.field) && change.before !== change.after);
+          const role = (item.changes || []).find(change => ['membership', 'role'].includes(change.field));
+          return <li key={getNoticeKey(item)}><strong>{item.name}</strong>
+            {comparisons.map(change => <div className="notice-committee-change" key={change.field}>{change.before} → {change.after}</div>)}
+            {section.label === '加入' && role && role.after !== '委員' && <span>（{role.after}）</span>}
+            {section.label === '離任' && role && role.before !== '委員' && <span>（{role.before}）</span>}
+            {section.label === 'その他の変更' && <p>{item.summary}</p>}
+          </li>;
+        })}</ul>
+      </section>)}
+      {source && <p><a href={source} target="_blank" rel="noreferrer">委員会の公式名簿を見る</a></p>}
+    </details>
+    {onConfirm && <button type="button" className="notice-confirm" onClick={onConfirm}>まとめて確認済みにする</button>}
+  </article>;
+}
+
 export default function UpdatesView({ onBack, onOpenPerson }: Props) {
   const [payload, setPayload] = useState<Payload>({ generatedAt: '', checkedAt: '', items: [] });
   const [seen, setSeen] = useState<Set<string>>(new Set());
@@ -82,10 +112,17 @@ export default function UpdatesView({ onBack, onOpenPerson }: Props) {
     })();
     return () => { cancelled = true; };
   }, [baseUrl, retry]);
-  const sorted = useMemo(() => newestNoticesFirst(payload.items), [payload.items]);
-  const unread = sorted.filter(item => !seen.has(getNoticeKey(item)));
-  const past = sorted.filter(item => seen.has(getNoticeKey(item)));
+  const entries = useMemo(() => buildNoticeEntries(payload.items), [payload.items]);
+  const isUnread = (entry: NoticeEntry<UpdateItem>) => entry.items.some(item => !seen.has(getNoticeKey(item)));
+  const unread = entries.filter(isUnread);
+  const past = entries.filter(entry => !isUnread(entry));
   const confirm = (items: UpdateItem[]) => setSeen(previous => new Set([...previous, ...items.map(getNoticeKey)]));
+  const renderEntry = (entry: NoticeEntry<UpdateItem>, isNew = false) => {
+    const onConfirm = isNew ? () => confirm(entry.items) : undefined;
+    return entry.kind === 'committee'
+      ? <CommitteeNoticeCard key={entry.key} entry={entry} onConfirm={onConfirm} />
+      : <NoticeCard key={entry.key} item={entry.items[0]} onOpenPerson={onOpenPerson} onConfirm={onConfirm} />;
+  };
   return <div className="updates-view">
     <header className="updates-header">
       <button type="button" onClick={onBack}>タイトルへ戻る</button>
@@ -95,13 +132,13 @@ export default function UpdatesView({ onBack, onOpenPerson }: Props) {
     {loading ? <p role="status">お知らせを読み込み中…</p> : error ? <div role="alert"><p>{error}</p><button type="button" onClick={() => { setError(''); setLoading(true); setRetry(value => value + 1); }}>再読込</button></div> : <>
       <section aria-labelledby="new-notices-heading">
         <div className="notice-section-title"><h2 id="new-notices-heading">新着のお知らせ <span>{unread.length}件</span></h2>
-          {unread.length > 0 && <button type="button" onClick={() => confirm(unread)}>すべて確認済み</button>}
+          {unread.length > 0 && <button type="button" onClick={() => confirm(unread.flatMap(entry => entry.items))}>すべて確認済み</button>}
         </div>
-        {unread.length ? <div className="notice-list">{unread.map(item => <NoticeCard key={getNoticeKey(item)} item={item} onOpenPerson={onOpenPerson} onConfirm={() => confirm([item])} />)}</div>
+        {unread.length ? <div className="notice-list">{unread.map(entry => renderEntry(entry, true))}</div>
           : <p className="notice-empty">新しいお知らせはありません。</p>}
       </section>
       <details className="notice-past"><summary>過去のお知らせ（確認済み {past.length}件）</summary>
-        {past.length ? <div className="notice-list">{past.map(item => <NoticeCard key={getNoticeKey(item)} item={item} onOpenPerson={onOpenPerson} />)}</div>
+        {past.length ? <div className="notice-list">{past.map(entry => renderEntry(entry))}</div>
           : <p className="notice-empty">確認済みのお知らせはありません。</p>}
       </details>
     </>}

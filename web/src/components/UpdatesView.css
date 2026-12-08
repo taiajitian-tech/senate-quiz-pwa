@@ -32,3 +32,11 @@
 .notice-past { margin-top: 24px; border-top: 1px solid #d5dee5; padding-top: 12px; }
 .notice-past > summary { font-size: 15px; }
 .notice-past .notice-list { margin-top: 12px; }
+.notice-committee-details > summary { line-height: 1.6; }
+.notice-committee-hint { display: block; font-size: 12px; font-weight: 400; margin-top: 3px; }
+.notice-committee-section { margin: 12px 0; padding: 12px; background: #f4f7fa; border-radius: 8px; }
+.notice-committee-section h4 { margin: 0 0 6px; font-size: 14px; }
+.notice-committee-section h4 span { font-weight: 400; color: #526779; }
+.notice-committee-section ul { margin: 0; padding-left: 20px; }
+.notice-committee-section li + li { margin-top: 8px; }
+.notice-committee-change { color: #42556a; margin-top: 3px; }

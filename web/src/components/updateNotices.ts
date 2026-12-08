@@ -6,6 +6,8 @@ export type NoticeIdentity = {
   type: string;
   summary: string;
   headline?: string;
+  committeeId?: string;
+  committeeName?: string;
   effectiveAt?: string;
   sourceUrl?: string;
   sourceLabel?: string;
@@ -90,4 +92,48 @@ export function markNoticesRead(items: NoticeIdentity[], generatedAt: string, st
     storage.setItem(READ_KEY, JSON.stringify([...keys]));
     if (generatedAt) storage.setItem(LEGACY_SEEN_KEY, generatedAt);
   } catch { /* 保存できない環境でも画面は開ける。 */ }
+}
+
+export type NoticeEntry<T extends NoticeIdentity = NoticeIdentity> =
+  | { kind: 'single'; key: string; items: [T] }
+  | { kind: 'committee'; key: string; committeeName: string; detectedAt: string; items: T[] };
+
+// 元の通知と既読IDは維持し、同じ取得時刻の変更だけを委員会単位でまとめる。
+export function buildNoticeEntries<T extends NoticeIdentity>(items: T[]): NoticeEntry<T>[] {
+  const entries: NoticeEntry<T>[] = [];
+  const committees = new Map<string, Extract<NoticeEntry<T>, { kind: 'committee' }>>();
+  for (const item of newestNoticesFirst(items)) {
+    const inferredName = (item.headline || item.summary).match(/^([^：:]+(?:委員会|調査会|審査会))[：:]/u)?.[1];
+    const committeeName = item.committeeName || inferredName;
+    const time = Date.parse(item.detectedAt || '');
+    if (item.target !== 'senateCommittees' || !committeeName || !Number.isFinite(time)) {
+      entries.push({ kind: 'single', key: getNoticeKey(item), items: [item] });
+      continue;
+    }
+    const committeeId = item.committeeId || item.sourceUrl?.match(/\/list\/l(\d+)\.htm/u)?.[1] || committeeName;
+    const detectedAt = new Date(time).toISOString();
+    const key = `committee:${JSON.stringify([committeeId, detectedAt])}`;
+    let group = committees.get(key);
+    if (!group) {
+      group = { kind: 'committee', key, committeeName, detectedAt, items: [] };
+      committees.set(key, group);
+      entries.push(group);
+    }
+    if (!group.items.some(previous => getNoticeKey(previous) === getNoticeKey(item))) group.items.push(item);
+  }
+  return entries;
+}
+
+export function committeeChangeSections(items: NoticeIdentity[]) {
+  const changed = items.filter(item => item.type !== 'added' && item.type !== 'removed');
+  const roleFields = new Set(['membership', 'role']);
+  const hasRole = (item: NoticeIdentity) => item.changes?.some(change => roleFields.has(change.field) && change.before !== change.after);
+  const hasParty = (item: NoticeIdentity) => item.changes?.some(change => change.field === 'party' && change.before !== change.after);
+  return [
+    { label: '加入', items: items.filter(item => item.type === 'added') },
+    { label: '離任', items: items.filter(item => item.type === 'removed') },
+    { label: '役職変更', items: changed.filter(hasRole) },
+    { label: '会派変更', items: changed.filter(hasParty) },
+    { label: 'その他の変更', items: changed.filter(item => !hasRole(item) && !hasParty(item)) },
+  ].filter(section => section.items.length > 0);
 }

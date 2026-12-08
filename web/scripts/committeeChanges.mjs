@@ -20,7 +20,7 @@ export function compareCommitteeRecords(previous, current) {
       if (!changes.length) continue;
       const action = !prev ? '委員に追加' : !member ? '委員名簿から削除' : `${changes.map(change => change.label === '会派' ? '会派' : '役職').join('・')}を変更`;
       const headline = `${committee.name}：${person.name}氏${prev && member ? 'の' : 'を'}${action}`;
-      items.push({ target: 'senateCommittees', targetLabel: '参議院の委員会', name: person.name, type: !prev ? 'added' : !member ? 'removed' : 'changed', headline, summary: `${headline}（${changes.map(change => `${change.before} → ${change.after}`).join('、')}）`, changes, sourceUrl: committee.sourceUrl });
+      items.push({ target: 'senateCommittees', committeeId: committee.id, committeeName: committee.name, targetLabel: '参議院の委員会', name: person.name, type: !prev ? 'added' : !member ? 'removed' : 'changed', headline, summary: `${headline}（${changes.map(change => `${change.before} → ${change.after}`).join('、')}）`, changes, sourceUrl: committee.sourceUrl });
     }
   }
   return items;
