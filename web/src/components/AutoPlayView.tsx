@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useState } from "react";
+import AutoPlayAnswer from "./AutoPlayAnswer";
 import AutoPlaySelection from "./AutoPlaySelection";
 import { AUTO_PLAY_LABELS, autoPlaySelectionKey, loadAutoPlayPeople, applyAutoPlayPortraits, playbackPeopleKeys, validPlaybackSequence, type PlaybackPerson } from "./autoplayRoster";
 import HelpModal from "./HelpModal";
 import SafeImage from "./SafeImage";
-import { formatLearningHeading, getAvailableTargets, getLearningAnswerLines, loadPersonsForTarget, shouldShowLearningHeadingKana, type AppMode, type Target } from "./data";
+import { getAvailableTargets, loadPersonsForTarget, type AppMode, type Target } from "./data";
 
 type Props = {
   appMode: AppMode;
@@ -218,17 +219,6 @@ function AutoPlayPlayer(props: { appMode: AppMode; targets: Target[]; onBack: ()
     });
   }
 
-  const renderAnswerHeading = (person: PlaybackPerson) => (
-    <div style={styles.nameLine}>
-      <span style={styles.name}>{formatLearningHeading(person, person.playbackTarget, props.appMode, items)}</span>
-      {person.kana && shouldShowLearningHeadingKana(person, person.playbackTarget, props.appMode, items) ? <span style={styles.kana}>{person.kana}</span> : null}
-    </div>
-  );
-
-  const renderAnswerSubline = (person: PlaybackPerson) => {
-    const lines = getLearningAnswerLines(person, person.playbackTarget, props.appMode);
-    return <div style={styles.group}>{lines.map((line) => <div key={line}>{line}</div>)}</div>;
-  };
 
   return (
     <div style={styles.wrap}>
@@ -267,10 +257,7 @@ function AutoPlayPlayer(props: { appMode: AppMode; targets: Target[]; onBack: ()
           <>
             <div style={styles.imgBox}><SafeImage key={`${current.playbackTarget}:${current.id}`} src={current.images?.[0] ?? ""} alt={current.name} style={styles.img} fallbackStyle={styles.noImg} fallbackText="画像なし" /></div>
             {phase === "face" ? <div style={styles.faceOnly}>顔を見て、すぐ思い出してください</div> : (
-              <div style={styles.answerBox}>
-                {renderAnswerHeading(current)}
-                {renderAnswerSubline(current)}
-              </div>
+              <AutoPlayAnswer person={current} appMode={props.appMode} items={items} />
             )}
           </>
         )}
@@ -307,9 +294,4 @@ const styles: Record<string, React.CSSProperties> = {
   img: { width: "100%", height: "100%", maxWidth: "min(420px, 88vw)", maxHeight: "min(44dvh, 380px)", objectFit: "contain", borderRadius: 12, background: "#f3f3f3" },
   noImg: { width: "100%", height: "100%", maxWidth: "min(420px, 88vw)", maxHeight: "min(44dvh, 380px)", display: "flex", alignItems: "center", justifyContent: "center", color: "#777", background: "#f3f3f3", borderRadius: 12 },
   faceOnly: { fontSize: "clamp(15px, 4.5vw, 18px)", fontWeight: 700, textAlign: "center", lineHeight: 1.4 },
-  answerBox: { display: "flex", flexDirection: "column", gap: 4, textAlign: "center", flex: "0 0 auto" },
-  nameLine: { display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "baseline", gap: 6 },
-  name: { fontSize: "clamp(22px, 6vw, 24px)", fontWeight: 800, lineHeight: 1.2 },
-  kana: { fontSize: "clamp(13px, 3.6vw, 16px)", fontWeight: 700, lineHeight: 1.2, color: "#374151" },
-  group: { fontSize: 13, color: "#555", lineHeight: 1.5, display: "grid", gap: 2 },
 };

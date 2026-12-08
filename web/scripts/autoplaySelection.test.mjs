@@ -9,7 +9,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 const compile = file => ts.transpileModule(fs.readFileSync(new URL(file, import.meta.url), 'utf8'), { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 } }).outputText;
 const uri = code => `data:text/javascript;base64,${Buffer.from(code).toString('base64')}`;
 const { autoPlaySelectionKey, buildAutoPlayPeople, playbackPeopleKeys, validPlaybackSequence, loadAutoPlayPeople, applyAutoPlayPortraits } = await import(uri(compile('../src/components/autoplayRoster.ts')));
-const { parsePersonsJson, getAvailableTargets } = await import(uri(compile('../src/components/data.ts')));
+const { parsePersonsJson, getAvailableTargets, formatEntranceViceMinisterName, formatLearningHeading, getLearningAnswerLines } = await import(uri(compile('../src/components/data.ts')));
 const person = (id, name, extra = {}) => ({ id, name, images: [], ...extra });
 const files = { senators: 'senators', representatives: 'representatives', ministers: 'ministers', viceMinisters: 'vice-ministers', parliamentarySecretaries: 'parliamentary-secretaries', councilorsOfficersList: 'councilors-officers' };
 
@@ -81,4 +81,28 @@ test('role playback uses matching official member portraits without adding unsel
   assert.equal(result[0].group, '内閣総理大臣');
   assert.deepEqual(selected[0].images, ['https://www.kantei.go.jp/old.jpg']);
   assert.deepEqual(applyAutoPlayPortraits(selected, []), selected);
+});
+
+
+await build({ entryPoints: [new URL('../src/components/AutoPlayAnswer.tsx', import.meta.url).pathname], outfile: new URL('../.cache/autoplay-answer-test.mjs', import.meta.url).pathname, bundle: true, platform: 'node', format: 'esm', packages: 'external', jsx: 'automatic' });
+const { default: AutoPlayAnswer } = await import('../.cache/autoplay-answer-test.mjs');
+test('autoplay vice ministers and Senate officers use entrance headings and preserve supplementary lines in both modes', () => {
+  const rosters = Object.fromEntries(['viceMinisters', 'councilorsOfficersList'].map(target => [target, parsePersonsJson(JSON.parse(fs.readFileSync(new URL(`../public/data/${files[target]}.json`, import.meta.url))), target, 'basic')]));
+  const items = buildAutoPlayPeople(rosters);
+  const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  for (const appMode of ['basic', 'entrance']) for (const person of items) {
+    const html = renderToStaticMarkup(createElement(AutoPlayAnswer, { person, appMode, items }));
+    const peers = items.filter(item => item.playbackTarget === person.playbackTarget);
+    const expected = person.playbackTarget === 'viceMinisters' ? formatEntranceViceMinisterName(person) : formatLearningHeading(person, person.playbackTarget, 'entrance', peers);
+    assert.ok(html.includes(`>${escape(expected)}</span>`), `${appMode}: ${person.name}`);
+    for (const line of getLearningAnswerLines(person, person.playbackTarget, 'entrance')) assert.ok(html.includes(escape(line)), line);
+  }
+});
+
+test('unrelated surname matches in other categories do not alter officer headings', () => {
+  const officer = person(1, '山田 太郎', { playbackTarget: 'councilorsOfficersList', subRole: '災害対策特別委員長', kana: 'やまだたろう' });
+  const other = person(2, '山田 花子', { playbackTarget: 'ministers' });
+  const html = renderToStaticMarkup(createElement(AutoPlayAnswer, { person: officer, appMode: 'basic', items: [officer, other] }));
+  assert.ok(html.includes('>山田特別委員長</span>'));
+  assert.ok(html.includes('山田 太郎（やまだたろう）'));
 });
