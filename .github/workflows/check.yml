@@ -48,5 +48,8 @@ jobs:
       - name: Test Senate committees
         run: node --test scripts/senateCommittees.test.mjs
 
+      - name: Test autoplay selection
+        run: node --test scripts/autoplaySelection.test.mjs
+
       - name: Build
         run: npm run build
