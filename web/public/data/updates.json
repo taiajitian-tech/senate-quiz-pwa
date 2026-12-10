@@ -1,19 +1,1321 @@
 {
-  "generatedAt": "2026-12-09T01:17:30.312Z",
-  "checkedAt": "2026-12-09T17:17:56.839Z",
-  "totalChanges": 64,
+  "generatedAt": "2026-12-10T17:59:22.875Z",
+  "checkedAt": "2026-12-10T17:59:22.875Z",
+  "totalChanges": 62,
   "hasUpdates": true,
   "summaries": [
     {
       "target": "senateCommittees",
       "label": "参議院の委員会",
-      "added": 32,
-      "removed": 32,
+      "added": 31,
+      "removed": 31,
       "changed": 0,
-      "total": 64
+      "total": 62
     }
   ],
   "items": [
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "井上 義行",
+      "type": "added",
+      "headline": "総務委員会：井上 義行氏を委員に追加",
+      "summary": "総務委員会：井上 義行氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "d2d3b949b8b06da3d23711fa916a8393fad3152cb46dc13168cb6a3daee7b77d",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "高橋 克法",
+      "type": "added",
+      "headline": "総務委員会：高橋 克法氏を委員に追加",
+      "summary": "総務委員会：高橋 克法氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "5df26edada20c02a1cf564890f5175e128d18233c916ab2e095c89eff6727b26",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "藤川 政人",
+      "type": "added",
+      "headline": "総務委員会：藤川 政人氏を委員に追加",
+      "summary": "総務委員会：藤川 政人氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "381cdd34d5bcecbfc42cb8aa42b4fff6bfe81e36f3727e1581aebb492fae71ec",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松村 祥史",
+      "type": "added",
+      "headline": "総務委員会：松村 祥史氏を委員に追加",
+      "summary": "総務委員会：松村 祥史氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "ec7f39d3e12e39bbc6f0d622759e42f9e2e23e6d878d5ed49a23cdd6a122e0a7",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "西田 実仁",
+      "type": "added",
+      "headline": "総務委員会：西田 実仁氏を委員に追加",
+      "summary": "総務委員会：西田 実仁氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "f70e9c14283e5ea63856e5c42644b094d020a6f0c2b9beede64fdc5403a521f0",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "上野 通子",
+      "type": "removed",
+      "headline": "総務委員会：上野 通子氏を委員名簿から削除",
+      "summary": "総務委員会：上野 通子氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "279dc37f3d5c2cc7899d13e2b12ecff4a9d8826aca0126c104113705c8f464d1",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "出川 桃子",
+      "type": "removed",
+      "headline": "総務委員会：出川 桃子氏を委員名簿から削除",
+      "summary": "総務委員会：出川 桃子氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "0923ffd80a5e118b23e9f5c2a33a9cbf4e51eff5c4cb0b23bed5b2e053607b4a",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "宮本 和宏",
+      "type": "removed",
+      "headline": "総務委員会：宮本 和宏氏を委員名簿から削除",
+      "summary": "総務委員会：宮本 和宏氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "d3b8336f8d7f88f497882761039183ceb6c5780ce6459cb99e7db9a8477c7a3f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "脇 雅昭",
+      "type": "removed",
+      "headline": "総務委員会：脇 雅昭氏を委員名簿から削除",
+      "summary": "総務委員会：脇 雅昭氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "94ae0470664822e6f8110bc4b7516f9b6e89c5b0e948c2849d713a7373f8b7a9",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0064",
+      "committeeName": "総務委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐々木 雅文",
+      "type": "removed",
+      "headline": "総務委員会：佐々木 雅文氏を委員名簿から削除",
+      "summary": "総務委員会：佐々木 雅文氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
+      "id": "a74d29a014ad38b9d06b559c59e8bba91f5cf1d2725934c47036fd185929a083",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 一大",
+      "type": "added",
+      "headline": "外交防衛委員会：小林 一大氏を委員に追加",
+      "summary": "外交防衛委員会：小林 一大氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "dfeb84d7a591d068b1dfb8dd537b54f616f77686eae7299417f41ea70efeb616",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山中 泉",
+      "type": "added",
+      "headline": "外交防衛委員会：山中 泉氏を委員に追加",
+      "summary": "外交防衛委員会：山中 泉氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "92ad60e1e052c5eca2c084b9c08ee2ae9761511456ff640fd97c731d801e27dc",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "白川 容子",
+      "type": "added",
+      "headline": "外交防衛委員会：白川 容子氏を委員に追加",
+      "summary": "外交防衛委員会：白川 容子氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "23b6ab45602f99431c3867ed72f82b3d5f670d8f9777f7500ad6f7c4605c0545",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "磯崎 仁彦",
+      "type": "removed",
+      "headline": "外交防衛委員会：磯崎 仁彦氏を委員名簿から削除",
+      "summary": "外交防衛委員会：磯崎 仁彦氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "f3d595e00f81f261fd26da2fdefa6d3493789410cf62704a58ef8826a0354f82",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "岩本 麻奈",
+      "type": "removed",
+      "headline": "外交防衛委員会：岩本 麻奈氏を委員名簿から削除",
+      "summary": "外交防衛委員会：岩本 麻奈氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "962e01df696a6589005e0648010a4db99c9ea972c67cbffa2cf76dc8b7288026",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0066",
+      "committeeName": "外交防衛委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山添 拓",
+      "type": "removed",
+      "headline": "外交防衛委員会：山添 拓氏を委員名簿から削除",
+      "summary": "外交防衛委員会：山添 拓氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
+      "id": "0b0ba0132678096a94be7ca27cbe511b7a27f2c07ba28b02de7b7cc836a70c4f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "上野 通子",
+      "type": "added",
+      "headline": "文教科学委員会：上野 通子氏を委員に追加",
+      "summary": "文教科学委員会：上野 通子氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "15273d59d2a0acf4eb8398ac997c7f94a85b46bfeb097cc4e94232c22d5da224",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "清水 真人",
+      "type": "added",
+      "headline": "文教科学委員会：清水 真人氏を委員に追加",
+      "summary": "文教科学委員会：清水 真人氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "59112f20f06ee76f939fff97d8df9fef2a321f93ff4877a83d171961e60b3a3f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "鈴木 大地",
+      "type": "added",
+      "headline": "文教科学委員会：鈴木 大地氏を委員に追加",
+      "summary": "文教科学委員会：鈴木 大地氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "38347b75f45d2177c12f447f1d9e4324fd24c29b1a293dbc8ed1c07f53357554",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "古賀 千景",
+      "type": "added",
+      "headline": "文教科学委員会：古賀 千景氏を委員に追加",
+      "summary": "文教科学委員会：古賀 千景氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "451a9c57bb48d06ba4c7c5925b1cec5c3c1ae47238ae04bf79e7a46d7bcc8f89",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "安藤 裕",
+      "type": "added",
+      "headline": "文教科学委員会：安藤 裕氏を委員に追加",
+      "summary": "文教科学委員会：安藤 裕氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "d15b858212eebaba885fe83751637b206939836c2eb43668e061462e049c9f17",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "加田 裕之",
+      "type": "removed",
+      "headline": "文教科学委員会：加田 裕之氏を委員名簿から削除",
+      "summary": "文教科学委員会：加田 裕之氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "4e7e73b8817c0db8317ecf0aef3c48a640a64165a0c7c3865eaecfc04a7528d1",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "加藤 明良",
+      "type": "removed",
+      "headline": "文教科学委員会：加藤 明良氏を委員名簿から削除",
+      "summary": "文教科学委員会：加藤 明良氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "aff517bdb363f63883dab357600b5df88f2b09409b4aa83c8d2211cfc6074f3f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "藤川 政人",
+      "type": "removed",
+      "headline": "文教科学委員会：藤川 政人氏を委員名簿から削除",
+      "summary": "文教科学委員会：藤川 政人氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "94b7abd22e24c3ed5fd5d1ac04429e0ef9e1e0b3e85a3a3a56a362d517f74e42",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "郡山 りょう",
+      "type": "removed",
+      "headline": "文教科学委員会：郡山 りょう氏を委員名簿から削除",
+      "summary": "文教科学委員会：郡山 りょう氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "5492325a1fc999306d01c4ba188e09f951fc44bf92e592664a9f3266c7354ff3",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0068",
+      "committeeName": "文教科学委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "後藤 翔太",
+      "type": "removed",
+      "headline": "文教科学委員会：後藤 翔太氏を委員名簿から削除",
+      "summary": "文教科学委員会：後藤 翔太氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
+      "id": "d01b5af8f4a8fdadede1aa6e53893c4cb91dd270e788af2ba117c0f02e2e6a69",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松山 政司",
+      "type": "added",
+      "headline": "厚生労働委員会：松山 政司氏を委員に追加",
+      "summary": "厚生労働委員会：松山 政司氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "9e9dbef114edeb2667d6fba953c1b02c2413c919307bc81a948fef2c5cc437f9",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "郡山 りょう",
+      "type": "added",
+      "headline": "厚生労働委員会：郡山 りょう氏を委員に追加",
+      "summary": "厚生労働委員会：郡山 りょう氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "8c42f86bf668efecff5244f9e66a74d6eda9a9a568731ae35c79f9130820b617",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "新実 彰平",
+      "type": "added",
+      "headline": "厚生労働委員会：新実 彰平氏を委員に追加",
+      "summary": "厚生労働委員会：新実 彰平氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "7bc735d8a6fe552de19150350fc687cb2d547caf9c0ae5d4e656c82d2c670b3f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "岩本 麻奈",
+      "type": "added",
+      "headline": "厚生労働委員会：岩本 麻奈氏を委員に追加",
+      "summary": "厚生労働委員会：岩本 麻奈氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "59de08f835de71a76440f6f89ffb0161c19ab29f765b0628ba98e7eb6c385fb8",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山添 拓",
+      "type": "added",
+      "headline": "厚生労働委員会：山添 拓氏を委員に追加",
+      "summary": "厚生労働委員会：山添 拓氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "c1455946f72777ee680e080e4196119fe1d2d49ee8847f64461f7e6cd47805b3",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "神谷 政幸",
+      "type": "removed",
+      "headline": "厚生労働委員会：神谷 政幸氏を委員名簿から削除",
+      "summary": "厚生労働委員会：神谷 政幸氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "eff9c5c4492fbd81eb6ae69bc3d7d4e4a2b4c15ebd45a28c968d823346da195f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "古賀 千景",
+      "type": "removed",
+      "headline": "厚生労働委員会：古賀 千景氏を委員名簿から削除",
+      "summary": "厚生労働委員会：古賀 千景氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "526d37eea7104a7b4109a0f1ee2bfc328e56101b9b3200ba3c1e2de5092e0df0",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐々木 りえ",
+      "type": "removed",
+      "headline": "厚生労働委員会：佐々木 りえ氏を委員名簿から削除",
+      "summary": "厚生労働委員会：佐々木 りえ氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "f6082e615364a483da572c16bf39e54bd3d4d7737ef5ba626194053c50a46608",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山中 泉",
+      "type": "removed",
+      "headline": "厚生労働委員会：山中 泉氏を委員名簿から削除",
+      "summary": "厚生労働委員会：山中 泉氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "797c62c3d363968cbb030d635b4d0bc2902efd63dc3ffd22d9ab268bc34ac895",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "白川 容子",
+      "type": "removed",
+      "headline": "厚生労働委員会：白川 容子氏を委員名簿から削除",
+      "summary": "厚生労働委員会：白川 容子氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "95a57faba6d841066ea2c968ad024d13af0ddd50a375d3cd575b9e07fd5bf002",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "宮本 和宏",
+      "type": "added",
+      "headline": "農林水産委員会：宮本 和宏氏を委員に追加",
+      "summary": "農林水産委員会：宮本 和宏氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "5b87bcbad287056142143e0b6ff3f042b02eead04a2e4ad234dcfd96a370165e",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "脇 雅昭",
+      "type": "added",
+      "headline": "農林水産委員会：脇 雅昭氏を委員に追加",
+      "summary": "農林水産委員会：脇 雅昭氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "7a747929ae62dd53cbc0f6dbe7b87b846eeda79c6889ebe13eb60f5e108616e2",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐々木 りえ",
+      "type": "added",
+      "headline": "農林水産委員会：佐々木 りえ氏を委員に追加",
+      "summary": "農林水産委員会：佐々木 りえ氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "1b312ac9d17bc441b5c1ecb25528c493f5191044d072f33ef6bdefb1e3516607",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "井上 義行",
+      "type": "removed",
+      "headline": "農林水産委員会：井上 義行氏を委員名簿から削除",
+      "summary": "農林水産委員会：井上 義行氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "c608a910ae84b46dbea687863f8732767d4db55f1731071682100e2d61c21f45",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "高橋 克法",
+      "type": "removed",
+      "headline": "農林水産委員会：高橋 克法氏を委員名簿から削除",
+      "summary": "農林水産委員会：高橋 克法氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "f26f30722561d7c38a77be074737b950129d87c1f54284dae15484f51d36f198",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0070",
+      "committeeName": "農林水産委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "新実 彰平",
+      "type": "removed",
+      "headline": "農林水産委員会：新実 彰平氏を委員名簿から削除",
+      "summary": "農林水産委員会：新実 彰平氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
+      "id": "496c86ce6c18b9bd08d1c89309b134b06011c610f60df87269cf6c9111f8314a",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "加田 裕之",
+      "type": "added",
+      "headline": "経済産業委員会：加田 裕之氏を委員に追加",
+      "summary": "経済産業委員会：加田 裕之氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "0f5b66b71b1269caa2771657670d41c8b9fcfa5ef16a39cce015793662c4d0f8",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "加藤 明良",
+      "type": "added",
+      "headline": "経済産業委員会：加藤 明良氏を委員に追加",
+      "summary": "経済産業委員会：加藤 明良氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "cb28e257309d59cb92cc814f8d80e80354f3af9941d95b43e3673c717d352c0d",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "出川 桃子",
+      "type": "added",
+      "headline": "経済産業委員会：出川 桃子氏を委員に追加",
+      "summary": "経済産業委員会：出川 桃子氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "64631fd3c3dff093cc5e7bbebe623cdb25a5c39bdd54586d7949fd94b19260e7",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "清水 真人",
+      "type": "removed",
+      "headline": "経済産業委員会：清水 真人氏を委員名簿から削除",
+      "summary": "経済産業委員会：清水 真人氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "332b9ef103055306152a5004567b552c562bae3f5839ff8b9e654302e14f044f",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "鈴木 大地",
+      "type": "removed",
+      "headline": "経済産業委員会：鈴木 大地氏を委員名簿から削除",
+      "summary": "経済産業委員会：鈴木 大地氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "f2ec1aecf52ef086c1bfb2f5ff43db0dd09e98e4de7ce19bdb0de66253ed07c7",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0071",
+      "committeeName": "経済産業委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松村 祥史",
+      "type": "removed",
+      "headline": "経済産業委員会：松村 祥史氏を委員名簿から削除",
+      "summary": "経済産業委員会：松村 祥史氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
+      "id": "317b2f74bfbaf8ead5341d448fd381faebb4d44f60db569a4c985edcb3cc7df3",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "神谷 政幸",
+      "type": "added",
+      "headline": "国土交通委員会：神谷 政幸氏を委員に追加",
+      "summary": "国土交通委員会：神谷 政幸氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "1bc39dd9f7e60d0f670d8a1a7e3beab5ba677242576f0c99e77898368a4027f1",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐々木 雅文",
+      "type": "added",
+      "headline": "国土交通委員会：佐々木 雅文氏を委員に追加",
+      "summary": "国土交通委員会：佐々木 雅文氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "301cee4013b44f08b366a65f69b51549ef6bed5ec2133c46cdc54514aa2cc907",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "後藤 翔太",
+      "type": "added",
+      "headline": "国土交通委員会：後藤 翔太氏を委員に追加",
+      "summary": "国土交通委員会：後藤 翔太氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "ca758ed0d81d36cb6695c2b1eefdb868087a81c47ac4240c8e399c64b4180dbb",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松山 政司",
+      "type": "removed",
+      "headline": "国土交通委員会：松山 政司氏を委員名簿から削除",
+      "summary": "国土交通委員会：松山 政司氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "4951fc675e56ed7dec12aeaf3b61cfc4bdc38108abefe38c6c53a47fba42549a",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "西田 実仁",
+      "type": "removed",
+      "headline": "国土交通委員会：西田 実仁氏を委員名簿から削除",
+      "summary": "国土交通委員会：西田 実仁氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "a71f905de5f98d21f7cb05e25681cc8718bbc59c2c5e8498b20723ab8a537903",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "安藤 裕",
+      "type": "removed",
+      "headline": "国土交通委員会：安藤 裕氏を委員名簿から削除",
+      "summary": "国土交通委員会：安藤 裕氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "da268bc61c5a110af9f55b65581589488b213cd036298c918b74e56007abea46",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0073",
+      "committeeName": "環境委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "磯崎 仁彦",
+      "type": "added",
+      "headline": "環境委員会：磯崎 仁彦氏を委員に追加",
+      "summary": "環境委員会：磯崎 仁彦氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0073.htm",
+      "id": "43b11a6544c2e31eef4f305e31a5e348de32da0ec989fad6eb07f827fadbfaf3",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0073",
+      "committeeName": "環境委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 一大",
+      "type": "removed",
+      "headline": "環境委員会：小林 一大氏を委員名簿から削除",
+      "summary": "環境委員会：小林 一大氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0073.htm",
+      "id": "5da591d8d13e6df174a11f55455e678371b29b012161bdc410b961b61df78527",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "徳永 エリ",
+      "type": "added",
+      "headline": "消費税・支援金法案に関する特別委員会：徳永 エリ氏を委員に追加",
+      "summary": "消費税・支援金法案に関する特別委員会：徳永 エリ氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "5524453199c5481eb8ffd2520ab8dfcf0859285899ea2f0bc71f3bde0287d5d4",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "秋野 公造",
+      "type": "added",
+      "headline": "消費税・支援金法案に関する特別委員会：秋野 公造氏を委員に追加",
+      "summary": "消費税・支援金法案に関する特別委員会：秋野 公造氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "249861fcbb1b62bc92c709092c1b9d71f09ab49ab5b1d115ec6e535b681027d1",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "大門 実紀史",
+      "type": "added",
+      "headline": "消費税・支援金法案に関する特別委員会：大門 実紀史氏を委員に追加",
+      "summary": "消費税・支援金法案に関する特別委員会：大門 実紀史氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "395dafc0e867afdae8826c599f9155f72f82b9c85b63d1085be2f90ccdf8dd45",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "福士 珠美",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：福士 珠美氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：福士 珠美氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "de1491fe3afeae0e62aca208deaf53cc3ec0632074cfaf235617d9f332a05f6c",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐々木 雅文",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：佐々木 雅文氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：佐々木 雅文氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "5567e0c4d08f6fd6c7724e9cc085f7d9a5178a139392e570e2a4fc2d82743ca8",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小池 晃",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：小池 晃氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：小池 晃氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "e1d1a4b6ec1dce56cbfa551e0223f3329f8c201db4456fdc75aaba0e566ad864",
+      "detectedAt": "2026-12-10T17:59:22.875Z"
+    },
     {
       "target": "senateCommittees",
       "committeeId": "0064",
