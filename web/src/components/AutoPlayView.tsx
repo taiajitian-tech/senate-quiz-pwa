@@ -114,7 +114,10 @@ function AutoPlayPlayer(props: { appMode: AppMode; targets: Target[]; onBack: ()
           loadAutoPlayPeople(props.targets, props.appMode, (target, mode) => loadPersonsForTarget(baseUrl, target, mode)),
           // 再生対象には加えず、役職名簿のリンク切れ写真を公式議員名簿で補う。
           props.targets.some(target => !['senators', 'representatives'].includes(target))
-            ? Promise.allSettled((['senators', 'representatives'] as const).map(target => loadPersonsForTarget(baseUrl, target, 'basic')))
+            ? Promise.allSettled((['senators', 'representatives'] as const).map(async target => {
+              const chamber = target === 'senators' ? '参議院' : '衆議院';
+              return (await loadPersonsForTarget(baseUrl, target, 'basic')).map(member => ({ ...member, chamber }));
+            }))
             : Promise.resolve([]),
         ]);
         if (cancelled) return;

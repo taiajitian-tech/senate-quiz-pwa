@@ -25,7 +25,7 @@ test('each requested category and their combined selection includes every member
 });
 
 test('overlapping role holders use their role record while identical numeric IDs remain distinct', () => {
-  const result = buildAutoPlayPeople({ senators: [person(1, '山田 太郎', { group: 'テスト会派' })], ministers: [person(77, '山田太郎', { group: 'テスト大臣' })], viceMinisters: [person(1, '青木 花子')] });
+  const result = buildAutoPlayPeople({ senators: [person(1, '山田 太郎', { group: 'テスト会派' })], ministers: [person(77, '山田太郎', { group: 'テスト大臣', chamber: '参議院' })], viceMinisters: [person(1, '青木 花子')] });
   assert.equal(result.length, 2);
   assert.equal(result.find(p => p.name === '山田太郎').playbackTarget, 'ministers');
   assert.equal(result.find(p => p.name === '山田太郎').group, 'テスト大臣');
@@ -72,13 +72,13 @@ test('selection screen offers requested role checkboxes in both modes and disabl
 
 
 test('role playback uses matching official member portraits without adding unselected people', () => {
-  const selected = [person(77, '高市 早苗', { images: ['https://www.kantei.go.jp/old.jpg'], playbackTarget: 'ministers', group: '内閣総理大臣' })];
-  const members = [person(1, '高市早苗', { images: ['https://www.shugiin.go.jp/official.jpg'] }), person(2, '別の議員', { images: ['https://example.com/other.jpg'] })];
+  const selected = [person(77, '高市 早苗', { images: ['https://www.kantei.go.jp/old.jpg'], playbackTarget: 'ministers', group: '内閣総理大臣 / 衆議院' })];
+  const members = [person(1, '高市早苗', { images: ['https://www.shugiin.go.jp/official.jpg'], chamber: '衆議院' }), person(2, '別の議員', { images: ['https://example.com/other.jpg'] })];
   const result = applyAutoPlayPortraits(selected, members);
   assert.equal(result.length, 1);
   assert.equal(result[0].images[0], members[0].images[0]);
   assert.equal(result[0].playbackTarget, 'ministers');
-  assert.equal(result[0].group, '内閣総理大臣');
+  assert.equal(result[0].group, selected[0].group);
   assert.deepEqual(selected[0].images, ['https://www.kantei.go.jp/old.jpg']);
   assert.deepEqual(applyAutoPlayPortraits(selected, []), selected);
 });
@@ -105,4 +105,20 @@ test('unrelated surname matches in other categories do not alter officer heading
   const html = renderToStaticMarkup(createElement(AutoPlayAnswer, { person: officer, appMode: 'basic', items: [officer, other] }));
   assert.ok(html.includes('>山田特別委員長</span>'));
   assert.ok(html.includes('山田 太郎（やまだたろう）'));
+});
+
+test('the real Senate and House members named 鬼木誠 remain separate with correct portraits', () => {
+  const [senator, representative] = ['senators', 'representatives'].map(target => {
+    const rows = JSON.parse(fs.readFileSync(new URL(`../public/data/${files[target]}.json`, import.meta.url)));
+    return parsePersonsJson(rows, target).find(p => p.name.replace(/\s/gu, '') === '鬼木誠');
+  });
+  assert.ok(senator && representative);
+  const senateRole = person(123, '鬼木 誠', { chamber: '参議院' });
+  const selected = buildAutoPlayPeople({ senators: [senator], representatives: [representative], viceMinisters: [senateRole] });
+  assert.deepEqual(selected.map(p => p.playbackTarget), ['viceMinisters', 'representatives']);
+  const portraits = [{ ...senator, chamber: '参議院' }, { ...representative, chamber: '衆議院' }];
+  assert.deepEqual(applyAutoPlayPortraits(selected, portraits).map(p => p.images), [senator.images, representative.images]);
+  const senatorsOnly = buildAutoPlayPeople({ senators: [senator] });
+  assert.deepEqual(applyAutoPlayPortraits(senatorsOnly, portraits)[0].images, senator.images);
+  assert.deepEqual(applyAutoPlayPortraits(selected, [portraits[1]])[0].images, []);
 });

@@ -9,6 +9,19 @@ export const AUTO_PLAY_LABELS: Record<Target, string> = {
 const PRIORITY: Target[] = ['ministers', 'viceMinisters', 'parliamentarySecretaries', 'councilorsOfficersList', 'houseOfficersList', 'senators', 'representatives'];
 export type PlaybackPerson = Person & { playbackTarget: Target };
 
+type Chamber = '参議院' | '衆議院';
+
+function playbackChamber(person: Person, target?: Target): Chamber | undefined {
+  if (target === 'senators' || target === 'councilorsOfficersList') return '参議院';
+  if (target === 'representatives' || target === 'houseOfficersList') return '衆議院';
+  if (person.chamber === '参議院' || person.chamber === '衆議院') return person.chamber;
+  const chamber = person.group?.split('/').map(part => part.trim()).find(part => part === '参議院' || part === '衆議院');
+  return chamber === '参議院' || chamber === '衆議院' ? chamber : undefined;
+}
+
+const compact = (name: string) => name.normalize('NFKC').replace(/\s/gu, '');
+const identity = (name: string, chamber: Chamber | undefined) => `${chamber ?? ''}:${compact(name)}`;
+
 export function autoPlaySelectionKey(targets: Target[]): string {
   return [...new Set(targets)].sort().join('+');
 }
@@ -16,7 +29,7 @@ export function autoPlaySelectionKey(targets: Target[]): string {
 export function buildAutoPlayPeople(rosters: Partial<Record<Target, Person[]>>): PlaybackPerson[] {
   const people = new Map<string, PlaybackPerson>();
   for (const target of PRIORITY) for (const person of rosters[target] || []) {
-    const key = person.name.normalize('NFKC').replace(/\s/gu, '');
+    const key = identity(person.name, playbackChamber(person, target));
     if (!people.has(key)) people.set(key, { ...person, playbackTarget: target });
   }
   return [...people.values()];
@@ -38,10 +51,19 @@ export async function loadAutoPlayPeople(targets: Target[], mode: AppMode, load:
 
 
 export function applyAutoPlayPortraits(people: PlaybackPerson[], members: Person[]): PlaybackPerson[] {
-  const compact = (name: string) => name.normalize('NFKC').replace(/\s/gu, '');
-  const byName = new Map(members.map(member => [compact(member.name), member]));
+  const byIdentity = new Map<string, Person | null>();
+  for (const member of members) {
+    const chamber = playbackChamber(member);
+    if (!chamber) continue;
+    const key = identity(member.name, chamber);
+    byIdentity.set(key, byIdentity.has(key) ? null : member);
+  }
   return people.map(person => {
-    const portrait = byName.get(compact(person.name));
+    // 議員名簿の写真はそのまま使う。役職名簿は院まで一致するときだけ補完する。
+    if (person.playbackTarget === 'senators' || person.playbackTarget === 'representatives') return person;
+    const chamber = playbackChamber(person, person.playbackTarget);
+    if (!chamber) return person;
+    const portrait = byIdentity.get(identity(person.name, chamber));
     return portrait?.images.length ? { ...person, images: [...new Set([...portrait.images, ...person.images])] } : person;
   });
 }
