@@ -1,19 +1,103 @@
 {
-  "generatedAt": "2026-12-11T19:21:37.383Z",
-  "checkedAt": "2026-12-13T18:23:15.841Z",
-  "totalChanges": 36,
+  "generatedAt": "2026-12-14T18:59:24.112Z",
+  "checkedAt": "2026-12-14T18:59:24.112Z",
+  "totalChanges": 4,
   "hasUpdates": true,
   "summaries": [
     {
       "target": "senateCommittees",
       "label": "参議院の委員会",
-      "added": 16,
-      "removed": 16,
-      "changed": 4,
-      "total": 36
+      "added": 2,
+      "removed": 2,
+      "changed": 0,
+      "total": 4
     }
   ],
   "items": [
+    {
+      "target": "senateCommittees",
+      "committeeId": "0029",
+      "committeeName": "議院運営委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "平戸 航太",
+      "type": "added",
+      "headline": "議院運営委員会：平戸 航太氏を委員に追加",
+      "summary": "議院運営委員会：平戸 航太氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
+      "id": "81c5389194e92a42ef4cd1c0ae8d63366debb15144c60d7688e926f2831a0346",
+      "detectedAt": "2026-12-14T18:59:24.112Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0029",
+      "committeeName": "議院運営委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 さやか",
+      "type": "removed",
+      "headline": "議院運営委員会：小林 さやか氏を委員名簿から削除",
+      "summary": "議院運営委員会：小林 さやか氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
+      "id": "20efae1397fc099a16e9ef48847b7da6945f50d0dab90e66b7e477d586c38fa2",
+      "detectedAt": "2026-12-14T18:59:24.112Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "西田 昌司",
+      "type": "added",
+      "headline": "消費税・支援金法案に関する特別委員会：西田 昌司氏を委員に追加",
+      "summary": "消費税・支援金法案に関する特別委員会：西田 昌司氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "998d6d8ef8b721a6a27dae87053d157682bb504cb9c7a578f659730bf6c9f708",
+      "detectedAt": "2026-12-14T18:59:24.112Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "清水 真人",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：清水 真人氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：清水 真人氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "fdf3e4727c3e4dcf94f66a1a8746a68f756f84f7f7fcf4cdaba9382c6832667f",
+      "detectedAt": "2026-12-14T18:59:24.112Z"
+    },
     {
       "target": "senateCommittees",
       "committeeId": "0063",
