@@ -1,19 +1,145 @@
 {
-  "generatedAt": "2026-12-14T18:59:24.112Z",
-  "checkedAt": "2026-12-14T19:58:34.752Z",
-  "totalChanges": 4,
+  "generatedAt": "2026-12-15T22:56:11.113Z",
+  "checkedAt": "2026-12-15T22:56:11.113Z",
+  "totalChanges": 6,
   "hasUpdates": true,
   "summaries": [
     {
       "target": "senateCommittees",
       "label": "参議院の委員会",
-      "added": 2,
-      "removed": 2,
+      "added": 3,
+      "removed": 3,
       "changed": 0,
-      "total": 4
+      "total": 6
     }
   ],
   "items": [
+    {
+      "target": "senateCommittees",
+      "committeeId": "0029",
+      "committeeName": "議院運営委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 さやか",
+      "type": "added",
+      "headline": "議院運営委員会：小林 さやか氏を委員に追加",
+      "summary": "議院運営委員会：小林 さやか氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
+      "id": "ca9d0bd3db44411dd30cc9780718974ad1691117abc33136ea3fdf75d7cc911a",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0029",
+      "committeeName": "議院運営委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "平戸 航太",
+      "type": "removed",
+      "headline": "議院運営委員会：平戸 航太氏を委員名簿から削除",
+      "summary": "議院運営委員会：平戸 航太氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
+      "id": "49e64073968bd749ff9a4f0704ca742d1b8aa1cd07e0787cb0a188e7bd9b7bd0",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 孝一郎",
+      "type": "added",
+      "headline": "政治改革に関する特別委員会：小林 孝一郎氏を委員に追加",
+      "summary": "政治改革に関する特別委員会：小林 孝一郎氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "8369ca46c9bf5d545c9ff8ea863aba87346301ff710f0033a3f19c21c57200ee",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "神谷 宗幣",
+      "type": "added",
+      "headline": "政治改革に関する特別委員会：神谷 宗幣氏を委員に追加",
+      "summary": "政治改革に関する特別委員会：神谷 宗幣氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "0abe8b8ad67c572e177bcfd13e336b78b6851c143027aaa2dbd647f1f08c2c62",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小川 克巳",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：小川 克巳氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：小川 克巳氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "9d04c6b47985adc979608addb14d598e1ec70118378a555c5683dfa228fe18b9",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山中 泉",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：山中 泉氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：山中 泉氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "761cebe1c7e6ccd7296521ceee492b70fe31ec3eca46c351f73ea75718198c6d",
+      "detectedAt": "2026-12-15T22:56:11.113Z"
+    },
     {
       "target": "senateCommittees",
       "committeeId": "0029",
