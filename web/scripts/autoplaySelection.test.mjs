@@ -122,3 +122,23 @@ test('the real Senate and House members named 鬼木誠 remain separate with cor
   assert.deepEqual(applyAutoPlayPortraits(senatorsOnly, portraits)[0].images, senator.images);
   assert.deepEqual(applyAutoPlayPortraits(selected, [portraits[1]])[0].images, []);
 });
+
+
+test('entrance autoplay shares the Senate question surname rules, including Komeito Ito Takae', () => {
+  const senators = parsePersonsJson([
+    person(1, '山田 太郎', { kana: 'やまだたろう', party: 'テスト党' }),
+    person(2, '佐藤 花子', { party: 'テスト党' }), person(3, '佐藤 次郎', { party: 'テスト党' }),
+    person(4, '伊藤 孝恵', { kana: 'いとうたかえ', party: '国民民主党・新緑風会' }),
+    person(5, '伊藤 孝江', { kana: 'いとうたかえ', party: '公明党' }),
+  ], 'senators', 'entrance');
+  // 組み合わせ再生で対象が狭くなっても、元の参議院名簿での同姓判定を使う。
+  const items = buildAutoPlayPeople({ senators: senators.filter(p => p.id !== 3), representatives: [person(6, '山田 花子')] });
+  for (const person of items.filter(p => p.playbackTarget === 'senators')) {
+    const html = renderToStaticMarkup(createElement(AutoPlayAnswer, { person, appMode: 'entrance', items }));
+    const expected = ({ 1: '山田', 2: '佐藤 花子', 4: '伊藤 孝恵', 5: '伊藤' })[person.id];
+    assert.ok(html.includes(`>${expected}</span>`), person.name);
+    if (person.id === 1 || person.id === 5) assert.ok(!html.includes(person.kana));
+    const basicHtml = renderToStaticMarkup(createElement(AutoPlayAnswer, { person, appMode: 'basic', items }));
+    assert.ok(basicHtml.includes(`>${person.name}</span>`));
+  }
+});

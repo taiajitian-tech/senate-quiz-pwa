@@ -112,3 +112,59 @@ test('normal and forced one-round selection cannot reintroduce excluded official
   }
   assert.equal(pickNext(filtered, {}, now, 'learn', asked, new Set(), excludedId), null);
 }));
+
+
+const { parsePersonsJson, formatLearningHeading, shouldShowLearningHeadingKana, formatDisplayName } = await import(uri(compile(fs.readFileSync(new URL('../src/components/data.ts', import.meta.url), 'utf8'))));
+const nameRecord = (id, name, party = 'テスト党') => ({ id, name, party, images: [] });
+
+test('entrance Senate questions shorten unique surnames but keep shared surnames and hide full kana for shortened names', () => {
+  const records = [nameRecord(1, '山田 太郎'), nameRecord(2, '佐藤 花子'), nameRecord(3, '佐藤 次郎')];
+  const people = parsePersonsJson(records, 'senators', 'entrance');
+  assert.equal(formatLearningHeading(people[0], 'senators', 'entrance', people), '山田');
+  assert.equal(shouldShowLearningHeadingKana({ ...people[0], kana: 'やまだたろう' }, 'senators', 'entrance', people), false);
+  for (const person of people.slice(1)) {
+    assert.equal(formatLearningHeading(person, 'senators', 'entrance', [person]), person.name);
+    assert.equal(shouldShowLearningHeadingKana(person, 'senators', 'entrance', [person]), true);
+  }
+  assert.equal(formatLearningHeading(people[0], 'senators', 'basic', people), '山田 太郎');
+  assert.equal(formatDisplayName(people[0], 'senators', 'entrance', people), '山田 太郎');
+  assert.equal(formatLearningHeading(people[0], 'representatives', 'entrance', people), '山田 太郎');
+});
+
+test('only the Komeito Ito Takae is the shared-surname exception', () => {
+  const people = parsePersonsJson([
+    nameRecord(1, '伊藤 孝恵', '国民民主党・新緑風会'),
+    nameRecord(2, '伊藤 孝江', '公明党'),
+    nameRecord(3, '伊藤 辰夫', '参政党'),
+    nameRecord(4, '伊藤 次郎', '国民民主党・新緑風会'),
+  ], 'senators', 'entrance');
+  assert.equal(formatLearningHeading(people[1], 'senators', 'entrance', people), '伊藤');
+  assert.ok(people.filter(person => person.id !== 2).every(person => formatLearningHeading(person, 'senators', 'entrance', people) === person.name));
+  assert.equal(formatLearningHeading({ ...people[1], party: '別の党' }, 'senators', 'entrance', people), people[1].name);
+});
+
+test('surname ambiguity survives entrance officer exclusions and narrowed question pools', () => {
+  const records = [nameRecord(1, '佐藤 太郎'), nameRecord(2, '佐藤 花子')];
+  const people = parsePersonsJson(records, 'senators', 'entrance', { councilorsOfficersList: [{ ...records[1], images: [] }] });
+  assert.equal(people.length, 1);
+  assert.equal(formatLearningHeading(people[0], 'senators', 'entrance', people), '佐藤 太郎');
+  const unknown = { id: 99, name: '区切り不明', images: [] };
+  assert.equal(formatLearningHeading(unknown, 'senators', 'entrance', [unknown]), unknown.name);
+});
+
+test('current Senate questions follow the full-roster surname rule', () => {
+  const raw = JSON.parse(fs.readFileSync(new URL('../public/data/senators.json', import.meta.url), 'utf8'));
+  const people = parsePersonsJson(raw, 'senators', 'entrance');
+  const counts = new Map();
+  for (const person of people) {
+    const family = person.name.trim().split(/\s+/u)[0];
+    counts.set(family, (counts.get(family) || 0) + 1);
+  }
+  for (const person of people) {
+    const parts = person.name.trim().split(/\s+/u);
+    if (parts.length < 2) continue;
+    const exception = person.name.replace(/\s/gu, '') === '伊藤孝江' && person.party.includes('公明');
+    const expected = counts.get(parts[0]) === 1 || exception ? parts[0] : person.name;
+    assert.equal(formatLearningHeading(person, 'senators', 'entrance', [person]), expected, person.name);
+  }
+});

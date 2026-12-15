@@ -17,6 +17,7 @@ export type Person = {
   images: string[];
   aiGuess?: boolean;
   profileUrl?: string;
+  senatorSurnameShared?: boolean;
 };
 
 // 名簿にある公式URLを優先する。参院の既存データは公式写真の識別子を利用する。
@@ -353,6 +354,14 @@ export function shouldShowLearningHeadingKana(person: Person, target: Target, mo
 }
 
 export function formatLearningHeading(person: Person, target: Target, mode: AppMode, items: Person[] = []): string {
+  if (mode === "entrance" && target === "senators") {
+    const familyName = getFamilyName(person.name);
+    if (!familyName) return person.name;
+    // 同じ読みの伊藤孝恵氏とは区別し、公明党の伊藤孝江氏だけを例外にする。
+    if (normalizeCompact(person.name) === "伊藤孝江" && (person.party || person.group || "").includes("公明")) return familyName;
+    const shared = person.senatorSurnameShared ?? (items.length === 0 || (buildFamilyNameCount(items).get(familyName) ?? 0) > 1);
+    return shared ? person.name : familyName;
+  }
   return mode === "entrance" ? formatDisplayName(person, target, mode, items) : person.name;
 }
 
@@ -613,6 +622,12 @@ export function parsePersonsJson(value: unknown, target?: Target, mode: AppMode 
     .filter((item) => Number.isFinite(item.id) && item.id > 0 && !!item.name)
     .map((item) => applyNameKanaOverride(item, target));
 
+  if (target === "senators") {
+    // 役職者の除外や会派での絞り込みより前に、参議院全体で同姓を判定する。
+    const counts = buildFamilyNameCount(items);
+    const senators = items.map(person => ({ ...person, senatorSurnameShared: (counts.get(getFamilyName(person.name)) ?? 0) > 1 }));
+    return filterByTarget(senators, target, mode, related);
+  }
   return filterByTarget(items, target, mode, related);
 }
 
