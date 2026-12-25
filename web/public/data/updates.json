@@ -1,19 +1,1397 @@
 {
-  "generatedAt": "2026-12-23T20:37:33.576Z",
-  "checkedAt": "2026-12-24T20:49:39.395Z",
-  "totalChanges": 44,
+  "generatedAt": "2026-12-25T10:19:00.791Z",
+  "checkedAt": "2026-12-25T10:19:00.791Z",
+  "totalChanges": 66,
   "hasUpdates": true,
   "summaries": [
     {
+      "target": "senators",
+      "label": "参議院一般議員",
+      "added": 0,
+      "removed": 0,
+      "changed": 5,
+      "total": 5
+    },
+    {
+      "target": "councilorsOfficersList",
+      "label": "参議院役員",
+      "added": 0,
+      "removed": 1,
+      "changed": 0,
+      "total": 1
+    },
+    {
       "target": "senateCommittees",
       "label": "参議院の委員会",
-      "added": 13,
-      "removed": 13,
-      "changed": 18,
-      "total": 44
+      "added": 3,
+      "removed": 52,
+      "changed": 5,
+      "total": 60
     }
   ],
   "items": [
+    {
+      "target": "senators",
+      "targetLabel": "参議院一般議員",
+      "name": "大島 九州男",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "いのちの党",
+          "after": "各派に属しない議員"
+        }
+      ],
+      "summary": "大島 九州男氏：所属：いのちの党 → 各派に属しない議員",
+      "id": "91e1835801d2657e368ae34572c9ac4917be7c971e63114026e1b2ee98876164",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senators",
+      "targetLabel": "参議院一般議員",
+      "name": "木村 英子",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "いのちの党",
+          "after": "各派に属しない議員"
+        }
+      ],
+      "summary": "木村 英子氏：所属：いのちの党 → 各派に属しない議員",
+      "id": "305b04dcdeee454bc655acc8997d390da0836763d37d116ede398b4a95486f24",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senators",
+      "targetLabel": "参議院一般議員",
+      "name": "天畠 大輔",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "いのちの党",
+          "after": "各派に属しない議員"
+        }
+      ],
+      "summary": "天畠 大輔氏：所属：いのちの党 → 各派に属しない議員",
+      "id": "ea3b80edb65f1944a61ebcfc3780bad9809c74fd692620e1a988ae1965917986",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senators",
+      "targetLabel": "参議院一般議員",
+      "name": "伊勢崎 賢治",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "いのちの党",
+          "after": "各派に属しない議員"
+        }
+      ],
+      "summary": "伊勢崎 賢治氏：所属：いのちの党 → 各派に属しない議員",
+      "id": "e620ec772a1ee5119c18de04d9e14b8ec28a72fd326c5075e0e8a88c753de53b",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senators",
+      "targetLabel": "参議院一般議員",
+      "name": "奥田 ふみよ",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "いのちの党",
+          "after": "各派に属しない議員"
+        }
+      ],
+      "summary": "奥田 ふみよ氏：所属：いのちの党 → 各派に属しない議員",
+      "id": "b8c099ad0864072e345372305c3856e16c72ed2e90ec59d05d503c313b7f7ebf",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "councilorsOfficersList",
+      "targetLabel": "参議院役員",
+      "name": "松村 祥史",
+      "type": "removed",
+      "changes": [
+        {
+          "field": "role",
+          "label": "役職",
+          "before": "消費税・支援金法案に関する特別委員長",
+          "after": "掲載なし"
+        }
+      ],
+      "summary": "松村 祥史氏を参議院役員一覧から除外（消費税・支援金法案に関する特別委員長）",
+      "id": "a5d3b8b9cb0405f88d66164d7e664e0e626b9b6cb1dd42e7cb6f14f58917e76a",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0063",
+      "committeeName": "内閣委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "伊勢崎 賢治",
+      "type": "changed",
+      "headline": "内閣委員会：伊勢崎 賢治氏の会派を変更",
+      "summary": "内閣委員会：伊勢崎 賢治氏の会派を変更（い党 → 無所属）",
+      "changes": [
+        {
+          "field": "party",
+          "label": "会派",
+          "before": "い党",
+          "after": "無所属"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0063.htm",
+      "id": "832bdb4a667e2f226b3367f3083073637ee768c38e02c9ffa739e870eee74bd8",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0067",
+      "committeeName": "財政金融委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "大島 九州男",
+      "type": "changed",
+      "headline": "財政金融委員会：大島 九州男氏の会派を変更",
+      "summary": "財政金融委員会：大島 九州男氏の会派を変更（い党 → 無所属）",
+      "changes": [
+        {
+          "field": "party",
+          "label": "会派",
+          "before": "い党",
+          "after": "無所属"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0067.htm",
+      "id": "78f7b47627d813b92c26f5a69105b7961b3005fd94328a4dd985ff2d5e05f52a",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0069",
+      "committeeName": "厚生労働委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "天畠 大輔",
+      "type": "changed",
+      "headline": "厚生労働委員会：天畠 大輔氏の会派を変更",
+      "summary": "厚生労働委員会：天畠 大輔氏の会派を変更（い党 → 無所属）",
+      "changes": [
+        {
+          "field": "party",
+          "label": "会派",
+          "before": "い党",
+          "after": "無所属"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
+      "id": "336aab303aa40e8020a53aacbc083a564aad21cae146bb4ca612542ebcaaebb8",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0072",
+      "committeeName": "国土交通委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "木村 英子",
+      "type": "changed",
+      "headline": "国土交通委員会：木村 英子氏の会派を変更",
+      "summary": "国土交通委員会：木村 英子氏の会派を変更（い党 → 無所属）",
+      "changes": [
+        {
+          "field": "party",
+          "label": "会派",
+          "before": "い党",
+          "after": "無所属"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
+      "id": "640bd8e5a1069f6f9bb2dc20827e27ad99151d87c26c053fb71d5b393d82f2c6",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0073",
+      "committeeName": "環境委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "奥田 ふみよ",
+      "type": "changed",
+      "headline": "環境委員会：奥田 ふみよ氏の会派を変更",
+      "summary": "環境委員会：奥田 ふみよ氏の会派を変更（い党 → 無所属）",
+      "changes": [
+        {
+          "field": "party",
+          "label": "会派",
+          "before": "い党",
+          "after": "無所属"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0073.htm",
+      "id": "30b7d56d0c20287ece9942fc0377ca702c4b3374d615c7948b41a8d4e3ccf2e2",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0027",
+      "committeeName": "予算委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "奥田 ふみよ",
+      "type": "removed",
+      "headline": "予算委員会：奥田 ふみよ氏を委員名簿から削除",
+      "summary": "予算委員会：奥田 ふみよ氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0027.htm",
+      "id": "5282a51465ba0b81fded891dda7eb86f98f6a543ab78ce583ef101237147d449",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0028",
+      "committeeName": "決算委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "伊勢崎 賢治",
+      "type": "removed",
+      "headline": "決算委員会：伊勢崎 賢治氏を委員名簿から削除",
+      "summary": "決算委員会：伊勢崎 賢治氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0028.htm",
+      "id": "53b9b24cd9a8fd05b8814e959a1d0585c1f600305c0e50dde16a5dedfa6fd6c5",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0061",
+      "committeeName": "行政監視委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "大島 九州男",
+      "type": "removed",
+      "headline": "行政監視委員会：大島 九州男氏を委員名簿から削除",
+      "summary": "行政監視委員会：大島 九州男氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0061.htm",
+      "id": "3125dd4e8d852b00e1be5f2c315ab7f24b3f47ad1697ea7ac4e5abcb445d6fb4",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0436",
+      "committeeName": "災害対策及び東日本大震災復興特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "天畠 大輔",
+      "type": "removed",
+      "headline": "災害対策及び東日本大震災復興特別委員会：天畠 大輔氏を委員名簿から削除",
+      "summary": "災害対策及び東日本大震災復興特別委員会：天畠 大輔氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0436.htm",
+      "id": "ecf00c05ff0fb9961f848ab2ffd6269a25ea238d94113d348fb45584c15c4380",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0437",
+      "committeeName": "沖縄・北方問題及び地方に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "伊勢崎 賢治",
+      "type": "removed",
+      "headline": "沖縄・北方問題及び地方に関する特別委員会：伊勢崎 賢治氏を委員名簿から削除",
+      "summary": "沖縄・北方問題及び地方に関する特別委員会：伊勢崎 賢治氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0437.htm",
+      "id": "7a5ce69552e99a775afa89808fa2ddc2c1ee84820041f7d935b6a7476bb1fb53",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "加藤 明良",
+      "type": "added",
+      "headline": "政治改革に関する特別委員会：加藤 明良氏を委員に追加",
+      "summary": "政治改革に関する特別委員会：加藤 明良氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "75d8dd77e9e291ebbdb05b7bf702a589de21bb7a694bab33bc44e18bbed361ae",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "広田 一",
+      "type": "added",
+      "headline": "政治改革に関する特別委員会：広田 一氏を委員に追加",
+      "summary": "政治改革に関する特別委員会：広田 一氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "115bfb9edef31b9eb1ee0fdc656b93c68b01f462742395a32cc2b5ce3d6c71c6",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山中 泉",
+      "type": "added",
+      "headline": "政治改革に関する特別委員会：山中 泉氏を委員に追加",
+      "summary": "政治改革に関する特別委員会：山中 泉氏を委員に追加（所属なし → 委員）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "所属なし",
+          "after": "委員"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "6e780d27be1ac0117d7adea4f4e94aa444d4fc5e8d323dcacaf274247b6f224b",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "永井 学",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：永井 学氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：永井 学氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "2d37b879982d338ecb2a001c3b0bfeab5c9bcddfd5d9a03b5b4a83feda8e9e4c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "鬼木 誠",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：鬼木 誠氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：鬼木 誠氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "ce87e3e720be97b39826274c3adc354bbbd0ad94f86ad7876cf9ebf44b3fc4f3",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "神谷 宗幣",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：神谷 宗幣氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：神谷 宗幣氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "6a06c2ad72dcac609f909da376498a1113d59dcb5cb326cf6a00063944822612",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0435",
+      "committeeName": "政治改革に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "天畠 大輔",
+      "type": "removed",
+      "headline": "政治改革に関する特別委員会：天畠 大輔氏を委員名簿から削除",
+      "summary": "政治改革に関する特別委員会：天畠 大輔氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
+      "id": "659d33523fefaf57a91e405ef63a0fe8841f9f9eb32d7b02b8bd8b9e1876a0c2",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0438",
+      "committeeName": "政府開発援助及び国際協力・人道支援等に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "大島 九州男",
+      "type": "removed",
+      "headline": "政府開発援助及び国際協力・人道支援等に関する特別委員会：大島 九州男氏を委員名簿から削除",
+      "summary": "政府開発援助及び国際協力・人道支援等に関する特別委員会：大島 九州男氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0438.htm",
+      "id": "9e778820d24c8771bb82af73f163ae116de4d5a5465aad760f04b52a2c832891",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0804",
+      "committeeName": "国際問題に関する調査会",
+      "targetLabel": "参議院の委員会",
+      "name": "伊勢崎 賢治",
+      "type": "removed",
+      "headline": "国際問題に関する調査会：伊勢崎 賢治氏を委員名簿から削除",
+      "summary": "国際問題に関する調査会：伊勢崎 賢治氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0804.htm",
+      "id": "e800e3ca9b0d1e1c9c712c67722d37758d0578db411e8ca96643c0f47c45409f",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0905",
+      "committeeName": "憲法審査会",
+      "targetLabel": "参議院の委員会",
+      "name": "奥田 ふみよ",
+      "type": "removed",
+      "headline": "憲法審査会：奥田 ふみよ氏を委員名簿から削除",
+      "summary": "憲法審査会：奥田 ふみよ氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0905.htm",
+      "id": "90fcb59251774e9a19e58a443210ab8cec2986795301f023a2ac99903af5c4ae",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松村 祥史",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：松村 祥史氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：松村 祥史氏を委員名簿から削除（委員長 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員長",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "b303619ae8ac09e2653072b2555cd70ea5520b54c1d4f2ea0ba8d1dc23bb2aed",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 一大",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：小林 一大氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：小林 一大氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "2f1fabb2ccc3e69bc96c7e482625030ea490f5946b1c833b553846f92524760c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "佐藤 啓",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：佐藤 啓氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：佐藤 啓氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "80c9679afbd5a2e33e4673255589913956e6f93e3aebe888843009e7f2ff92e5",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "長谷川 岳",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：長谷川 岳氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：長谷川 岳氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "ee3fae917d38f231a1d2392ffb770bd4c8d9e53e2688c7c929ffc5588a550b50",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "本田 顕子",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：本田 顕子氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：本田 顕子氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "6e0154a849bdd84e367fc74a54a51b385a3abed7181c93b7ff2aa834e51f847b",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "石橋 通宏",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：石橋 通宏氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：石橋 通宏氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "19ce8f9c648789326869ca43cac0e8a001858853994b2131d3dd1402193e1f3f",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "竹詰 仁",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：竹詰 仁氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：竹詰 仁氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "b7e08aef32efe257b7fe0de4bd9db75a219c5786dc1b932c5d68eed7a6a862eb",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "里見 隆治",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：里見 隆治氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：里見 隆治氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "f59ee3283fd0017644788f06bfecd48850980398873ee170a5e9d48397d3afd3",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "片山 大介",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：片山 大介氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：片山 大介氏を委員名簿から削除（理事 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "理事",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "3e654867896cdf32343808d759e4ce32047debdc7a5145a7086651ecc4bbc34a",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "井上 義行",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：井上 義行氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：井上 義行氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "1b43ed7db91229a2ad392bd407f241922f810c216c3119c057050aee055ca7d4",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "いんどう 周作",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：いんどう 周作氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：いんどう 周作氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "7aaba065dfa53386070ecaf7fdcf23ddf89eef590afbd59d8b5de9d22978424c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "江島 潔",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：江島 潔氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：江島 潔氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "937da3e4bba919bcbc8a7b152c661574e41642e853979a4088f7129b9e070de3",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小林 孝一郎",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：小林 孝一郎氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：小林 孝一郎氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "d344ed84c481edc2ca5a4ceee2ffe926b2340037f68984b88d738509dfbf45a2",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "出川 桃子",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：出川 桃子氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：出川 桃子氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "5735b5b79ab532d3095ad28bee480d5e070cc24ff4e725b5d022ea89122f8ef2",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "西田 昌司",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：西田 昌司氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：西田 昌司氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "e106588b109d5b0bc245e64fdfe6fba5afd32df4b79627640e515fa85bba54c8",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "西田 英範",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：西田 英範氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：西田 英範氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "30479118af3a6f8b32a0ccec80051c5f6eeaa70ff9f98ae6e0590170f4848651",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "星 北斗",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：星 北斗氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：星 北斗氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "d1619b4ce3bddc7eb2ecb47e226055c5f9e3f39a7b48c1cb17898bd459bdb30c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "宮沢 洋一",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：宮沢 洋一氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：宮沢 洋一氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "96d96b74f588d3cd573ff81ad0890a9b1d4b4ebc0aac4795136b492efd777066",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "宮本 和宏",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：宮本 和宏氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：宮本 和宏氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "7fb7d0dcb53c2d4bb8d48590afc8d7ac0b8fc145340620dc42ceb20cf0ec117e",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "山田 太郎",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：山田 太郎氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：山田 太郎氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "4c9f5d48ead6d099924ca9decc7f581a30fd3f461d5963c2bcb46ad87d7861a7",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "脇 雅昭",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：脇 雅昭氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：脇 雅昭氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "f1638586873f8366a521342e54da6952afaaa7a84d04499ee74cc51395d06d68",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "石垣 のりこ",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：石垣 のりこ氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：石垣 のりこ氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "f670a019a47c5d1d28ab18d42ff304a8ef1c51c09e8b72fc7b02bfe4063d04ac",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "鬼木 誠",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：鬼木 誠氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：鬼木 誠氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "615198d03e754be47695e44829a3d2fcc95ec3118d85681fb71ae5276463ce87",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "勝部 賢志",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：勝部 賢志氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：勝部 賢志氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "db5fb567228fefa35e83145862fa5a47cfb4984449391b68982946a5c67af46c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "熊谷 裕人",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：熊谷 裕人氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：熊谷 裕人氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "794dcbbf687d7ceb1cacb71e82c6bb19b8e35a90b4c416e22596def7bf87e374",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "柴 愼一",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：柴 愼一氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：柴 愼一氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "6fd0f0251c8881dd7856cc1cef18dd9e118dab217ba63873827552f7f8f84785",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "徳永 エリ",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：徳永 エリ氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：徳永 エリ氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "099038c87db5701a029b9112a95272281ea4dd18b33aa1467d18d4a5c6836ef0",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "上田 清司",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：上田 清司氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：上田 清司氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "7acae8757f8e2714bfcf7b4984c304b2e6f3029f206d04ce17433264a8865c2a",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "かごしま 彰宏",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：かごしま 彰宏氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：かごしま 彰宏氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "6770f93e463f8d11a709230518ce082a7205a28bb0d362df634af2771c5b06c7",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "原田 秀一",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：原田 秀一氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：原田 秀一氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "5c367fdc49c5ed9030eae0208b82fcf09cd318ac523d9037d38469f041c67cf7",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "秋野 公造",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：秋野 公造氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：秋野 公造氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "6a79617bd8f72f791063731a94313f5c36d222e0e4cfdc91fb8b84f1e57a30e9",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "川村 雄大",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：川村 雄大氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：川村 雄大氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "e9939eaa7c02df2987d7442c33c208f07a72101546c04076ff89898004feb6a7",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "原田 大二郎",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：原田 大二郎氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：原田 大二郎氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "ccd25d3c2aa547fd930cf52dfddc3317c2dd43fb99ea066f6926018cae3054b8",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "浅田 均",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：浅田 均氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：浅田 均氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "63d8c3ed5cdcd5b8a6db54c0ff7b11ea50bd25bd4802559966a551e27cf205c8",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "串田 誠一",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：串田 誠一氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：串田 誠一氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "98532332851868a9da2840e9a45287b5bee3655c454a70fb8574b4dfbeb1ef25",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "安藤 裕",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：安藤 裕氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：安藤 裕氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "44e904c83cd40096cfea5ff388b3786101d25742c8d63f551858a6c61c63b34d",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "塩入 清香",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：塩入 清香氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：塩入 清香氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "cb16fc1e5bff595431b10d70abf145e77c9c7102a4ba38b23a4037408a798f2c",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "松田 学",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：松田 学氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：松田 学氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "f15831a7dd461a69917f1df89c6554a81e61e51f9271ac57de0c207c22b4d39f",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "小池 晃",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：小池 晃氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：小池 晃氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "b859ed7905562e0a599b96811732f0a97ab268cd74dfb6326f7bbdf6bd6c1009",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
+    {
+      "target": "senateCommittees",
+      "committeeId": "0442",
+      "committeeName": "消費税・支援金法案に関する特別委員会",
+      "targetLabel": "参議院の委員会",
+      "name": "大島 九州男",
+      "type": "removed",
+      "headline": "消費税・支援金法案に関する特別委員会：大島 九州男氏を委員名簿から削除",
+      "summary": "消費税・支援金法案に関する特別委員会：大島 九州男氏を委員名簿から削除（委員 → 所属なし）",
+      "changes": [
+        {
+          "field": "membership",
+          "label": "委員会での役職",
+          "before": "委員",
+          "after": "所属なし"
+        }
+      ],
+      "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0442.htm",
+      "id": "2d75df000e2fcae596d306b369d3cea9808675aabdc12414075619af3ef6b9d0",
+      "detectedAt": "2026-12-25T10:19:00.791Z"
+    },
     {
       "target": "senateCommittees",
       "committeeId": "0063",
