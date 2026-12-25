@@ -6,7 +6,7 @@
       "name": "内閣委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0063.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010055,
@@ -93,11 +93,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019003.htm"
         },
         {
-          "id": 7016015,
-          "name": "木戸口 英司",
+          "id": 7019017,
+          "name": "熊谷 裕人",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
         },
         {
           "id": 7010024,
@@ -169,7 +169,7 @@
       "name": "総務委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0064.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7016023,
@@ -353,7 +353,7 @@
       "name": "法務委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0065.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7017001,
@@ -440,13 +440,6 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
         },
         {
-          "id": 7019017,
-          "name": "熊谷 裕人",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019017.htm"
-        },
-        {
           "id": 7025055,
           "name": "水野 孝一",
           "role": "委員",
@@ -473,6 +466,13 @@
           "role": "委員",
           "party": "共産",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004045.htm"
+        },
+        {
+          "id": 7016015,
+          "name": "木戸口 英司",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
         },
         {
           "id": 7025020,
@@ -502,7 +502,7 @@
       "name": "外交防衛委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0066.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7016036,
@@ -658,7 +658,7 @@
       "name": "財政金融委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0067.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7014002,
@@ -759,13 +759,6 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
         },
         {
-          "id": 7001047,
-          "name": "森 ゆうこ",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
-        },
-        {
           "id": 7019042,
           "name": "上田 清司",
           "role": "委員",
@@ -822,18 +815,25 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/5998022.htm"
         },
         {
+          "id": 7007017,
+          "name": "大島 九州男",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
+        },
+        {
+          "id": 7001047,
+          "name": "森 ゆうこ",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
+        },
+        {
           "id": 7025006,
           "name": "ラサール石井",
           "role": "委員",
           "party": "社民",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025006.htm"
-        },
-        {
-          "id": 7007017,
-          "name": "大島 九州男",
-          "role": "委員",
-          "party": "無所属",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007017.htm"
         }
       ]
     },
@@ -842,7 +842,7 @@
       "name": "文教科学委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0068.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7019020,
@@ -998,7 +998,7 @@
       "name": "厚生労働委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0069.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7016021,
@@ -1182,7 +1182,7 @@
       "name": "農林水産委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0070.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7022034,
@@ -1276,11 +1276,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010036.htm"
         },
         {
-          "id": 7019040,
-          "name": "横沢 高徳",
+          "id": 7004058,
+          "name": "水岡 俊一",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004058.htm"
         },
         {
           "id": 7010053,
@@ -1338,7 +1338,7 @@
       "name": "経済産業委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0071.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7007022,
@@ -1494,7 +1494,7 @@
       "name": "国土交通委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0072.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7016018,
@@ -1588,18 +1588,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025062.htm"
         },
         {
-          "id": 7007006,
-          "name": "青木 愛",
+          "id": 7007041,
+          "name": "長浜 博行",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
-        },
-        {
-          "id": 7021002,
-          "name": "羽田 次郎",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007041.htm"
         },
         {
           "id": 7025025,
@@ -1651,6 +1644,13 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025046.htm"
         },
         {
+          "id": 7007006,
+          "name": "青木 愛",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
+        },
+        {
           "id": 7019015,
           "name": "木村 英子",
           "role": "委員",
@@ -1678,7 +1678,7 @@
       "name": "環境委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0073.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010009,
@@ -1751,25 +1751,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004056.htm"
         },
         {
-          "id": 7007041,
-          "name": "長浜 博行",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007041.htm"
-        },
-        {
           "id": 7022037,
           "name": "三上 えり",
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022037.htm"
-        },
-        {
-          "id": 7004058,
-          "name": "水岡 俊一",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004058.htm"
         },
         {
           "id": 7025044,
@@ -1791,6 +1777,20 @@
           "role": "委員",
           "party": "公明",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010052.htm"
+        },
+        {
+          "id": 7021002,
+          "name": "羽田 次郎",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
+        },
+        {
+          "id": 7019040,
+          "name": "横沢 高徳",
+          "role": "委員",
+          "party": "自由",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
         },
         {
           "id": 7025027,
@@ -1827,7 +1827,7 @@
       "name": "国家基本政策委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0062.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7016003,
@@ -1976,7 +1976,7 @@
       "name": "予算委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0027.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7001006,
@@ -2293,7 +2293,7 @@
       "name": "決算委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0028.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010005,
@@ -2408,11 +2408,18 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7004062.htm"
         },
         {
-          "id": 7007006,
-          "name": "青木 愛",
+          "id": 7019006,
+          "name": "打越 さく良",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7007006.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
+        },
+        {
+          "id": 7019016,
+          "name": "岸 真紀子",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019016.htm"
         },
         {
           "id": 7025023,
@@ -2420,13 +2427,6 @@
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025023.htm"
-        },
-        {
-          "id": 7021002,
-          "name": "羽田 次郎",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
         },
         {
           "id": 7010053,
@@ -2505,7 +2505,7 @@
       "name": "行政監視委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0061.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7019025,
@@ -2752,7 +2752,7 @@
       "name": "議院運営委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0029.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010046,
@@ -2936,7 +2936,7 @@
       "name": "懲罰委員会",
       "category": "常任委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0031.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7025054,
@@ -2974,11 +2974,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010008.htm"
         },
         {
-          "id": 7016015,
-          "name": "木戸口 英司",
+          "id": 7022019,
+          "name": "古賀 千景",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022019.htm"
         },
         {
           "id": 7007071,
@@ -3015,7 +3015,7 @@
       "name": "災害対策及び東日本大震災復興特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0436.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7022017,
@@ -3137,6 +3137,13 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7013053.htm"
         },
         {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
           "id": 7019008,
           "name": "小沢 雅仁",
           "role": "委員",
@@ -3149,13 +3156,6 @@
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025052.htm"
-        },
-        {
-          "id": 7019040,
-          "name": "横沢 高徳",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
         },
         {
           "id": 7007071,
@@ -3227,7 +3227,7 @@
       "name": "沖縄・北方問題及び地方に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0437.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7019006,
@@ -3369,7 +3369,7 @@
       "name": "政治改革に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0435.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010018,
@@ -3616,7 +3616,7 @@
       "name": "北朝鮮による拉致問題等に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0415.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010045,
@@ -3689,11 +3689,11 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022042.htm"
         },
         {
-          "id": 7001047,
-          "name": "森 ゆうこ",
+          "id": 7019013,
+          "name": "勝部 賢志",
           "role": "委員",
           "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
         },
         {
           "id": 7013054,
@@ -3765,7 +3765,7 @@
       "name": "政府開発援助及び国際協力・人道支援等に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0438.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7007054,
@@ -3838,18 +3838,18 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022043.htm"
         },
         {
+          "id": 7022009,
+          "name": "鬼木 誠",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7022009.htm"
+        },
+        {
           "id": 7016018,
           "name": "古賀 之士",
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016018.htm"
-        },
-        {
-          "id": 7021002,
-          "name": "羽田 次郎",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7021002.htm"
         },
         {
           "id": 7022027,
@@ -3907,7 +3907,7 @@
       "name": "デジタル社会の形成及び人工知能の活用等に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0439.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 5998030,
@@ -4056,7 +4056,7 @@
       "name": "消費者問題に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0421.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7013050,
@@ -4205,7 +4205,7 @@
       "name": "こども・子育て・若者活躍に関する特別委員会",
       "category": "特別委員会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0440.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7013045,
@@ -4354,7 +4354,7 @@
       "name": "国際問題に関する調査会",
       "category": "調査会・審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0804.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7019023,
@@ -4496,7 +4496,7 @@
       "name": "国民生活・経済に関する調査会",
       "category": "調査会・審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0805.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7001037,
@@ -4645,7 +4645,7 @@
       "name": "資源エネルギー・持続可能社会に関する調査会",
       "category": "調査会・審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0821.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010053,
@@ -4746,18 +4746,18 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025057.htm"
         },
         {
+          "id": 7010007,
+          "name": "石橋 通宏",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7010007.htm"
+        },
+        {
           "id": 7025022,
           "name": "郡山 りょう",
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7025022.htm"
-        },
-        {
-          "id": 7019040,
-          "name": "横沢 高徳",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019040.htm"
         },
         {
           "id": 7025015,
@@ -4794,7 +4794,7 @@
       "name": "憲法審査会",
       "category": "憲法審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0905.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7007041,
@@ -4979,18 +4979,18 @@
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019006.htm"
         },
         {
+          "id": 7019013,
+          "name": "勝部 賢志",
+          "role": "委員",
+          "party": "立憲",
+          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019013.htm"
+        },
+        {
           "id": 7019016,
           "name": "岸 真紀子",
           "role": "委員",
           "party": "立憲",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019016.htm"
-        },
-        {
-          "id": 7016015,
-          "name": "木戸口 英司",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7016015.htm"
         },
         {
           "id": 7016023,
@@ -5111,7 +5111,7 @@
       "name": "情報監視審査会",
       "category": "情報監視審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0906.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7010050,
@@ -5133,13 +5133,6 @@
           "role": "委員",
           "party": "自民",
           "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7019005.htm"
-        },
-        {
-          "id": 7001047,
-          "name": "森 ゆうこ",
-          "role": "委員",
-          "party": "立憲",
-          "profileUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/giin/profile/7001047.htm"
         },
         {
           "id": 7016006,
@@ -5176,7 +5169,7 @@
       "name": "政治倫理審査会",
       "category": "政治倫理審査会",
       "sourceUrl": "https://www.sangiin.go.jp/japanese/joho1/kousei/konkokkai/current/list/l0901.htm",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "members": [
         {
           "id": 7004056,
