@@ -1,19 +1,240 @@
 {
-  "generatedAt": "2026-12-28T11:14:16.830Z",
-  "checkedAt": "2026-12-28T11:14:16.830Z",
-  "totalChanges": 2,
+  "generatedAt": "2026-12-28T12:22:11.140Z",
+  "checkedAt": "2026-12-28T12:22:11.140Z",
+  "totalChanges": 13,
   "hasUpdates": true,
   "summaries": [
     {
-      "target": "ministers",
-      "label": "大臣",
-      "added": 1,
-      "removed": 1,
-      "changed": 0,
-      "total": 2
+      "target": "representatives",
+      "label": "衆議院議員",
+      "added": 0,
+      "removed": 0,
+      "changed": 13,
+      "total": 13
     }
   ],
   "items": [
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "有田芳生",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "有田芳生氏：所属：中道 → 立憲民主党・無所属",
+      "id": "c2160db954d054ccd175a2bc0441bae31b4d904f6fdca71d430ccf9c74fdd34c",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "落合貴之",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "落合貴之氏：所属：中道 → 立憲民主党・無所属",
+      "id": "81c5dedbc5b94f8fc5df44cb8d0b2ad714ef8293f47ecae85c710be111565a27",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "金子恵美",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "金子恵美氏：所属：中道 → 立憲民主党・無所属",
+      "id": "3c493d9bc962349ef4234746277db14b2cc9d33e8251ab5389bc9a3c598c58bc",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "神谷裕",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "神谷裕氏：所属：中道 → 立憲民主党・無所属",
+      "id": "d38c68cf6121575a928db943b88bddca3686bb18efcbd0d0776b17364580782b",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "菊田真紀子",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "菊田真紀子氏：所属：中道 → 立憲民主党・無所属",
+      "id": "d9be379e6e5063df8716bb48cf5ec249fd15e81e29fdc529739e0186e1aaa80b",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "田嶋要",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "田嶋要氏：所属：中道 → 立憲民主党・無所属",
+      "id": "e1b7f0114e7d0a1476545bb06bd289fd4b85adcc8f8be475eb57ae85c699493b",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "長妻昭",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "長妻昭氏：所属：中道 → 立憲民主党・無所属",
+      "id": "ef1e3248a16d47da7260022cf6fa398d885245c3baa74dc94f470a2b5870f6f8",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "西村智奈美",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "西村智奈美氏：所属：中道 → 立憲民主党・無所属",
+      "id": "712c180a8867e767e47efea59d020612152161abaf31d90c2da5def691a30121",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "野間健",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "野間健氏：所属：中道 → 立憲民主党・無所属",
+      "id": "c5d8a309805e14f4fcd17207eda67fcf0893f263b2057e2ebb921e781b94efce",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "早稲田ゆき",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "早稲田ゆき氏：所属：中道 → 立憲民主党・無所属",
+      "id": "61ace4f2fb07b23a945aae34d3321c230209bc90183c08b142cbba1d2a5ccaa7",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "渡辺創",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "立憲民主党・無所属"
+        }
+      ],
+      "summary": "渡辺創氏：所属：中道 → 立憲民主党・無所属",
+      "id": "4a8f26c4a34984cf80019681d74f88a4e2e60f1308c4230a537ac6e85cd43963",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "大島敦",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "無所属"
+        }
+      ],
+      "summary": "大島敦氏：所属：中道 → 無所属",
+      "id": "5d36660a466dc66b90e7970f476066357529727a2beac1aa10aa2158275716bf",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
+    {
+      "target": "representatives",
+      "targetLabel": "衆議院議員",
+      "name": "階猛",
+      "type": "changed",
+      "changes": [
+        {
+          "field": "party",
+          "label": "所属会派",
+          "before": "中道",
+          "after": "無所属"
+        }
+      ],
+      "summary": "階猛氏：所属：中道 → 無所属",
+      "id": "162e041b3fd5578771ef2442915771ed6b2645b94f8c362b68cb11334c6ffd14",
+      "detectedAt": "2026-12-28T12:22:11.140Z"
+    },
     {
       "target": "ministers",
       "targetLabel": "大臣",
