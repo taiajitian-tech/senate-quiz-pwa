@@ -1,27 +1,53 @@
 {
-  "generatedAt": "2026-12-25T20:31:14.247Z",
-  "checkedAt": "2026-12-27T19:59:11.968Z",
-  "totalChanges": 38,
+  "generatedAt": "2026-12-28T11:14:16.830Z",
+  "checkedAt": "2026-12-28T11:14:16.830Z",
+  "totalChanges": 2,
   "hasUpdates": true,
   "summaries": [
     {
-      "target": "senators",
-      "label": "参議院一般議員",
-      "added": 0,
-      "removed": 0,
-      "changed": 6,
-      "total": 6
-    },
-    {
-      "target": "senateCommittees",
-      "label": "参議院の委員会",
-      "added": 14,
-      "removed": 15,
-      "changed": 3,
-      "total": 32
+      "target": "ministers",
+      "label": "大臣",
+      "added": 1,
+      "removed": 1,
+      "changed": 0,
+      "total": 2
     }
   ],
   "items": [
+    {
+      "target": "ministers",
+      "targetLabel": "大臣",
+      "name": "高階恵美子",
+      "type": "added",
+      "changes": [
+        {
+          "field": "role",
+          "label": "役職",
+          "before": "掲載なし",
+          "after": "文部科学大臣 / 衆議院"
+        }
+      ],
+      "summary": "高階恵美子氏を大臣一覧に追加（文部科学大臣 / 衆議院）",
+      "id": "1b59b714c96fc3aa13f7ed3d6054fc70b102a6db1b9fa7d749c15da8c7c53a29",
+      "detectedAt": "2026-12-28T11:14:16.830Z"
+    },
+    {
+      "target": "ministers",
+      "targetLabel": "大臣",
+      "name": "関 芳弘",
+      "type": "removed",
+      "changes": [
+        {
+          "field": "role",
+          "label": "役職",
+          "before": "文部科学大臣 / 衆議院",
+          "after": "掲載なし"
+        }
+      ],
+      "summary": "関 芳弘氏を大臣一覧から除外（文部科学大臣 / 衆議院）",
+      "id": "26139c13ee2e557561f56d15a42c9f97ce6e2a447dc0a493e9795083b9794a3c",
+      "detectedAt": "2026-12-28T11:14:16.830Z"
+    },
     {
       "target": "senators",
       "targetLabel": "参議院一般議員",
